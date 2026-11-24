@@ -1,0 +1,65 @@
+{
+ "duration": 35.726,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Tu navegador tiene un hueco que los hackers ya están usando.",
+   "start": 0.25,
+   "end": 3.466
+  },
+  {
+   "scene": 0,
+   "text": "Y se arregla en diez segundos.",
+   "start": 3.586,
+   "end": 5.351
+  },
+  {
+   "scene": 1,
+   "text": "Google lanzó un parche de emergencia para Chrome.",
+   "start": 5.701,
+   "end": 8.487
+  },
+  {
+   "scene": 1,
+   "text": "Es la octava falla explotada en ataques reales este año.",
+   "start": 8.607,
+   "end": 12.206
+  },
+  {
+   "scene": 2,
+   "text": "Bastaba con abrir una página web trampa para ejecutar código dentro de tu navegador.",
+   "start": 12.556,
+   "end": 17.2
+  },
+  {
+   "scene": 3,
+   "text": "Uno: abre el menú de los tres puntos.",
+   "start": 17.55,
+   "end": 19.791
+  },
+  {
+   "scene": 3,
+   "text": "Dos: Ayuda, e Información de Google Chrome.",
+   "start": 19.911,
+   "end": 22.767
+  },
+  {
+   "scene": 3,
+   "text": "Tres: pulsa Relanzar. Listo.",
+   "start": 22.887,
+   "end": 25.162
+  },
+  {
+   "scene": 4,
+   "text": "En el celular, actualiza Chrome desde la tienda de apps.",
+   "start": 25.512,
+   "end": 29.228
+  },
+  {
+   "scene": 5,
+   "text": "Guárdalo y compártelo con quien tiene 40 pestañas abiertas y nunca reinicia.",
+   "start": 29.578,
+   "end": 34.326
+  }
+ ]
+}

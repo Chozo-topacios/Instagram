@@ -1,0 +1,128 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "NOV 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-11",
+ "titulo": "Mensajes falsos: datos del MP de Guatemala",
+ "formato": "top3",
+ "tema": "noche",
+ "subtitulos": "caja",
+ "transicion": "glitch",
+ "insignia": "Alerta Latam",
+ "escenas": [
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "texto": "Un mensaje falso puede *vaciar tu cuenta*",
+   "valor": 587,
+   "etiqueta": "denuncias y más de *Q19 millones* perdidos",
+   "puntos": true,
+   "icono": "mensaje",
+   "tam": 180,
+   "lineas": [
+    {
+     "texto": "587 denuncias y más de 19 millones de quetzales perdidos…",
+     "voz": "Quinientas ochenta y siete denuncias, y más de diecinueve millones de quetzales perdidos,"
+    },
+    {
+     "texto": "…por llamadas y mensajes falsos."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "escudo",
+   "texto": "Datos del *Ministerio Público* de Guatemala",
+   "sub": "enero a septiembre de 2026",
+   "tam": 86,
+   "lineas": [
+    {
+     "texto": "Son datos del Ministerio Público de Guatemala, solo de enero a septiembre."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "Banco",
+   "detalle": "SMS · número desconocido",
+   "mensajes": [
+    {
+     "texto": "Su cuenta será *bloqueada hoy*. Verifique aquí: [banco-seguro-gt.com]",
+     "alerta": "Prisa + enlace"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Por ejemplo: tu cuenta será bloqueada hoy, verifica aquí."
+    }
+   ]
+  },
+  {
+   "tipo": "top",
+   "modo": "peligro",
+   "texto": "3 señales de *mensaje falso*",
+   "cuenta_atras": true,
+   "items": [
+    {
+     "t": "Te mete prisa",
+     "d": "“tu cuenta será bloqueada hoy”",
+     "icono": "alerta"
+    },
+    {
+     "t": "Te pide claves o códigos",
+     "d": "contraseñas, NIP, tokens",
+     "icono": "llave"
+    },
+    {
+     "t": "Trae un enlace raro",
+     "d": "dominios extraños o acortados",
+     "icono": "ojo"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Tres: te mete prisa."
+    },
+    {
+     "texto": "Dos: te pide claves o códigos."
+    },
+    {
+     "texto": "Uno: trae un enlace raro."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "expresion": "calma",
+   "texto": "Ninguna institución te pide *claves* por mensaje",
+   "sub": "Ante la duda, llama tú al número oficial",
+   "tam": 60,
+   "lineas": [
+    {
+     "texto": "Ninguna institución te pide claves por mensaje."
+    },
+    {
+     "texto": "Ante la duda, llama tú al número oficial."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "texto": "*Guárdalo* y compártelo",
+   "sub": "con quien contesta todos los mensajes",
+   "lineas": [
+    {
+     "texto": "Guárdalo y compártelo con quien contesta todos los mensajes."
+    }
+   ]
+  }
+ ]
+}

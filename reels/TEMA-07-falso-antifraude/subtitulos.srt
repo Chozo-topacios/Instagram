@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:02,665
+Tu banco te llama para proteger tu dinero…
+
+2
+00:00:02,785 --> 00:00:03,946
+…y así te lo roban.
+
+3
+00:00:04,296 --> 00:00:08,255
+Primero llega un SMS, ¡en el mismo chat de tu banco!
+
+4
+00:00:08,375 --> 00:00:12,682
+Luego te llama el “departamento antifraude” y te pide instalar una app.
+
+5
+00:00:13,032 --> 00:00:16,376
+Mito: si llega en el chat de mi banco, es real.
+
+6
+00:00:16,496 --> 00:00:19,340
+Realidad: el remitente se puede falsificar.
+
+7
+00:00:19,690 --> 00:00:23,905
+En España, la Policía detuvo a 43 personas por esta estafa.
+
+8
+00:00:24,025 --> 00:00:28,123
+Más de 130 víctimas y más de un millón de euros robados.
+
+9
+00:00:28,473 --> 00:00:32,513
+Tu banco nunca te pedirá instalar una app ni mover tu dinero.
+
+10
+00:00:32,633 --> 00:00:35,513
+Cuelga, y llama tú al número de tu tarjeta.
+
+11
+00:00:35,863 --> 00:00:39,613
+Mándaselo a tus papás: son el blanco favorito de esta estafa.

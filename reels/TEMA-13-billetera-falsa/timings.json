@@ -1,0 +1,65 @@
+{
+ "duration": 39.569,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "¿Ganar un millón de pesos en cinco minutos?",
+   "start": 0.25,
+   "end": 2.781
+  },
+  {
+   "scene": 0,
+   "text": "Claro que sí… el estafador.",
+   "start": 2.901,
+   "end": 4.492
+  },
+  {
+   "scene": 1,
+   "text": "La Policía del Chaco, en Argentina, alerta por una billetera virtual falsa que circula en redes.",
+   "start": 4.842,
+   "end": 10.937
+  },
+  {
+   "scene": 2,
+   "text": "Mito: si usa el logo de una billetera conocida, es real.",
+   "start": 11.287,
+   "end": 15.292
+  },
+  {
+   "scene": 2,
+   "text": "Realidad: usaban imágenes de una billetera real… de otro país.",
+   "start": 15.412,
+   "end": 19.452
+  },
+  {
+   "scene": 3,
+   "text": "Mito: el soporte de mi billetera me llama si hay un problema.",
+   "start": 19.802,
+   "end": 23.878
+  },
+  {
+   "scene": 3,
+   "text": "Realidad: así estafaron a una pareja de jubilados en La Plata.",
+   "start": 23.998,
+   "end": 28.061
+  },
+  {
+   "scene": 4,
+   "text": "Nadie paga millones por minutos.",
+   "start": 28.411,
+   "end": 30.362
+  },
+  {
+   "scene": 4,
+   "text": "Y el soporte real nunca te pide claves ni transferencias.",
+   "start": 30.482,
+   "end": 33.895
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a quien invierte por redes, antes de que pierda sus ahorros.",
+   "start": 34.245,
+   "end": 38.169
+  }
+ ]
+}

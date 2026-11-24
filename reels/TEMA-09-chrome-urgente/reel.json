@@ -1,0 +1,126 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "NOV 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-09",
+ "titulo": "Actualiza Chrome: falla explotada",
+ "formato": "truco",
+ "tema": "terminal",
+ "subtitulos": "barra",
+ "transicion": "slide",
+ "insignia": "Truco de 1 minuto",
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "insignia": "Alerta",
+   "expresion": "alerta",
+   "expresion2": "guino",
+   "texto": "Tu navegador tiene un *hueco* que ya están usando",
+   "sub": "y se arregla en 10 segundos",
+   "lineas": [
+    {
+     "texto": "Tu navegador tiene un hueco que los hackers ya están usando."
+    },
+    {
+     "texto": "Y se arregla en diez segundos."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "insignia": "Alerta",
+   "texto": "Parche de *emergencia* de Google",
+   "valor": 8,
+   "etiqueta": "fallas de Chrome explotadas en 2026",
+   "icono": "alerta",
+   "tam": 240,
+   "lineas": [
+    {
+     "texto": "Google lanzó un parche de emergencia para Chrome.",
+     "voz": "Gúgol lanzó un parche de emergencia para crom."
+    },
+    {
+     "texto": "Es la octava falla explotada en ataques reales este año."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "insignia": "Alerta",
+   "icono": "ojo",
+   "texto": "Bastaba abrir una *página trampa*",
+   "sub": "para ejecutar código dentro de tu navegador",
+   "tam": 92,
+   "lineas": [
+    {
+     "texto": "Bastaba con abrir una página web trampa para ejecutar código dentro de tu navegador."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Actualiza en *10 segundos*",
+   "pasos": [
+    {
+     "t": "Abre el menú ⋮",
+     "d": "arriba a la derecha"
+    },
+    {
+     "t": "Ayuda → Información de Google Chrome",
+     "d": "se descarga sola"
+    },
+    {
+     "t": "Pulsa *Relanzar*",
+     "d": "versión 157.0.8103.50 o superior"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: abre el menú de los tres puntos."
+    },
+    {
+     "texto": "Dos: Ayuda, e Información de Google Chrome.",
+     "voz": "Dos: ayuda, e información de gúgol crom."
+    },
+    {
+     "texto": "Tres: pulsa Relanzar. Listo."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "icono": "telefono",
+   "texto": "¿Y en el *celular*?",
+   "sub": "Actualiza Chrome desde la tienda de apps",
+   "tam": 100,
+   "lineas": [
+    {
+     "texto": "En el celular, actualiza Chrome desde la tienda de apps.",
+     "voz": "En el celular, actualiza crom desde la tienda de aplicaciones."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "texto": "*Guárdalo* y compártelo",
+   "sub": "con quien tiene 40 pestañas abiertas y nunca reinicia",
+   "lineas": [
+    {
+     "texto": "Guárdalo y compártelo con quien tiene 40 pestañas abiertas y nunca reinicia.",
+     "voz": "Guárdalo, y compártelo con quien tiene cuarenta pestañas abiertas y nunca reinicia."
+    }
+   ]
+  }
+ ]
+}

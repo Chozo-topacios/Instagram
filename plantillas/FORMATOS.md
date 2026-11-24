@@ -9,7 +9,7 @@ Un reel = `reel.json` = ajustes globales + lista de **escenas**. Cada escena tie
 | `id`, `titulo` | texto | `TEMA-XX` |
 | `formato` | `alerta`, `top3`, `es-estafa`, `simulacion`, `mito-realidad`, `truco`, `cara` | solo informativo, va al REGISTRO |
 | `tema` | `noche` (azul + rojo/verde), `neon` (morado/rosa/cian), `papel` (claro, crema), `terminal` (negro + verde hacker, monoespaciada) | paleta y fondo |
-| `subtitulos` | `caja` (cuadro redondeado), `karaoke` (MAYÚSCULAS grandes con contorno), `barra` (franja a todo el ancho con borde de color) | |
+| `subtitulos` | `caja` (cuadro redondeado), `karaoke` (MAYÚSCULAS grandes con contorno), `barra` (franja a todo el ancho con borde de color) | **No uses `karaoke` con `papel`**: el texto blanco con contorno se lee mal sobre fondo claro |
 | `transicion` | `fade`, `slide`, `zoom`, `glitch` | entrada y salida de escenas |
 | `insignia` | texto | etiqueta superior por defecto (cada escena puede cambiarla) |
 | `handle`, `fecha` | texto | el handle aparece en la escena `cta` |

@@ -1,0 +1,111 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "NOV 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-13",
+ "titulo": "Billetera virtual falsa y falso soporte",
+ "formato": "mito-realidad",
+ "tema": "papel",
+ "subtitulos": "barra",
+ "transicion": "slide",
+ "insignia": "Alerta Latam",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "dinero",
+   "texto": "¿Ganar *un millón* en 5 minutos?",
+   "sub": "Claro que sí… *el estafador*.",
+   "tam": 100,
+   "lineas": [
+    {
+     "texto": "¿Ganar un millón de pesos en cinco minutos?"
+    },
+    {
+     "texto": "Claro que sí… el estafador."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "alerta",
+   "texto": "Alerta por una *billetera virtual falsa*",
+   "pills": [
+    "Policía del Chaco",
+    "Argentina"
+   ],
+   "tam": 88,
+   "lineas": [
+    {
+     "texto": "La Policía del Chaco, en Argentina, alerta por una billetera virtual falsa que circula en redes."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "peligro",
+   "mito": "Si usa el logo de una billetera conocida, es real",
+   "realidad": "Usaban imágenes de una billetera real… *de otro país*",
+   "lineas": [
+    {
+     "texto": "Mito: si usa el logo de una billetera conocida, es real."
+    },
+    {
+     "texto": "Realidad: usaban imágenes de una billetera real… de otro país."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "peligro",
+   "mito": "El “soporte” de mi billetera me llama si hay un problema",
+   "realidad": "Así estafaron a una pareja de *jubilados* en La Plata",
+   "lineas": [
+    {
+     "texto": "Mito: el soporte de mi billetera me llama si hay un problema."
+    },
+    {
+     "texto": "Realidad: así estafaron a una pareja de jubilados en La Plata."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "expresion": "pensando",
+   "expresion2": "calma",
+   "texto": "Nadie paga *millones por minutos*",
+   "sub": "y el soporte real nunca te pide claves ni transferencias",
+   "tam": 62,
+   "lineas": [
+    {
+     "texto": "Nadie paga millones por minutos."
+    },
+    {
+     "texto": "Y el soporte real nunca te pide claves ni transferencias."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a quien *invierte* por redes",
+   "sub": "antes de que pierda sus ahorros",
+   "tam": 92,
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien invierte por redes, antes de que pierda sus ahorros."
+    }
+   ]
+  }
+ ]
+}

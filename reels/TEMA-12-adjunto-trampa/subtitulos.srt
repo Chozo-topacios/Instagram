@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:03,478
+¿Te llegó una factura o una citación judicial por correo?
+
+2
+00:00:03,598 --> 00:00:04,480
+No la abras.
+
+3
+00:00:04,830 --> 00:00:06,502
+Te asustan con una demanda.
+
+4
+00:00:06,622 --> 00:00:08,665
+Te mandan un archivo comprimido.
+
+5
+00:00:08,785 --> 00:00:11,049
+Y te dan un plazo para que no lo pienses.
+
+6
+00:00:11,399 --> 00:00:16,217
+Ese archivo instala un programa malicioso que puede robar tus claves.
+
+7
+00:00:16,567 --> 00:00:21,165
+La Policía Nacional de Colombia ya detectó campañas que se hacen pasar por la DIAN.
+
+8
+00:00:21,515 --> 00:00:23,326
+Uno: revisa quién lo envía.
+
+9
+00:00:23,446 --> 00:00:26,581
+Dos: desconfía de archivos comprimidos o enlaces.
+
+10
+00:00:26,701 --> 00:00:30,845
+Tres: verifica en la web oficial, y repórtalo en el CAI Virtual.
+
+11
+00:00:31,195 --> 00:00:34,736
+Mándaselo a quien abre todo, y guárdalo para cuando te llegue.

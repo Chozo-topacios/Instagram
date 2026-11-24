@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:03,466
+Tu navegador tiene un hueco que los hackers ya están usando.
+
+2
+00:00:03,586 --> 00:00:05,351
+Y se arregla en diez segundos.
+
+3
+00:00:05,701 --> 00:00:08,487
+Google lanzó un parche de emergencia para Chrome.
+
+4
+00:00:08,607 --> 00:00:12,206
+Es la octava falla explotada en ataques reales este año.
+
+5
+00:00:12,556 --> 00:00:17,200
+Bastaba con abrir una página web trampa para ejecutar código dentro de tu navegador.
+
+6
+00:00:17,550 --> 00:00:19,791
+Uno: abre el menú de los tres puntos.
+
+7
+00:00:19,911 --> 00:00:22,767
+Dos: Ayuda, e Información de Google Chrome.
+
+8
+00:00:22,887 --> 00:00:25,162
+Tres: pulsa Relanzar. Listo.
+
+9
+00:00:25,512 --> 00:00:29,228
+En el celular, actualiza Chrome desde la tienda de apps.
+
+10
+00:00:29,578 --> 00:00:34,326
+Guárdalo y compártelo con quien tiene 40 pestañas abiertas y nunca reinicia.

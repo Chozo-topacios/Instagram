@@ -9,5 +9,13 @@ Añade una fila por reel producido. Úsalo para la **regla de variedad** (mira l
 | TEMA-03 | 2026-11-19 | Voz clonada con IA (palabra clave familiar) | simulacion | papel | barra | slide | ☐ | |
 | TEMA-04 | 2026-11-19 | SMS falso de paquete | es-estafa | terminal | caja | glitch | ☐ | ideal entre BF y Cyber Monday |
 | TEMA-05 | 2026-11-19 | Estafas con el lanzamiento de GTA 6 | mito-realidad | noche | karaoke | slide | ☐ | |
+| TEMA-06 | 2026-11-24 | Robo de cuentas de WhatsApp | es-estafa | neon | barra | zoom | ☐ | |
+| TEMA-07 | 2026-11-24 | Falso departamento antifraude del banco | simulacion | papel | caja | fade | ☐ | |
+| TEMA-09 | 2026-11-24 | Actualiza Chrome: falla explotada | truco | terminal | barra | slide | ☐ | |
+| TEMA-11 | 2026-11-24 | Mensajes falsos: datos del MP de Guatemala | top3 | noche | caja | glitch | ☐ | |
+| TEMA-12 | 2026-11-24 | Facturas y citaciones falsas con malware | es-estafa | neon | karaoke | fade | ☐ | |
+| TEMA-13 | 2026-11-24 | Billetera virtual falsa y falso soporte | mito-realidad | papel | barra | slide | ☐ | |
 
-**Siguiente ID libre:** TEMA-06
+_TEMA-08 y TEMA-10 se descartaron en la Fase 1 (fuente no confiable)._
+
+**Siguiente ID libre:** TEMA-14

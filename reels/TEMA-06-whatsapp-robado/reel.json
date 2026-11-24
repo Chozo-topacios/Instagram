@@ -1,0 +1,144 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "NOV 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-06",
+ "titulo": "Robo de cuentas de WhatsApp",
+ "formato": "es-estafa",
+ "tema": "neon",
+ "subtitulos": "barra",
+ "transicion": "zoom",
+ "insignia": "¿Es estafa?",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "mensaje",
+   "texto": "Si un amigo te pide *dinero* por WhatsApp…",
+   "sub": "…puede que *no sea tu amigo*.",
+   "tam": 94,
+   "lineas": [
+    {
+     "texto": "Si un amigo te pide dinero por WhatsApp…",
+     "voz": "Si un amigo te pide dinero por guatsap…"
+    },
+    {
+     "texto": "…puede que no sea tu amigo."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "Carlos",
+   "detalle": "en línea",
+   "texto": "Así se ve",
+   "mensajes": [
+    {
+     "texto": "Oye, ¿me haces un favor *urgente*?",
+     "alerta": "Urgencia"
+    },
+    {
+     "texto": "Transfiere a esta cuenta, te lo devuelvo *mañana*",
+     "alerta": "Cuenta ajena"
+    },
+    {
+     "texto": "No me llames, estoy en una *junta*",
+     "alerta": "Evita la llamada"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Te escribe con prisa."
+    },
+    {
+     "texto": "Te pide transferir a una cuenta que no es suya."
+    },
+    {
+     "texto": "Y no puede hablar por teléfono."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "lupa",
+   "texto": "Le robaron la cuenta con el *código de 6 dígitos*",
+   "sub": "que alguien le pidió “por error” por SMS o llamada",
+   "lineas": [
+    {
+     "texto": "Le robaron la cuenta con el código de seis dígitos que llega por SMS."
+    },
+    {
+     "texto": "Alguien se lo pidió por error… y entró a su cuenta."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "escudo",
+   "texto": "Ya alertan las *policías*",
+   "pills": [
+    "Policía Cibernética · México",
+    "Policía Nacional · España"
+   ],
+   "tam": 90,
+   "lineas": [
+    {
+     "texto": "La Policía Cibernética de México y la Policía Nacional de España ya alertan de esta estafa."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Blinda tu *WhatsApp*",
+   "pasos": [
+    {
+     "t": "Activa la verificación en dos pasos",
+     "d": "Ajustes → Cuenta → Verificación en dos pasos"
+    },
+    {
+     "t": "Nunca compartas el código de 6 dígitos",
+     "d": "ni con “soporte”, ni con amigos"
+    },
+    {
+     "t": "Si te piden dinero, llama",
+     "d": "una llamada desmonta la estafa"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: activa la verificación en dos pasos."
+    },
+    {
+     "texto": "Dos: nunca compartas el código de seis dígitos."
+    },
+    {
+     "texto": "Tres: si te piden dinero, llama antes de pagar."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a tu *grupo familiar*",
+   "sub": "antes de que les escriban a ellos",
+   "tam": 96,
+   "lineas": [
+    {
+     "texto": "Mándaselo a tu grupo familiar, antes de que les escriban a ellos."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "duration": 39.24,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Si un amigo te pide dinero por WhatsApp…",
+   "start": 0.25,
+   "end": 2.56
+  },
+  {
+   "scene": 0,
+   "text": "…puede que no sea tu amigo.",
+   "start": 2.68,
+   "end": 4.364
+  },
+  {
+   "scene": 1,
+   "text": "Te escribe con prisa.",
+   "start": 4.714,
+   "end": 6.119
+  },
+  {
+   "scene": 1,
+   "text": "Te pide transferir a una cuenta que no es suya.",
+   "start": 6.239,
+   "end": 8.862
+  },
+  {
+   "scene": 1,
+   "text": "Y no puede hablar por teléfono.",
+   "start": 8.982,
+   "end": 10.724
+  },
+  {
+   "scene": 2,
+   "text": "Le robaron la cuenta con el código de seis dígitos que llega por SMS.",
+   "start": 11.074,
+   "end": 15.045
+  },
+  {
+   "scene": 2,
+   "text": "Alguien se lo pidió por error… y entró a su cuenta.",
+   "start": 15.165,
+   "end": 17.754
+  },
+  {
+   "scene": 3,
+   "text": "La Policía Cibernética de México y la Policía Nacional de España ya alertan de esta estafa.",
+   "start": 18.104,
+   "end": 23.676
+  },
+  {
+   "scene": 4,
+   "text": "Uno: activa la verificación en dos pasos.",
+   "start": 24.026,
+   "end": 26.836
+  },
+  {
+   "scene": 4,
+   "text": "Dos: nunca compartas el código de seis dígitos.",
+   "start": 26.956,
+   "end": 30.079
+  },
+  {
+   "scene": 4,
+   "text": "Tres: si te piden dinero, llama antes de pagar.",
+   "start": 30.199,
+   "end": 33.601
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a tu grupo familiar, antes de que les escriban a ellos.",
+   "start": 33.951,
+   "end": 37.84
+  }
+ ]
+}

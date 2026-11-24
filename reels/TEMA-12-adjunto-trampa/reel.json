@@ -1,0 +1,139 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "NOV 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-12",
+ "titulo": "Facturas y citaciones falsas con malware",
+ "formato": "es-estafa",
+ "tema": "neon",
+ "subtitulos": "karaoke",
+ "transicion": "fade",
+ "insignia": "¿Es estafa?",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "mensaje",
+   "texto": "¿Te llegó una *factura* o una *citación judicial* por correo?",
+   "sub": "*No la abras.*",
+   "tam": 84,
+   "lineas": [
+    {
+     "texto": "¿Te llegó una factura o una citación judicial por correo?"
+    },
+    {
+     "texto": "No la abras."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "Notificaciones Judiciales",
+   "detalle": "Correo · hoy",
+   "mensajes": [
+    {
+     "texto": "Se le notifica una *demanda* en su contra. Ver documento adjunto.",
+     "alerta": "Miedo"
+    },
+    {
+     "texto": "📎 Citacion_Juzgado.zip",
+     "alerta": "Archivo comprimido"
+    },
+    {
+     "texto": "Descárguelo en las próximas *24 horas*.",
+     "alerta": "Prisa"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Te asustan con una demanda."
+    },
+    {
+     "texto": "Te mandan un archivo comprimido."
+    },
+    {
+     "texto": "Y te dan un plazo para que no lo pienses."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "bomba",
+   "texto": "Ese archivo instala *malware*",
+   "sub": "que puede robar tus claves y datos bancarios",
+   "tam": 96,
+   "lineas": [
+    {
+     "texto": "Ese archivo instala un programa malicioso que puede robar tus claves.",
+     "voz": "Ese archivo instala un programa malicioso, que puede robar tus claves."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "lupa",
+   "texto": "En Colombia ya hay campañas que *suplantan a la DIAN*",
+   "sub": "según la Policía Nacional",
+   "tam": 60,
+   "lineas": [
+    {
+     "texto": "La Policía Nacional de Colombia ya detectó campañas que se hacen pasar por la DIAN.",
+     "voz": "La Policía Nacional de Colombia ya detectó campañas que se hacen pasar por la dián."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Antes de abrir *un adjunto*",
+   "pasos": [
+    {
+     "t": "Revisa el remitente",
+     "d": "¿dominio oficial o correo gratuito?"
+    },
+    {
+     "t": "Desconfía de .zip, .exe y enlaces",
+     "d": "los avisos oficiales no llegan así"
+    },
+    {
+     "t": "Verifica en la web oficial",
+     "d": "y repórtalo en el CAI Virtual"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: revisa quién lo envía."
+    },
+    {
+     "texto": "Dos: desconfía de archivos comprimidos o enlaces."
+    },
+    {
+     "texto": "Tres: verifica en la web oficial, y repórtalo en el CAI Virtual.",
+     "voz": "Tres: verifica en la web oficial, y repórtalo en el cai virtual."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a quien *abre todo*",
+   "sub": "y guárdalo para cuando te llegue",
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien abre todo, y guárdalo para cuando te llegue."
+    }
+   ]
+  }
+ ]
+}

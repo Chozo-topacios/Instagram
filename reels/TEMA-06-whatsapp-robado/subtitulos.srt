@@ -1,0 +1,47 @@
+1
+00:00:00,250 --> 00:00:02,560
+Si un amigo te pide dinero por WhatsApp…
+
+2
+00:00:02,680 --> 00:00:04,364
+…puede que no sea tu amigo.
+
+3
+00:00:04,714 --> 00:00:06,119
+Te escribe con prisa.
+
+4
+00:00:06,239 --> 00:00:08,862
+Te pide transferir a una cuenta que no es suya.
+
+5
+00:00:08,982 --> 00:00:10,724
+Y no puede hablar por teléfono.
+
+6
+00:00:11,074 --> 00:00:15,045
+Le robaron la cuenta con el código de seis dígitos que llega por SMS.
+
+7
+00:00:15,165 --> 00:00:17,754
+Alguien se lo pidió por error… y entró a su cuenta.
+
+8
+00:00:18,104 --> 00:00:23,676
+La Policía Cibernética de México y la Policía Nacional de España ya alertan de esta estafa.
+
+9
+00:00:24,026 --> 00:00:26,836
+Uno: activa la verificación en dos pasos.
+
+10
+00:00:26,956 --> 00:00:30,079
+Dos: nunca compartas el código de seis dígitos.
+
+11
+00:00:30,199 --> 00:00:33,601
+Tres: si te piden dinero, llama antes de pagar.
+
+12
+00:00:33,951 --> 00:00:37,840
+Mándaselo a tu grupo familiar, antes de que les escriban a ellos.

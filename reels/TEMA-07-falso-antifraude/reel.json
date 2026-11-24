@@ -1,0 +1,124 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "NOV 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-07",
+ "titulo": "Falso departamento antifraude del banco",
+ "formato": "simulacion",
+ "tema": "papel",
+ "subtitulos": "caja",
+ "transicion": "fade",
+ "insignia": "Estafa bancaria",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "telefono",
+   "texto": "Tu banco te llama para *proteger* tu dinero…",
+   "sub": "…y así te lo *roban*.",
+   "tam": 94,
+   "lineas": [
+    {
+     "texto": "Tu banco te llama para proteger tu dinero…"
+    },
+    {
+     "texto": "…y así te lo roban."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "Tu Banco",
+   "detalle": "SMS · en el chat de siempre",
+   "mensajes": [
+    {
+     "texto": "Alerta: cargo de *$1.250*. Si no lo reconoce, espere nuestra llamada.",
+     "alerta": "Miedo"
+    },
+    {
+     "texto": "Antifraude: instale esta app para *proteger* su cuenta.",
+     "alerta": "App falsa"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Primero llega un SMS, ¡en el mismo chat de tu banco!"
+    },
+    {
+     "texto": "Luego te llama el “departamento antifraude” y te pide instalar una app.",
+     "voz": "Luego te llama el departamento antifraude, y te pide instalar una ap."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "peligro",
+   "mito": "Si llega en el chat de mi banco, es real",
+   "realidad": "El remitente se puede *falsificar*",
+   "lineas": [
+    {
+     "texto": "Mito: si llega en el chat de mi banco, es real."
+    },
+    {
+     "texto": "Realidad: el remitente se puede falsificar."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "texto": "España: *43 detenidos*",
+   "valor": 130,
+   "prefijo": "+",
+   "etiqueta": "víctimas, casi todas *mayores de 65*",
+   "icono": "dinero",
+   "lineas": [
+    {
+     "texto": "En España, la Policía detuvo a 43 personas por esta estafa."
+    },
+    {
+     "texto": "Más de 130 víctimas y más de un millón de euros robados.",
+     "voz": "Más de ciento treinta víctimas, y más de un millón de euros robados."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "expresion": "calma",
+   "expresion2": "guino",
+   "texto": "Tu banco *nunca* te pedirá instalar apps ni mover tu dinero",
+   "sub": "Cuelga y llama tú al número de tu tarjeta",
+   "tam": 58,
+   "lineas": [
+    {
+     "texto": "Tu banco nunca te pedirá instalar una app ni mover tu dinero.",
+     "voz": "Tu banco nunca te pedirá instalar una ap, ni mover tu dinero."
+    },
+    {
+     "texto": "Cuelga, y llama tú al número de tu tarjeta."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a tus *papás*",
+   "sub": "son el blanco favorito de esta estafa",
+   "lineas": [
+    {
+     "texto": "Mándaselo a tus papás: son el blanco favorito de esta estafa."
+    }
+   ]
+  }
+ ]
+}

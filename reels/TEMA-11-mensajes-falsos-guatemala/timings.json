@@ -1,0 +1,65 @@
+{
+ "duration": 34.809,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "587 denuncias y más de 19 millones de quetzales perdidos…",
+   "start": 0.25,
+   "end": 5.3
+  },
+  {
+   "scene": 0,
+   "text": "…por llamadas y mensajes falsos.",
+   "start": 5.42,
+   "end": 7.487
+  },
+  {
+   "scene": 1,
+   "text": "Son datos del Ministerio Público de Guatemala, solo de enero a septiembre.",
+   "start": 7.837,
+   "end": 12.539
+  },
+  {
+   "scene": 2,
+   "text": "Por ejemplo: tu cuenta será bloqueada hoy, verifica aquí.",
+   "start": 12.889,
+   "end": 16.767
+  },
+  {
+   "scene": 3,
+   "text": "Tres: te mete prisa.",
+   "start": 17.117,
+   "end": 18.835
+  },
+  {
+   "scene": 3,
+   "text": "Dos: te pide claves o códigos.",
+   "start": 18.955,
+   "end": 21.103
+  },
+  {
+   "scene": 3,
+   "text": "Uno: trae un enlace raro.",
+   "start": 21.223,
+   "end": 23.046
+  },
+  {
+   "scene": 4,
+   "text": "Ninguna institución te pide claves por mensaje.",
+   "start": 23.396,
+   "end": 26.472
+  },
+  {
+   "scene": 4,
+   "text": "Ante la duda, llama tú al número oficial.",
+   "start": 26.592,
+   "end": 29.332
+  },
+  {
+   "scene": 5,
+   "text": "Guárdalo y compártelo con quien contesta todos los mensajes.",
+   "start": 29.682,
+   "end": 33.409
+  }
+ ]
+}
