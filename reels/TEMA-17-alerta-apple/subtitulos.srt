@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:03,454
+¿Te llegó una alerta de Apple diciendo que te están espiando?
+
+2
+00:00:03,574 --> 00:00:05,931
+Si es falsa, te roba la cuenta.
+
+3
+00:00:06,281 --> 00:00:08,104
+Te dice que atacaron tu iPhone.
+
+4
+00:00:08,224 --> 00:00:09,559
+Te manda a un enlace.
+
+5
+00:00:09,679 --> 00:00:11,885
+Y te pide la contraseña y el código.
+
+6
+00:00:12,235 --> 00:00:17,552
+Apple dice que sus alertas reales nunca te piden enlaces, apps, ni tu código.
+
+7
+00:00:17,902 --> 00:00:19,609
+Uno: no toques el enlace.
+
+8
+00:00:19,729 --> 00:00:23,560
+Dos: escribe tú mismo account.apple.com.
+
+9
+00:00:23,680 --> 00:00:27,314
+Tres: si la alerta es real, aparece ahí arriba.
+
+10
+00:00:27,664 --> 00:00:31,066
+Y si usas Android, haz lo mismo con tu cuenta de Google.
+
+11
+00:00:31,416 --> 00:00:33,889
+Mándaselo a quien tiene iPhone, y guárdalo.

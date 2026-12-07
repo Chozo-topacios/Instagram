@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:04,174
+Cuando una empresa pierde tus datos, la estafa no llega ese día.
+
+2
+00:00:04,294 --> 00:00:05,258
+Llega después.
+
+3
+00:00:05,608 --> 00:00:11,459
+Hace unos días, DoorDash confirmó que usaron inteligencia artificial para robar datos de clientes.
+
+4
+00:00:11,809 --> 00:00:16,802
+Y en Australia, a Woolworths le robaron una base de unos catorce millones de registros.
+
+5
+00:00:17,152 --> 00:00:21,227
+Con esos datos, el mensaje falso sabe tu nombre y tu dirección.
+
+6
+00:00:21,347 --> 00:00:23,761
+Y por eso le crees cuando te pide la tarjeta.
+
+7
+00:00:24,111 --> 00:00:30,950
+Calma: según la empresa, no se llevaron contraseñas ni tarjetas. El peligro es el mensaje que viene después.
+
+8
+00:00:31,300 --> 00:00:33,877
+Uno: que sepan tu nombre no prueba nada.
+
+9
+00:00:33,997 --> 00:00:37,109
+Dos: entra tú a la app, nunca por el enlace.
+
+10
+00:00:37,229 --> 00:00:40,085
+Tres: activa la verificación en dos pasos.
+
+11
+00:00:40,435 --> 00:00:42,571
+Guárdalo para la próxima filtración.

@@ -15,7 +15,12 @@ Añade una fila por reel producido. Úsalo para la **regla de variedad** (mira l
 | TEMA-11 | 2026-11-24 | Mensajes falsos: datos del MP de Guatemala | top3 | noche | caja | glitch | ☐ | |
 | TEMA-12 | 2026-11-24 | Facturas y citaciones falsas con malware | es-estafa | neon | karaoke | fade | ☐ | |
 | TEMA-13 | 2026-11-24 | Billetera virtual falsa y falso soporte | mito-realidad | papel | barra | slide | ☐ | |
+| TEMA-14 | 2026-12-07 | Comprobante falso de Nequi/Daviplata (Colombia) | es-estafa | terminal | caja | zoom | ☐ | |
+| TEMA-15 | 2026-12-07 | Créditos a tu nombre desde tu billetera digital (Colombia) | agente-habla | noche | karaoke | glitch | ☐ | alerta de la Fiscalía de sep-2026 |
+| TEMA-16 | 2026-12-07 | Filtraciones de datos (DoorDash con IA, Woolworths) | alerta | neon | barra | fade | ☐ | |
+| TEMA-17 | 2026-12-07 | La falsa alerta de amenaza de Apple | truco | papel | caja | slide | ☐ | |
+| TEMA-18 | 2026-12-07 | Anuncios estafa en Instagram y Facebook (UE vs. Meta) | mito-realidad | noche | karaoke | zoom | ☐ | conclusiones preliminares, sin multa |
 
 _TEMA-08 y TEMA-10 se descartaron en la Fase 1 (fuente no confiable)._
 
-**Siguiente ID libre:** TEMA-14
+**Siguiente ID libre:** TEMA-19

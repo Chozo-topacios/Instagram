@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,897
+No pediste ningún préstamo, pero ya debes uno.
+
+2
+00:00:03,017 --> 00:00:04,492
+Te explico cómo pasa.
+
+3
+00:00:04,842 --> 00:00:09,753
+Primero consiguen tu clave, con un enlace, un mensaje o una llamada falsa.
+
+4
+00:00:10,103 --> 00:00:14,967
+Luego, desde tu propia billetera, piden un crédito exprés y se llevan la plata.
+
+5
+00:00:15,317 --> 00:00:20,379
+Además, la Fiscalía identificó diecinueve empresas que ofrecen créditos falsos.
+
+6
+00:00:20,729 --> 00:00:24,723
+Y recuerda: ningún préstamo real te pide pagar antes de dártelo.
+
+7
+00:00:25,073 --> 00:00:27,813
+Uno: revisa los créditos activos en tu app.
+
+8
+00:00:27,933 --> 00:00:30,638
+Dos: nunca compartas claves ni códigos.
+
+9
+00:00:30,758 --> 00:00:34,009
+Tres: si ves uno que no pediste, repórtalo ya.
+
+10
+00:00:34,359 --> 00:00:36,623
+Mándaselo a quien ya recibió la prima.

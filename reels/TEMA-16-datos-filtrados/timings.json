@@ -1,0 +1,71 @@
+{
+ "duration": 43.971,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Cuando una empresa pierde tus datos, la estafa no llega ese día.",
+   "start": 0.25,
+   "end": 4.174
+  },
+  {
+   "scene": 0,
+   "text": "Llega después.",
+   "start": 4.294,
+   "end": 5.258
+  },
+  {
+   "scene": 1,
+   "text": "Hace unos días, DoorDash confirmó que usaron inteligencia artificial para robar datos de clientes.",
+   "start": 5.608,
+   "end": 11.459
+  },
+  {
+   "scene": 2,
+   "text": "Y en Australia, a Woolworths le robaron una base de unos catorce millones de registros.",
+   "start": 11.809,
+   "end": 16.802
+  },
+  {
+   "scene": 3,
+   "text": "Con esos datos, el mensaje falso sabe tu nombre y tu dirección.",
+   "start": 17.152,
+   "end": 21.227
+  },
+  {
+   "scene": 3,
+   "text": "Y por eso le crees cuando te pide la tarjeta.",
+   "start": 21.347,
+   "end": 23.761
+  },
+  {
+   "scene": 4,
+   "text": "Calma: según la empresa, no se llevaron contraseñas ni tarjetas. El peligro es el mensaje que viene después.",
+   "start": 24.111,
+   "end": 30.95
+  },
+  {
+   "scene": 5,
+   "text": "Uno: que sepan tu nombre no prueba nada.",
+   "start": 31.3,
+   "end": 33.877
+  },
+  {
+   "scene": 5,
+   "text": "Dos: entra tú a la app, nunca por el enlace.",
+   "start": 33.997,
+   "end": 37.109
+  },
+  {
+   "scene": 5,
+   "text": "Tres: activa la verificación en dos pasos.",
+   "start": 37.229,
+   "end": 40.085
+  },
+  {
+   "scene": 6,
+   "text": "Guárdalo para la próxima filtración.",
+   "start": 40.435,
+   "end": 42.571
+  }
+ ]
+}

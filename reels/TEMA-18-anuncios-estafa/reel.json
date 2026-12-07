@@ -1,0 +1,127 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.84,
+ "id": "TEMA-18",
+ "titulo": "Anuncios estafa en Instagram y Facebook",
+ "formato": "mito-realidad",
+ "tema": "noche",
+ "subtitulos": "karaoke",
+ "transicion": "zoom",
+ "insignia": "Mito o realidad",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "anzuelo",
+   "texto": "Ese anuncio con una *oferta increíble* que viste aquí…",
+   "sub": "*puede ser una estafa*",
+   "tam": 88,
+   "lineas": [
+    {
+     "texto": "Ese anuncio con una oferta increíble que viste aquí en Instagram…",
+     "voz": "Ese anuncio con una oferta increíble que viste aquí en instagram,"
+    },
+    {
+     "texto": "puede ser una estafa."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "neutral",
+   "expresion": "lupa",
+   "expresion2": "pensando",
+   "texto": "Europa dice que Meta *podría haber incumplido* la ley",
+   "sub": "conclusiones preliminares: no hay multa y Meta lo rechaza",
+   "tam": 58,
+   "lineas": [
+    {
+     "texto": "La Comisión Europea dice que Meta podría haber incumplido la ley por estos anuncios."
+    },
+    {
+     "texto": "Ojo: es preliminar, no hay multa, y Meta lo rechaza."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "neutral",
+   "mito": "Si sale en Instagram, es confiable",
+   "realidad": "Hay anuncios con famosos falsos hechos con IA",
+   "lineas": [
+    {
+     "texto": "Mito: si sale en Instagram, es confiable.",
+     "voz": "Mito: si sale en instagram, es confiable."
+    },
+    {
+     "texto": "Realidad: hay anuncios con famosos falsos, hechos con inteligencia artificial."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "neutral",
+   "mito": "El grupo de WhatsApp de inversión es exclusivo",
+   "realidad": "Es el paso 2: falsos analistas te piden dinero",
+   "lineas": [
+    {
+     "texto": "Mito: el grupo de inversión de WhatsApp es exclusivo.",
+     "voz": "Mito: el grupo de inversión de guatsap es exclusivo."
+    },
+    {
+     "texto": "Realidad: es el paso dos, donde falsos analistas te piden dinero."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Antes de *comprar o invertir*",
+   "pasos": [
+    {
+     "t": "Busca la tienda por fuera",
+     "d": "escribe tú la dirección"
+    },
+    {
+     "t": "Famoso que regala o invierte = alerta",
+     "d": "probablemente es IA"
+    },
+    {
+     "t": "Reporta el anuncio",
+     "d": "menú ⋯ → Reportar"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: busca la tienda por fuera del anuncio."
+    },
+    {
+     "texto": "Dos: si un famoso regala o invierte, desconfía."
+    },
+    {
+     "texto": "Tres: reporta el anuncio."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a quien *compra por anuncios*",
+   "sub": "y guárdalo",
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien compra por anuncios."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "duration": 38.023,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "No pediste ningún préstamo, pero ya debes uno.",
+   "start": 0.25,
+   "end": 2.897
+  },
+  {
+   "scene": 0,
+   "text": "Te explico cómo pasa.",
+   "start": 3.017,
+   "end": 4.492
+  },
+  {
+   "scene": 1,
+   "text": "Primero consiguen tu clave, con un enlace, un mensaje o una llamada falsa.",
+   "start": 4.842,
+   "end": 9.753
+  },
+  {
+   "scene": 2,
+   "text": "Luego, desde tu propia billetera, piden un crédito exprés y se llevan la plata.",
+   "start": 10.103,
+   "end": 14.967
+  },
+  {
+   "scene": 3,
+   "text": "Además, la Fiscalía identificó diecinueve empresas que ofrecen créditos falsos.",
+   "start": 15.317,
+   "end": 20.379
+  },
+  {
+   "scene": 4,
+   "text": "Y recuerda: ningún préstamo real te pide pagar antes de dártelo.",
+   "start": 20.729,
+   "end": 24.723
+  },
+  {
+   "scene": 5,
+   "text": "Uno: revisa los créditos activos en tu app.",
+   "start": 25.073,
+   "end": 27.813
+  },
+  {
+   "scene": 5,
+   "text": "Dos: nunca compartas claves ni códigos.",
+   "start": 27.933,
+   "end": 30.638
+  },
+  {
+   "scene": 5,
+   "text": "Tres: si ves uno que no pediste, repórtalo ya.",
+   "start": 30.758,
+   "end": 34.009
+  },
+  {
+   "scene": 6,
+   "text": "Mándaselo a quien ya recibió la prima.",
+   "start": 34.359,
+   "end": 36.623
+  }
+ ]
+}

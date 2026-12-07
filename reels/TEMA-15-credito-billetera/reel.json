@@ -1,0 +1,32 @@
+{
+ "handle": "@brechainvisible", "marca": "@brechainvisible", "fecha": "DIC 2026", "velocidad": 0.86,
+ "id": "TEMA-15", "titulo": "Créditos a tu nombre desde tu billetera digital",
+ "formato": "agente-habla", "tema": "noche", "subtitulos": "karaoke", "transicion": "glitch",
+ "insignia": "Alerta Colombia",
+ "escenas": [
+  {"tipo": "agente", "modo": "peligro", "expresion": "alerta", "expresion2": "lupa",
+   "texto": "No pediste ningún préstamo… pero ya *debes uno*", "sub": "así pasa en tu billetera digital",
+   "lineas": [{"texto": "No pediste ningún préstamo, pero ya debes uno."}, {"texto": "Te explico cómo pasa."}]},
+  {"tipo": "titular", "modo": "peligro", "icono": "llave",
+   "texto": "Primero roban tu *clave*", "sub": "con un enlace, un mensaje o una llamada falsa", "tam": 100,
+   "lineas": [{"texto": "Primero consiguen tu clave, con un enlace, un mensaje o una llamada falsa."}]},
+  {"tipo": "tarjeta", "modo": "peligro", "etiqueta": "CRÉDITO A TU NOMBRE",
+   "texto": "Luego piden un *crédito exprés*", "sub": "desde tu propia billetera, y se llevan la plata",
+   "lineas": [{"texto": "Luego, desde tu propia billetera, piden un crédito exprés y se llevan la plata."}]},
+  {"tipo": "contador", "modo": "peligro", "icono": "alerta", "valor": 19,
+   "etiqueta": "empresas de falsos créditos identificadas por la Fiscalía", "texto": "Y hay *más trampas*", "tam": 240,
+   "lineas": [{"texto": "Además, la Fiscalía identificó diecinueve empresas que ofrecen créditos falsos."}]},
+  {"tipo": "agente", "modo": "calma", "expresion": "calma",
+   "texto": "Ningún préstamo real te pide *pagar antes*", "sub": "si te cobran por adelantado, es estafa",
+   "lineas": [{"texto": "Y recuerda: ningún préstamo real te pide pagar antes de dártelo."}]},
+  {"tipo": "checklist", "modo": "calma", "insignia": "Cómo protegerte", "texto": "Haz esto *hoy*",
+   "pasos": [
+    {"t": "Revisa tus créditos activos", "d": "en la app, cada semana"},
+    {"t": "Nunca compartas claves ni códigos", "d": "ni con el falso soporte"},
+    {"t": "¿Uno que no pediste? Repórtalo ya", "d": "a tu entidad y a la Fiscalía"}],
+   "lineas": [{"texto": "Uno: revisa los créditos activos en tu app."}, {"texto": "Dos: nunca compartas claves ni códigos."}, {"texto": "Tres: si ves uno que no pediste, repórtalo ya."}]},
+  {"tipo": "cta", "modo": "calma", "insignia": "Cómo protegerte", "agente": "guino", "iconos": ["compartir", "guardar"],
+   "texto": "Mándaselo a quien ya *recibió la prima*", "sub": "y guárdalo",
+   "lineas": [{"texto": "Mándaselo a quien ya recibió la prima."}]}
+ ]
+}

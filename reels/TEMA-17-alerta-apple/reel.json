@@ -1,0 +1,32 @@
+{
+ "handle": "@brechainvisible", "marca": "@brechainvisible", "fecha": "DIC 2026", "velocidad": 0.86,
+ "id": "TEMA-17", "titulo": "La falsa alerta de amenaza de Apple",
+ "formato": "truco", "tema": "papel", "subtitulos": "caja", "transicion": "slide",
+ "insignia": "Truco de 1 minuto",
+ "escenas": [
+  {"tipo": "agente", "modo": "peligro", "insignia": "Alerta", "expresion": "alerta",
+   "texto": "¿Te llegó una *alerta de Apple* diciendo que te espían?", "sub": "la falsa te roba la cuenta", "tam": 60,
+   "lineas": [{"texto": "¿Te llegó una alerta de Apple diciendo que te están espiando?", "voz": "¿Te llegó una alerta de épol diciendo que te están espiando?"}, {"texto": "Si es falsa, te roba la cuenta."}]},
+  {"tipo": "chat", "modo": "peligro", "insignia": "Alerta", "remitente": "Seguridad Apple", "detalle": "SMS · hoy",
+   "mensajes": [
+    {"texto": "⚠️ Detectamos un *ataque* a tu iPhone", "alerta": "Miedo"},
+    {"texto": "Verifica tu cuenta: [alerta-id-soporte.com]", "alerta": "Enlace falso"},
+    {"texto": "Ingresa tu contraseña y el *código*", "alerta": "Pide el código"}],
+   "lineas": [{"texto": "Te dice que atacaron tu iPhone.", "voz": "Te dice que atacaron tu aifon."}, {"texto": "Te manda a un enlace."}, {"texto": "Y te pide la contraseña y el código."}]},
+  {"tipo": "titular", "modo": "calma", "insignia": "La verdad", "icono": "escudo",
+   "texto": "Apple *nunca* te pide enlaces, apps ni tu código", "sub": "lo dice en su página oficial de soporte", "tam": 84,
+   "lineas": [{"texto": "Apple dice que sus alertas reales nunca te piden enlaces, apps, ni tu código.", "voz": "Épol dice que sus alertas reales nunca te piden enlaces, aplicaciones, ni tu código."}]},
+  {"tipo": "checklist", "modo": "calma", "insignia": "Cómo comprobarlo", "texto": "La prueba de *10 segundos*",
+   "pasos": [
+    {"t": "No toques el enlace", "d": "cierra el mensaje"},
+    {"t": "Escribe tú: account.apple.com", "d": "a mano, en el navegador"},
+    {"t": "Si es real, aparece arriba", "d": "si no está ahí, era falsa"}],
+   "lineas": [{"texto": "Uno: no toques el enlace."}, {"texto": "Dos: escribe tú mismo account.apple.com.", "voz": "Dos: escribe tú mismo, acáunt punto épol punto com."}, {"texto": "Tres: si la alerta es real, aparece ahí arriba."}]},
+  {"tipo": "escudo", "modo": "calma", "insignia": "Cómo comprobarlo",
+   "texto": "¿Android? Lo mismo con tu *cuenta de Google*", "sub": "entra tú, nunca por el enlace",
+   "lineas": [{"texto": "Y si usas Android, haz lo mismo con tu cuenta de Google.", "voz": "Y si usas ándroid, haz lo mismo con tu cuenta de gúgol."}]},
+  {"tipo": "cta", "modo": "calma", "insignia": "Cómo comprobarlo", "agente": "guino", "iconos": ["compartir", "guardar"],
+   "texto": "Mándaselo a quien tiene *iPhone*", "sub": "y guárdalo para cuando te llegue",
+   "lineas": [{"texto": "Mándaselo a quien tiene iPhone, y guárdalo.", "voz": "Mándaselo a quien tiene aifon, y guárdalo."}]}
+ ]
+}

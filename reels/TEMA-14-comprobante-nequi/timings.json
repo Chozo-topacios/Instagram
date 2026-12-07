@@ -1,0 +1,71 @@
+{
+ "duration": 35.951,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Te mostró el pantallazo del pago.",
+   "start": 0.25,
+   "end": 2.108
+  },
+  {
+   "scene": 0,
+   "text": "Y la plata nunca llegó.",
+   "start": 2.228,
+   "end": 3.656
+  },
+  {
+   "scene": 1,
+   "text": "Te escribe: ya te transferí.",
+   "start": 4.006,
+   "end": 6.165
+  },
+  {
+   "scene": 1,
+   "text": "Te manda una foto del comprobante.",
+   "start": 6.285,
+   "end": 8.328
+  },
+  {
+   "scene": 1,
+   "text": "Y te apura para que entregues ya.",
+   "start": 8.448,
+   "end": 10.283
+  },
+  {
+   "scene": 2,
+   "text": "Hay programas que imitan la pantalla de pago de Nequi y Daviplata.",
+   "start": 10.633,
+   "end": 14.302
+  },
+  {
+   "scene": 3,
+   "text": "Hace unos días capturaron a dos personas en Guamal, Meta, por presuntas estafas así.",
+   "start": 14.652,
+   "end": 20.097
+  },
+  {
+   "scene": 4,
+   "text": "Uno: abre tu propia app y busca el movimiento.",
+   "start": 20.447,
+   "end": 23.755
+  },
+  {
+   "scene": 4,
+   "text": "Dos: ignora pantallazos y mensajes de texto.",
+   "start": 23.875,
+   "end": 27.045
+  },
+  {
+   "scene": 4,
+   "text": "Tres: si la plata no está en tu cuenta, no entregas.",
+   "start": 27.165,
+   "end": 30.66
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a quien vende por redes, y guárdalo para diciembre.",
+   "start": 31.01,
+   "end": 34.551
+  }
+ ]
+}

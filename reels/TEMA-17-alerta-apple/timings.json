@@ -1,0 +1,71 @@
+{
+ "duration": 35.289,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "¿Te llegó una alerta de Apple diciendo que te están espiando?",
+   "start": 0.25,
+   "end": 3.454
+  },
+  {
+   "scene": 0,
+   "text": "Si es falsa, te roba la cuenta.",
+   "start": 3.574,
+   "end": 5.931
+  },
+  {
+   "scene": 1,
+   "text": "Te dice que atacaron tu iPhone.",
+   "start": 6.281,
+   "end": 8.104
+  },
+  {
+   "scene": 1,
+   "text": "Te manda a un enlace.",
+   "start": 8.224,
+   "end": 9.559
+  },
+  {
+   "scene": 1,
+   "text": "Y te pide la contraseña y el código.",
+   "start": 9.679,
+   "end": 11.885
+  },
+  {
+   "scene": 2,
+   "text": "Apple dice que sus alertas reales nunca te piden enlaces, apps, ni tu código.",
+   "start": 12.235,
+   "end": 17.552
+  },
+  {
+   "scene": 3,
+   "text": "Uno: no toques el enlace.",
+   "start": 17.902,
+   "end": 19.609
+  },
+  {
+   "scene": 3,
+   "text": "Dos: escribe tú mismo account.apple.com.",
+   "start": 19.729,
+   "end": 23.56
+  },
+  {
+   "scene": 3,
+   "text": "Tres: si la alerta es real, aparece ahí arriba.",
+   "start": 23.68,
+   "end": 27.314
+  },
+  {
+   "scene": 4,
+   "text": "Y si usas Android, haz lo mismo con tu cuenta de Google.",
+   "start": 27.664,
+   "end": 31.066
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a quien tiene iPhone, y guárdalo.",
+   "start": 31.416,
+   "end": 33.889
+  }
+ ]
+}

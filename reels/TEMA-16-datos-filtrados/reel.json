@@ -1,0 +1,34 @@
+{
+ "handle": "@brechainvisible", "marca": "@brechainvisible", "fecha": "DIC 2026", "velocidad": 0.86,
+ "id": "TEMA-16", "titulo": "Filtraciones de datos: la estafa llega después",
+ "formato": "alerta", "tema": "neon", "subtitulos": "barra", "transicion": "fade",
+ "insignia": "Alerta global",
+ "escenas": [
+  {"tipo": "titular", "modo": "peligro", "icono": "usuario",
+   "texto": "Cuando una empresa pierde tus datos, la estafa llega *después*", "tam": 84,
+   "lineas": [{"texto": "Cuando una empresa pierde tus datos, la estafa no llega ese día."}, {"texto": "Llega después."}]},
+  {"tipo": "titular", "modo": "peligro", "icono": "robot",
+   "texto": "Hackearon *DoorDash* con ayuda de IA", "sub": "nombres, correos, teléfonos y direcciones", "tam": 92,
+   "lineas": [{"texto": "Hace unos días, DoorDash confirmó que usaron inteligencia artificial para robar datos de clientes.", "voz": "Hace unos días, dor dash confirmó que usaron inteligencia artificial para robar datos de clientes."}]},
+  {"tipo": "contador", "modo": "peligro", "icono": "alerta", "valor": 14, "sufijo": " M",
+   "etiqueta": "registros en la base robada a Woolworths, en Australia", "texto": "Y no fue el *único* caso", "tam": 240,
+   "lineas": [{"texto": "Y en Australia, a Woolworths le robaron una base de unos catorce millones de registros.", "voz": "Y en Australia, a gúlguors le robaron una base de unos catorce millones de registros."}]},
+  {"tipo": "chat", "modo": "peligro", "remitente": "Soporte de entregas", "detalle": "SMS · semanas después",
+   "mensajes": [
+    {"texto": "Hola *Laura*, tu pedido a Calle 8 #12 tuvo un problema", "alerta": "Sabe tu nombre"},
+    {"texto": "Confirma tu tarjeta aquí: [entregas-soporte.co]", "alerta": "Enlace falso"}],
+   "lineas": [{"texto": "Con esos datos, el mensaje falso sabe tu nombre y tu dirección."}, {"texto": "Y por eso le crees cuando te pide la tarjeta."}]},
+  {"tipo": "agente", "modo": "calma", "expresion": "calma",
+   "texto": "Según DoorDash, no se llevaron *contraseñas ni tarjetas*", "sub": "el peligro es caer en el mensaje que viene después", "tam": 58,
+   "lineas": [{"texto": "Calma: según la empresa, no se llevaron contraseñas ni tarjetas. El peligro es el mensaje que viene después."}]},
+  {"tipo": "checklist", "modo": "calma", "insignia": "Cómo protegerte", "texto": "Si tus datos *se filtraron*",
+   "pasos": [
+    {"t": "Desconfía si \"te conocen\"", "d": "tu nombre y dirección no prueban nada"},
+    {"t": "Entra tú a la app", "d": "nunca por el enlace del mensaje"},
+    {"t": "Activa la verificación en dos pasos", "d": "en tus cuentas importantes"}],
+   "lineas": [{"texto": "Uno: que sepan tu nombre no prueba nada."}, {"texto": "Dos: entra tú a la app, nunca por el enlace."}, {"texto": "Tres: activa la verificación en dos pasos."}]},
+  {"tipo": "cta", "modo": "calma", "insignia": "Cómo protegerte", "agente": "guino", "iconos": ["guardar", "compartir"],
+   "texto": "*Guárdalo* para la próxima filtración", "sub": "y mándaselo a quien pide domicilios",
+   "lineas": [{"texto": "Guárdalo para la próxima filtración."}]}
+ ]
+}

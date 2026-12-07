@@ -1,0 +1,32 @@
+{
+ "handle": "@brechainvisible", "marca": "@brechainvisible", "fecha": "DIC 2026", "velocidad": 0.86,
+ "id": "TEMA-14", "titulo": "Comprobante falso de Nequi o Daviplata",
+ "formato": "es-estafa", "tema": "terminal", "subtitulos": "caja", "transicion": "zoom",
+ "insignia": "¿Es estafa?",
+ "escenas": [
+  {"tipo": "titular", "modo": "peligro", "icono": "dinero",
+   "texto": "Te mostró el *pantallazo* del pago…", "sub": "*y la plata nunca llegó*", "tam": 92,
+   "lineas": [{"texto": "Te mostró el pantallazo del pago."}, {"texto": "Y la plata nunca llegó."}]},
+  {"tipo": "chat", "modo": "peligro", "remitente": "Comprador", "detalle": "WhatsApp · hoy",
+   "mensajes": [
+    {"texto": "Listo, ya te transferí 🙌", "alerta": "Solo lo dice"},
+    {"texto": "📷 comprobante_pago.jpg", "alerta": "Foto, no dinero"},
+    {"texto": "Entrégamelo *ya*, que voy de afán", "alerta": "Prisa"}],
+   "lineas": [{"texto": "Te escribe: ya te transferí."}, {"texto": "Te manda una foto del comprobante."}, {"texto": "Y te apura para que entregues ya."}]},
+  {"tipo": "agente", "modo": "peligro", "expresion": "lupa",
+   "texto": "Hay programas que *imitan* la pantalla de pago de Nequi y Daviplata", "sub": "el comprobante se ve perfecto", "tam": 58,
+   "lineas": [{"texto": "Hay programas que imitan la pantalla de pago de Nequi y Daviplata.", "voz": "Hay programas que imitan la pantalla de pago de néqui y daviplata."}]},
+  {"tipo": "titular", "modo": "peligro", "icono": "alerta",
+   "texto": "*2 capturados* en Guamal, Meta", "sub": "por presunta estafa con falsas transferencias de Nequi", "tam": 92,
+   "lineas": [{"texto": "Hace unos días capturaron a dos personas en Guamal, Meta, por presuntas estafas así.", "voz": "Este fin de semana capturaron a dos personas en guamal, meta, por presuntas estafas así."}]},
+  {"tipo": "checklist", "modo": "calma", "insignia": "Cómo protegerte", "texto": "Antes de *entregar*",
+   "pasos": [
+    {"t": "Abre TU app", "d": "y busca el movimiento en tu saldo"},
+    {"t": "Ignora pantallazos y SMS", "d": "se falsifican en segundos"},
+    {"t": "Sin plata en tu cuenta, no entregas", "d": "aunque te apuren"}],
+   "lineas": [{"texto": "Uno: abre tu propia app y busca el movimiento."}, {"texto": "Dos: ignora pantallazos y mensajes de texto."}, {"texto": "Tres: si la plata no está en tu cuenta, no entregas."}]},
+  {"tipo": "cta", "modo": "calma", "insignia": "Cómo protegerte", "agente": "guino", "iconos": ["compartir", "guardar"],
+   "texto": "Mándaselo a quien *vende por redes*", "sub": "y guárdalo para diciembre",
+   "lineas": [{"texto": "Mándaselo a quien vende por redes, y guárdalo para diciembre."}]}
+ ]
+}
