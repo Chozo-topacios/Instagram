@@ -1,0 +1,124 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-26",
+ "titulo": "Tu proveedor fue hackeado: el incidente también es tuyo (empresas)",
+ "formato": "agente-habla",
+ "tema": "neon",
+ "subtitulos": "karaoke",
+ "transicion": "slide",
+ "insignia": "Para empresas",
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "alerta",
+   "expresion2": "lupa",
+   "texto": "No te atacaron a ti. Atacaron a tu *proveedor*",
+   "sub": "y tus datos estaban ahí",
+   "tam": 60,
+   "lineas": [
+    {
+     "texto": "No te atacaron a ti. Atacaron a tu proveedor."
+    },
+    {
+     "texto": "Y tus datos estaban ahí."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "llave",
+   "texto": "Accenture investiga una intrusión en *un solo entorno*",
+   "sub": "los atacantes dicen tener credenciales de la nube",
+   "tam": 84,
+   "lineas": [
+    {
+     "texto": "Accenture investiga una intrusión que, según la empresa, afectó a un solo entorno.",
+     "voz": "Aksénchur investiga una intrusión que, según la empresa, afectó a un solo entorno."
+    },
+    {
+     "texto": "Los atacantes dicen tener credenciales de almacenamiento en la nube."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "neutral",
+   "mito": "Si el proveedor es grande, es seguro",
+   "realidad": "En Colombia, un proveedor expuso datos de clientes de BBVA y Nu",
+   "lineas": [
+    {
+     "texto": "Mito: si el proveedor es grande, es seguro."
+    },
+    {
+     "texto": "Realidad: en Colombia, un proveedor externo expuso datos de clientes de BBVA y Nu.",
+     "voz": "Realidad: en Colombia, un proveedor externo expuso datos de clientes de be be uve a, y nu."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "calma",
+   "texto": "Su incidente *también es tuyo*",
+   "sub": "prepara la respuesta antes de que pase",
+   "lineas": [
+    {
+     "texto": "Su incidente también es tuyo. Prepárate antes de que pase."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Revisa hoy",
+   "texto": "Riesgo de *terceros*",
+   "pasos": [
+    {
+     "t": "Inventario de datos por proveedor",
+     "d": "qué tiene cada uno y dónde"
+    },
+    {
+     "t": "Aviso obligatorio en el contrato",
+     "d": "con plazo definido"
+    },
+    {
+     "t": "Ante una alerta, rota las llaves",
+     "d": "y dales solo el acceso mínimo"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: sabe qué datos tiene cada proveedor."
+    },
+    {
+     "texto": "Dos: exige en el contrato que te avisen, con plazo."
+    },
+    {
+     "texto": "Tres: ante una alerta, cambia las llaves y credenciales compartidas."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Revisa hoy",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a quien *contrata proveedores*",
+   "sub": "y guárdalo",
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien contrata proveedores en tu empresa."
+    }
+   ]
+  }
+ ]
+}

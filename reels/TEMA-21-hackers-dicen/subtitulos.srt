@@ -1,0 +1,47 @@
+1
+00:00:00,250 --> 00:00:03,919
+Unos hackers dicen que robaron datos de Nvidia y de Accenture.
+
+2
+00:00:04,039 --> 00:00:05,269
+¿Ya te robaron a ti?
+
+3
+00:00:05,619 --> 00:00:07,930
+Accenture dice que lo está investigando.
+
+4
+00:00:08,050 --> 00:00:10,859
+Nvidia no respondió. Nada está confirmado.
+
+5
+00:00:11,209 --> 00:00:13,996
+Mito: si lo dicen los hackers, es verdad.
+
+6
+00:00:14,116 --> 00:00:18,864
+Realidad: es extorsión. A veces exageran, o reciclan datos viejos.
+
+7
+00:00:19,214 --> 00:00:22,175
+Mito: descargar la filtración no hace daño.
+
+8
+00:00:22,295 --> 00:00:27,937
+Realidad: puede traer programas maliciosos. Ecopetrol pidió no descargarla cuando le pasó.
+
+9
+00:00:28,287 --> 00:00:30,714
+Uno: espera la confirmación oficial.
+
+10
+00:00:30,834 --> 00:00:33,074
+Dos: no descargues filtraciones.
+
+11
+00:00:33,194 --> 00:00:35,992
+Tres: si confirman, cambia tu clave.
+
+12
+00:00:36,342 --> 00:00:39,071
+Mándaselo a quien comparte todo sin verificar.

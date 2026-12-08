@@ -1,0 +1,117 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-22",
+ "titulo": "Con tu cédula filtrada sacan créditos a tu nombre",
+ "formato": "alerta",
+ "tema": "noche",
+ "subtitulos": "karaoke",
+ "transicion": "zoom",
+ "insignia": "Alerta Colombia",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "usuario",
+   "texto": "Tus datos se filtraron hace meses…",
+   "sub": "*y el crédito te llega hoy*",
+   "tam": 92,
+   "lineas": [
+    {
+     "texto": "Tus datos se filtraron hace meses."
+    },
+    {
+     "texto": "Y el crédito te llega hoy."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "icono": "alerta",
+   "valor": 3300,
+   "etiqueta": "cuentas con datos descargados en el ataque a Ecopetrol",
+   "texto": "Pasa en *Colombia*",
+   "tam": 220,
+   "lineas": [
+    {
+     "texto": "En el ataque a Ecopetrol, en julio, se descargaron datos de unas tres mil trescientas cuentas."
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "modo": "peligro",
+   "etiqueta": "CRÉDITO A TU NOMBRE",
+   "texto": "Con tu *cédula y tus datos*",
+   "sub": "pueden intentar abrir créditos a tu nombre",
+   "lineas": [
+    {
+     "texto": "Con tu cédula y tus datos, un estafador puede intentar sacar créditos a tu nombre."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "calma",
+   "texto": "Lo bueno: lo puedes *vigilar gratis*",
+   "sub": "la ley te deja consultar tu historial de crédito",
+   "lineas": [
+    {
+     "texto": "Lo bueno: la ley te deja consultar gratis tu historial de crédito."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Haz esto *cada mes*",
+   "pasos": [
+    {
+     "t": "Consulta tu historial",
+     "d": "en las centrales de riesgo"
+    },
+    {
+     "t": "¿Un crédito que no es tuyo? Reclama ya",
+     "d": "a la entidad, y denuncia"
+    },
+    {
+     "t": "No mandes foto de tu cédula",
+     "d": "a quien no conoces"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: consulta tu historial en las centrales de riesgo."
+    },
+    {
+     "texto": "Dos: si ves un crédito que no es tuyo, reclama ya."
+    },
+    {
+     "texto": "Tres: no mandes foto de tu cédula a desconocidos."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "guardar",
+    "compartir"
+   ],
+   "texto": "*Guárdalo* y revisa tu historial este mes",
+   "sub": "y mándaselo a tu familia",
+   "lineas": [
+    {
+     "texto": "Guárdalo, y revisa tu historial este mes."
+    }
+   ]
+  }
+ ]
+}

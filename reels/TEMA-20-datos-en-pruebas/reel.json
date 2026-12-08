@@ -1,0 +1,122 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-20",
+ "titulo": "Datos reales en una base de pruebas (Rakuten)",
+ "formato": "truco",
+ "tema": "neon",
+ "subtitulos": "caja",
+ "transicion": "fade",
+ "insignia": "Alerta global",
+ "escenas": [
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "icono": "alerta",
+   "valor": 4410000,
+   "etiqueta": "registros robados a Rakuten Securities (Japón)",
+   "texto": "Robados de una base de *pruebas*",
+   "tam": 170,
+   "lineas": [
+    {
+     "texto": "Más de cuatro millones de registros robados de una base que era solo para pruebas."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "lupa",
+   "texto": "Tenían *datos reales* en pruebas… y un hueco en su filtro web",
+   "sub": "por ahí entró una inyección SQL",
+   "tam": 58,
+   "lineas": [
+    {
+     "texto": "La empresa tenía datos reales de clientes en su entorno de pruebas."
+    },
+    {
+     "texto": "Y un hueco para saltarse su filtro de seguridad web."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "icono": "usuario",
+   "texto": "Eso no lo controlas *tú*",
+   "sub": "pero sí puedes saber si tus datos ya andan sueltos",
+   "tam": 100,
+   "lineas": [
+    {
+     "texto": "Eso no lo controlas tú. Pero sí puedes saber si tus datos ya se filtraron."
+    }
+   ]
+  },
+  {
+   "tipo": "telefono",
+   "modo": "calma",
+   "insignia": "30 s",
+   "infectado": false,
+   "pantalla": "¿Me filtraron?",
+   "texto": "Entra a *haveibeenpwned.com*",
+   "lineas": [
+    {
+     "texto": "Entra a haveibeenpwned.com y escribe tu correo.",
+     "voz": "Entra a jav ai bin pond punto com, y escribe tu correo."
+    }
+   ],
+   "insignia_sub": "gratis"
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Si *apareces*",
+   "pasos": [
+    {
+     "t": "Cambia esas contraseñas",
+     "d": "empieza por correo y banco"
+    },
+    {
+     "t": "No repitas claves",
+     "d": "usa un gestor de contraseñas"
+    },
+    {
+     "t": "Activa la verificación en dos pasos",
+     "d": "en correo, banco y redes"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: cambia esas contraseñas."
+    },
+    {
+     "texto": "Dos: no repitas claves."
+    },
+    {
+     "texto": "Tres: activa la verificación en dos pasos."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "guardar",
+    "compartir"
+   ],
+   "texto": "*Guárdalo* y revisa tu correo hoy",
+   "sub": "y mándaselo a quien usa la misma clave para todo",
+   "lineas": [
+    {
+     "texto": "Guárdalo, y mándaselo a quien usa la misma clave para todo."
+    }
+   ]
+  }
+ ]
+}

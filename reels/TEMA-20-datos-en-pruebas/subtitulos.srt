@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:04,743
+Más de cuatro millones de registros robados de una base que era solo para pruebas.
+
+2
+00:00:05,093 --> 00:00:08,843
+La empresa tenía datos reales de clientes en su entorno de pruebas.
+
+3
+00:00:08,963 --> 00:00:11,866
+Y un hueco para saltarse su filtro de seguridad web.
+
+4
+00:00:12,216 --> 00:00:16,558
+Eso no lo controlas tú. Pero sí puedes saber si tus datos ya se filtraron.
+
+5
+00:00:16,908 --> 00:00:20,379
+Entra a haveibeenpwned.com y escribe tu correo.
+
+6
+00:00:20,729 --> 00:00:22,923
+Uno: cambia esas contraseñas.
+
+7
+00:00:23,043 --> 00:00:25,029
+Dos: no repitas claves.
+
+8
+00:00:25,149 --> 00:00:28,005
+Tres: activa la verificación en dos pasos.
+
+9
+00:00:28,355 --> 00:00:32,407
+Guárdalo, y mándaselo a quien usa la misma clave para todo.

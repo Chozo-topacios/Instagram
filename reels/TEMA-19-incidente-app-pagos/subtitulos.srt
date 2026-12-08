@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:04,035
+Tu app de pagos te avisa: tuvimos un incidente de seguridad.
+
+2
+00:00:04,155 --> 00:00:05,351
+¿Y ahora qué haces?
+
+3
+00:00:05,701 --> 00:00:11,459
+En Colombia, la fintech de pagos Cobre confirmó un incidente el diecinueve de noviembre.
+
+4
+00:00:11,579 --> 00:00:14,900
+Y asegura que el dinero de sus clientes no se vio afectado.
+
+5
+00:00:15,250 --> 00:00:18,454
+Al día siguiente, alguien te llama por el incidente.
+
+6
+00:00:18,574 --> 00:00:21,732
+Y te pide el código que te llegó, para proteger tu cuenta.
+
+7
+00:00:22,082 --> 00:00:25,298
+El incidente puede ser real. Esa llamada, no.
+
+8
+00:00:25,648 --> 00:00:27,587
+Uno: revisa tus movimientos.
+
+9
+00:00:27,707 --> 00:00:29,413
+Dos: cambia tu clave.
+
+10
+00:00:29,533 --> 00:00:32,297
+Tres: habla solo por los canales oficiales.
+
+11
+00:00:32,647 --> 00:00:34,841
+Mándaselo a quien paga todo por app.

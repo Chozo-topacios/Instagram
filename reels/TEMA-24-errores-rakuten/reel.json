@@ -1,0 +1,145 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-24",
+ "titulo": "3 errores que causaron la filtración de Rakuten (empresas)",
+ "formato": "top3",
+ "tema": "terminal",
+ "subtitulos": "caja",
+ "transicion": "glitch",
+ "insignia": "Para empresas",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "alerta",
+   "texto": "El error no fue *el hacker*",
+   "sub": "fueron 3 decisiones internas",
+   "tam": 100,
+   "lineas": [
+    {
+     "texto": "En esta filtración, el error no fue el hacker."
+    },
+    {
+     "texto": "Fueron tres decisiones internas."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "icono": "ojo",
+   "valor": 20,
+   "sufijo": " días",
+   "etiqueta": "entre la intrusión y la detección en Rakuten Securities",
+   "texto": "Caso *Rakuten*, Japón",
+   "tam": 220,
+   "lineas": [
+    {
+     "texto": "En Rakuten Securities pasaron veinte días entre la intrusión y la detección."
+    }
+   ]
+  },
+  {
+   "tipo": "top",
+   "modo": "peligro",
+   "texto": "3 errores que *se repiten*",
+   "cuenta_atras": true,
+   "items": [
+    {
+     "t": "Datos reales en pruebas",
+     "d": "sin enmascarar y sin aprobación",
+     "icono": "usuario"
+    },
+    {
+     "t": "Tráfico que se saltaba el WAF",
+     "d": "el servidor aceptaba conexiones directas",
+     "icono": "escudo"
+    },
+    {
+     "t": "Menos vigilancia en pruebas",
+     "d": "que en producción",
+     "icono": "ojo"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Tres: datos reales de clientes en el entorno de pruebas."
+    },
+    {
+     "texto": "Dos: tráfico que podía saltarse el firewall web.",
+     "voz": "Dos: tráfico que podía saltarse el fáiar-guol web."
+    },
+    {
+     "texto": "Uno: menos vigilancia en pruebas que en producción."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "lupa",
+   "texto": "Una *inyección SQL* en una API de pruebas",
+   "sub": "y se llevaron 4,4 millones de registros",
+   "tam": 60,
+   "lineas": [
+    {
+     "texto": "Por ahí entró una inyección SQL a una API de pruebas.",
+     "voz": "Por ahí entró una inyección ese cu ele, a una a pe i de pruebas."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Revisa hoy",
+   "texto": "En tu empresa, *hoy*",
+   "pasos": [
+    {
+     "t": "Enmascara los datos de pruebas",
+     "d": "o usa datos sintéticos"
+    },
+    {
+     "t": "Que todo pase por el WAF",
+     "d": "bloquea el acceso directo al servidor"
+    },
+    {
+     "t": "Vigila pruebas como producción",
+     "d": "mismas alertas y registros"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: enmascara los datos de pruebas."
+    },
+    {
+     "texto": "Dos: que todo el tráfico pase por el WAF.",
+     "voz": "Dos: que todo el tráfico pase por el uaf."
+    },
+    {
+     "texto": "Tres: vigila pruebas igual que producción."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Revisa hoy",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a tu *equipo de TI*",
+   "sub": "y guárdalo para la próxima auditoría",
+   "lineas": [
+    {
+     "texto": "Mándaselo a tu equipo de TI.",
+     "voz": "Mándaselo a tu equipo de tecnología."
+    }
+   ]
+  }
+ ]
+}

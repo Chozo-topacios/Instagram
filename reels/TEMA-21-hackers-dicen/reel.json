@@ -1,0 +1,127 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-21",
+ "titulo": "Los hackers dicen que robaron datos: ¿es verdad?",
+ "formato": "mito-realidad",
+ "tema": "papel",
+ "subtitulos": "barra",
+ "transicion": "slide",
+ "insignia": "Mito o realidad",
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "alerta",
+   "texto": "\"Hackeamos a *Nvidia* y a *Accenture*\"",
+   "sub": "eso dicen unos hackers. ¿Ya te robaron a ti?",
+   "tam": 88,
+   "lineas": [
+    {
+     "texto": "Unos hackers dicen que robaron datos de Nvidia y de Accenture.",
+     "voz": "Unos hackers dicen que robaron datos de envidia y de aksénchur."
+    },
+    {
+     "texto": "¿Ya te robaron a ti?"
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "neutral",
+   "expresion": "lupa",
+   "expresion2": "pensando",
+   "texto": "Accenture lo *investiga*. Nvidia no respondió.",
+   "sub": "nada está confirmado todavía",
+   "tam": 60,
+   "lineas": [
+    {
+     "texto": "Accenture dice que lo está investigando.",
+     "voz": "Aksénchur dice que lo está investigando."
+    },
+    {
+     "texto": "Nvidia no respondió. Nada está confirmado.",
+     "voz": "Envidia no respondió. Nada está confirmado."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "neutral",
+   "mito": "Si lo dicen los hackers, es verdad",
+   "realidad": "Es extorsión: a veces exageran o reciclan datos viejos",
+   "lineas": [
+    {
+     "texto": "Mito: si lo dicen los hackers, es verdad."
+    },
+    {
+     "texto": "Realidad: es extorsión. A veces exageran, o reciclan datos viejos."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "neutral",
+   "mito": "Descargar la filtración no hace daño",
+   "realidad": "Puede traer malware. Ecopetrol pidió no descargarla",
+   "lineas": [
+    {
+     "texto": "Mito: descargar la filtración no hace daño."
+    },
+    {
+     "texto": "Realidad: puede traer programas maliciosos. Ecopetrol pidió no descargarla cuando le pasó."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Qué hacer",
+   "texto": "Cuando leas *\"hackearon a…\"*",
+   "pasos": [
+    {
+     "t": "Espera la confirmación oficial",
+     "d": "de la empresa, no del grupo"
+    },
+    {
+     "t": "No descargues \"filtraciones\"",
+     "d": "ni pagues por \"borrar tus datos\""
+    },
+    {
+     "t": "Si confirman, cambia tu clave",
+     "d": "y vigila tus cuentas"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: espera la confirmación oficial."
+    },
+    {
+     "texto": "Dos: no descargues filtraciones."
+    },
+    {
+     "texto": "Tres: si confirman, cambia tu clave."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Qué hacer",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a quien *comparte todo sin verificar*",
+   "sub": "y guárdalo",
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien comparte todo sin verificar."
+    }
+   ]
+  }
+ ]
+}

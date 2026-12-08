@@ -1,0 +1,132 @@
+{
+ "handle": "@brechainvisible",
+ "marca": "@brechainvisible",
+ "fecha": "DIC 2026",
+ "velocidad": 0.86,
+ "id": "TEMA-19",
+ "titulo": "Tu app de pagos confirmó un incidente",
+ "formato": "agente-habla",
+ "tema": "terminal",
+ "subtitulos": "barra",
+ "transicion": "glitch",
+ "insignia": "Alerta Colombia",
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "alerta",
+   "expresion2": "lupa",
+   "texto": "Tu app de pagos dice: *tuvimos un incidente*",
+   "sub": "¿y ahora qué haces?",
+   "lineas": [
+    {
+     "texto": "Tu app de pagos te avisa: tuvimos un incidente de seguridad."
+    },
+    {
+     "texto": "¿Y ahora qué haces?"
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "alerta",
+   "texto": "Pasó en Colombia el *19 de noviembre*",
+   "sub": "la fintech Cobre confirmó un incidente y dice que los fondos están protegidos",
+   "tam": 92,
+   "lineas": [
+    {
+     "texto": "En Colombia, la fintech de pagos Cobre confirmó un incidente el diecinueve de noviembre.",
+     "voz": "En Colombia, la fintech de pagos, Cobre, confirmó un incidente el diecinueve de noviembre."
+    },
+    {
+     "texto": "Y asegura que el dinero de sus clientes no se vio afectado."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "+57 300 ••• 4411",
+   "detalle": "Llamada · al día siguiente",
+   "mensajes": [
+    {
+     "texto": "Le hablamos por el *incidente de seguridad*",
+     "alerta": "Usa la noticia"
+    },
+    {
+     "texto": "Para proteger su cuenta, dígame el *código* que le llegó",
+     "alerta": "Pide el código"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Al día siguiente, alguien te llama por el incidente."
+    },
+    {
+     "texto": "Y te pide el código que te llegó, para proteger tu cuenta."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "calma",
+   "texto": "El incidente puede ser real. *La llamada, no.*",
+   "sub": "ninguna empresa te pide tus códigos",
+   "lineas": [
+    {
+     "texto": "El incidente puede ser real. Esa llamada, no."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "texto": "Si tu app reporta *un incidente*",
+   "pasos": [
+    {
+     "t": "Revisa tus movimientos",
+     "d": "hoy y durante las próximas semanas"
+    },
+    {
+     "t": "Cambia tu clave",
+     "d": "y activa la verificación en dos pasos"
+    },
+    {
+     "t": "Solo canales oficiales",
+     "d": "nunca con quien te llama"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: revisa tus movimientos."
+    },
+    {
+     "texto": "Dos: cambia tu clave."
+    },
+    {
+     "texto": "Tres: habla solo por los canales oficiales."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "insignia": "Cómo protegerte",
+   "agente": "guino",
+   "iconos": [
+    "compartir",
+    "guardar"
+   ],
+   "texto": "Mándaselo a quien *paga todo por app*",
+   "sub": "y guárdalo",
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien paga todo por app."
+    }
+   ]
+  }
+ ]
+}

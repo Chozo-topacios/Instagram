@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:03,292
+En esta filtración, el error no fue el hacker.
+
+2
+00:00:03,412 --> 00:00:05,293
+Fueron tres decisiones internas.
+
+3
+00:00:05,643 --> 00:00:09,903
+En Rakuten Securities pasaron veinte días entre la intrusión y la detección.
+
+4
+00:00:10,253 --> 00:00:13,771
+Tres: datos reales de clientes en el entorno de pruebas.
+
+5
+00:00:13,891 --> 00:00:17,444
+Dos: tráfico que podía saltarse el firewall web.
+
+6
+00:00:17,564 --> 00:00:20,606
+Uno: menos vigilancia en pruebas que en producción.
+
+7
+00:00:20,956 --> 00:00:25,542
+Por ahí entró una inyección SQL a una API de pruebas.
+
+8
+00:00:25,892 --> 00:00:28,295
+Uno: enmascara los datos de pruebas.
+
+9
+00:00:28,415 --> 00:00:31,097
+Dos: que todo el tráfico pase por el WAF.
+
+10
+00:00:31,217 --> 00:00:33,794
+Tres: vigila pruebas igual que producción.
+
+11
+00:00:34,144 --> 00:00:36,327
+Mándaselo a tu equipo de TI.

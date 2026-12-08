@@ -1,0 +1,71 @@
+{
+ "duration": 44.751,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "No te atacaron a ti. Atacaron a tu proveedor.",
+   "start": 0.25,
+   "end": 2.978
+  },
+  {
+   "scene": 0,
+   "text": "Y tus datos estaban ahí.",
+   "start": 3.098,
+   "end": 4.584
+  },
+  {
+   "scene": 1,
+   "text": "Accenture investiga una intrusión que, según la empresa, afectó a un solo entorno.",
+   "start": 4.934,
+   "end": 10.403
+  },
+  {
+   "scene": 1,
+   "text": "Los atacantes dicen tener credenciales de almacenamiento en la nube.",
+   "start": 10.523,
+   "end": 14.342
+  },
+  {
+   "scene": 2,
+   "text": "Mito: si el proveedor es grande, es seguro.",
+   "start": 14.692,
+   "end": 17.874
+  },
+  {
+   "scene": 2,
+   "text": "Realidad: en Colombia, un proveedor externo expuso datos de clientes de BBVA y Nu.",
+   "start": 17.994,
+   "end": 24.356
+  },
+  {
+   "scene": 3,
+   "text": "Su incidente también es tuyo. Prepárate antes de que pase.",
+   "start": 24.706,
+   "end": 28.328
+  },
+  {
+   "scene": 4,
+   "text": "Uno: sabe qué datos tiene cada proveedor.",
+   "start": 28.678,
+   "end": 31.476
+  },
+  {
+   "scene": 4,
+   "text": "Dos: exige en el contrato que te avisen, con plazo.",
+   "start": 31.596,
+   "end": 35.137
+  },
+  {
+   "scene": 4,
+   "text": "Tres: ante una alerta, cambia las llaves y credenciales compartidas.",
+   "start": 35.257,
+   "end": 40.157
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a quien contrata proveedores en tu empresa.",
+   "start": 40.507,
+   "end": 43.351
+  }
+ ]
+}

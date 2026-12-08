@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:02,978
+No te atacaron a ti. Atacaron a tu proveedor.
+
+2
+00:00:03,098 --> 00:00:04,584
+Y tus datos estaban ahí.
+
+3
+00:00:04,934 --> 00:00:10,403
+Accenture investiga una intrusión que, según la empresa, afectó a un solo entorno.
+
+4
+00:00:10,523 --> 00:00:14,342
+Los atacantes dicen tener credenciales de almacenamiento en la nube.
+
+5
+00:00:14,692 --> 00:00:17,874
+Mito: si el proveedor es grande, es seguro.
+
+6
+00:00:17,994 --> 00:00:24,356
+Realidad: en Colombia, un proveedor externo expuso datos de clientes de BBVA y Nu.
+
+7
+00:00:24,706 --> 00:00:28,328
+Su incidente también es tuyo. Prepárate antes de que pase.
+
+8
+00:00:28,678 --> 00:00:31,476
+Uno: sabe qué datos tiene cada proveedor.
+
+9
+00:00:31,596 --> 00:00:35,137
+Dos: exige en el contrato que te avisen, con plazo.
+
+10
+00:00:35,257 --> 00:00:40,157
+Tres: ante una alerta, cambia las llaves y credenciales compartidas.
+
+11
+00:00:40,507 --> 00:00:43,351
+Mándaselo a quien contrata proveedores en tu empresa.

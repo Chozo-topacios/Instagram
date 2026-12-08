@@ -20,7 +20,13 @@ Añade una fila por reel producido. Úsalo para la **regla de variedad** (mira l
 | TEMA-16 | 2026-12-07 | Filtraciones de datos (DoorDash con IA, Woolworths) | alerta | neon | barra | fade | ☐ | |
 | TEMA-17 | 2026-12-07 | La falsa alerta de amenaza de Apple | truco | papel | caja | slide | ☐ | |
 | TEMA-18 | 2026-12-07 | Anuncios estafa en Instagram y Facebook (UE vs. Meta) | mito-realidad | noche | karaoke | zoom | ☐ | conclusiones preliminares, sin multa |
+| TEMA-19 | 2026-12-08 | Tu app de pagos confirmó un incidente (Cobre, Colombia) | agente-habla | terminal | barra | glitch | ☐ | |
+| TEMA-20 | 2026-12-08 | Datos reales en base de pruebas (Rakuten) + Have I Been Pwned | truco | neon | caja | fade | ☐ | |
+| TEMA-21 | 2026-12-08 | "Los hackers dicen…": reclamos de ransomware (Accenture, Nvidia) | mito-realidad | papel | barra | slide | ☐ | no confirmados |
+| TEMA-22 | 2026-12-08 | Cédula filtrada y créditos a tu nombre (Ecopetrol) | alerta | noche | karaoke | zoom | ☐ | caso de julio-2026 |
+| TEMA-24 | 2026-12-08 | Empresas: 3 errores de la filtración de Rakuten (WAF, datos en pruebas) | top3 | terminal | caja | glitch | ☐ | serie para empresas |
+| TEMA-26 | 2026-12-08 | Empresas: tu proveedor fue hackeado (riesgo de terceros) | agente-habla | neon | karaoke | slide | ☐ | serie para empresas |
 
-_TEMA-08 y TEMA-10 se descartaron en la Fase 1 (fuente no confiable)._
+_TEMA-08 y TEMA-10 se descartaron en la Fase 1 (fuente no confiable). TEMA-23 se descartó (repetía TEMA-01). TEMA-25 (primeras 24 h de un incidente) quedó pendiente: falta verificar el plazo de reporte a la SIC._
 
-**Siguiente ID libre:** TEMA-19
+**Siguiente ID libre:** TEMA-27
