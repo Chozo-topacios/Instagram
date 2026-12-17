@@ -40,5 +40,5 @@ def ts(s):
     ms = int(round(s * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000)
     return f"{h:02}:{m:02}:{s:02},{ms:03}"
 (reel / "subtitulos.srt").write_text("\n".join(f"{i+1}\n{ts(l['start'])} --> {ts(l['end'])}\n{l['text']}\n" for i, l in enumerate(timeline)))
-print(f"duración total: {total:.2f}s  (objetivo 30–45 s)")
+print(f"duración total: {total:.2f}s  (objetivo 20–35 s)")
 for l in timeline: print(f"{l['start']:6.2f}-{l['end']:6.2f} [esc {l['scene']}] {l['text']}")

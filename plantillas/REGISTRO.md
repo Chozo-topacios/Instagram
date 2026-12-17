@@ -1,6 +1,8 @@
 # Registro de reels
 
-Añade una fila por reel producido. Úsalo para la **regla de variedad** (mira las 3 últimas filas) y para el siguiente ID libre.
+Añade una fila por reel producido (los reels de Flechazo van en la sección del final). Úsalo para la **regla de variedad** (mira las 3 últimas filas) y para el siguiente ID libre.
+
+## Brecha Invisible (ciberseguridad, concepto anterior, cerrado)
 
 | ID | Fecha | Tema | Formato | Tema visual | Subtítulos | Transición | Publicado | Notas / métricas |
 |---|---|---|---|---|---|---|---|---|
@@ -28,5 +30,12 @@ Añade una fila por reel producido. Úsalo para la **regla de variedad** (mira l
 | TEMA-26 | 2026-12-08 | Empresas: tu proveedor fue hackeado (riesgo de terceros) | agente-habla | neon | karaoke | slide | ☐ | serie para empresas |
 
 _TEMA-08 y TEMA-10 se descartaron en la Fase 1 (fuente no confiable). TEMA-23 se descartó (repetía TEMA-01). TEMA-25 (primeras 24 h de un incidente) quedó pendiente: falta verificar el plazo de reporte a la SIC._
+
+## Flechazo (soltería y citas), desde dic-2026
+
+La numeración de IDs continúa la del concepto anterior. Para la regla de variedad mira solo esta tabla.
+
+| ID | Fecha | Tema | Formato | Tema visual | Subtítulos | Transición | Publicado | Notas / métricas |
+|---|---|---|---|---|---|---|---|---|
 
 **Siguiente ID libre:** TEMA-27

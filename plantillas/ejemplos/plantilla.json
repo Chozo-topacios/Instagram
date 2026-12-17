@@ -1,123 +1,77 @@
 {
  "id": "TEMA-XX",
  "titulo": "Título interno",
- "formato": "alerta",
- "tema": "noche",
+ "formato": "cupi-habla",
+ "tema": "amor",
  "subtitulos": "caja",
- "transicion": "fade",
- "insignia": "Alerta de ciberseguridad",
- "handle": "@brechainvisible",
+ "transicion": "zoom",
+ "insignia": "Citas",
+ "personaje": "cupi",
+ "marca": "@flechazo.latam",
+ "handle": "@flechazo.latam",
  "fecha": "MES AAAA",
  "velocidad": 0.86,
  "escenas": [
   {
-   "tipo": "titular",
+   "tipo": "agente",
    "modo": "peligro",
-   "icono": "alerta",
-   "texto": "Gancho con *palabra clave*",
-   "sub": "segunda frase",
+   "expresion": "sorprendido",
+   "expresion2": "ups",
+   "texto": "¿Te dejó en *visto* 3 días?",
    "lineas": [
-    {
-     "texto": "Frase 1 del gancho",
-     "voz": "pronunciación opcional"
-    },
-    {
-     "texto": "Frase 2"
-    }
+    {"texto": "¿Te dejó en visto tres días?"},
+    {"texto": "Y luego volvió como si nada."}
    ]
   },
   {
-   "tipo": "contador",
-   "modo": "peligro",
-   "valor": 100,
-   "prefijo": "+",
-   "etiqueta": "lo que mide el número",
-   "puntos": true,
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "corazonroto",
+   "texto": "Eso se llama *breadcrumbing*",
+   "sub": "migajas para que no te vayas",
    "lineas": [
-    {
-     "texto": "Explica la cifra."
-    }
+    {"texto": "Eso se llama breadcrumbing.", "voz": "Eso se llama brédcramin."},
+    {"texto": "Migajas para que no te vayas."}
    ]
   },
   {
    "tipo": "chat",
    "modo": "peligro",
-   "remitente": "Banco",
-   "detalle": "SMS",
+   "remitente": "Tu match",
+   "detalle": "en línea hace 3 días",
    "mensajes": [
-    {
-     "texto": "Mensaje 1",
-     "alerta": "Bandera roja"
-    },
-    {
-     "texto": "Abre [enlace-falso.com]",
-     "alerta": "Enlace raro"
-    }
+    {"texto": "holaa perdí el cel jaja", "alerta": "Red flag"},
+    {"texto": "y qué tal todo? 👀", "alerta": "Cero plan"}
    ],
    "lineas": [
-    {
-     "texto": "Línea por mensaje 1"
-    },
-    {
-     "texto": "Línea por mensaje 2"
-    }
-   ]
-  },
-  {
-   "tipo": "escudo",
-   "modo": "calma",
-   "insignia": "Cómo protegerte",
-   "texto": "La *solución*",
-   "sub": "en pocas palabras",
-   "lineas": [
-    {
-     "texto": "Mensaje de calma."
-    },
-    {
-     "texto": "Qué hacer en una frase."
-    }
+    {"texto": "Vuelve con una excusa."},
+    {"texto": "Y nunca propone nada."}
    ]
   },
   {
    "tipo": "checklist",
    "modo": "calma",
-   "texto": "Haz esto *hoy*",
+   "texto": "La *jugada*",
    "pasos": [
-    {
-     "t": "Paso 1",
-     "d": "detalle"
-    },
-    {
-     "t": "Paso 2"
-    },
-    {
-     "t": "Paso 3"
-    }
+    {"t": "Responde corto", "d": "sin reclamar"},
+    {"t": "Propón un plan concreto"},
+    {"t": "Si no lo acepta, suéltalo"}
    ],
    "lineas": [
-    {
-     "texto": "Uno: …"
-    },
-    {
-     "texto": "Dos: …"
-    },
-    {
-     "texto": "Tres: …"
-    }
+    {"texto": "Uno: responde corto, sin reclamar."},
+    {"texto": "Dos: propón un plan concreto."},
+    {"texto": "Tres: si no lo acepta, suéltalo."}
    ]
   },
   {
    "tipo": "cta",
    "modo": "calma",
-   "texto": "*Guárdalo* y compártelo",
-   "sub": "con quien …",
+   "agente": "guino",
+   "iconos": ["compartir", "guardar"],
+   "texto": "*Mándaselo* a quien sigue esperando",
    "lineas": [
-    {
-     "texto": "Guarda este video y compártelo con …"
-    }
-   ],
-   "agente": "guino"
+    {"texto": "Mándaselo a quien sigue esperando ese mensaje."}
+   ]
   }
- ],
- "marca": "@brechainvisible"
+ ]
 }

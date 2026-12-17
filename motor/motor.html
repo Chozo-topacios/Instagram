@@ -34,6 +34,7 @@
   #date{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:32px;font-weight:900;color:var(--ink);letter-spacing:.5px}
   #date .mk{width:74px;height:74px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 40%,#ff2e8899,#3a1460 55%,#07030f);border:3px solid var(--line)}
   #date .mk svg{width:100%;height:100%}
+  body.cupi #date .mk{background:radial-gradient(circle at 50% 40%,#fff4f8,#ffc2d6 70%,#ff8cb4)}
   /* escenas */
   .scene{position:absolute;left:0;right:0;top:230px;height:1000px;opacity:0;visibility:hidden}
   .col{position:absolute;left:60px;right:60px;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;gap:34px;text-align:center}
@@ -100,6 +101,9 @@ const THEMES={
   noche:{bg:"#070b16",bg2:"#0d1630",ink:"#f4f7ff",mute:"#8d9bc0",panel:"rgba(255,255,255,.06)",line:"rgba(58,212,255,.13)",peligro:"#ff3b5c",calma:"#2ee59d",neutral:"#3ad4ff",acento:"#ffd23f",hl:"#ffd23f",capbg:"rgba(5,8,18,.84)",vign:"rgba(0,0,0,.65)",fondo:"grid",scan:true},
   neon:{bg:"#0d0418",bg2:"#26093f",ink:"#ffffff",mute:"#b9a0dc",panel:"rgba(255,255,255,.07)",line:"rgba(255,255,255,.14)",peligro:"#ff2e88",calma:"#00f5c4",neutral:"#8b6bff",acento:"#00e5ff",hl:"#00e5ff",capbg:"rgba(13,4,24,.84)",vign:"rgba(0,0,0,.6)",fondo:"blobs",scan:false},
   papel:{bg:"#efe9dc",bg2:"#fffdf7",ink:"#15171d",mute:"#585d6b",panel:"rgba(255,255,255,.75)",line:"rgba(20,23,29,.12)",peligro:"#e0322f",calma:"#0c9a5f",neutral:"#2251ff",acento:"#ff8a00",hl:"#2251ff",capbg:"rgba(255,255,255,.94)",vign:"rgba(80,60,30,.18)",fondo:"dots",scan:false},
+  amor:{bg:"#17061a",bg2:"#3a0b35",ink:"#fff4f8",mute:"#d8a6c4",panel:"rgba(255,255,255,.07)",line:"rgba(255,95,162,.18)",peligro:"#ff2a4d",calma:"#ff8cc0",neutral:"#c78bff",acento:"#ffcf5c",hl:"#ffcf5c",capbg:"rgba(23,6,26,.86)",vign:"rgba(0,0,0,.55)",fondo:"blobs",scan:false},
+  rosa:{bg:"#ffe9f0",bg2:"#fff8fb",ink:"#2b0a1d",mute:"#8a5a73",panel:"rgba(255,255,255,.8)",line:"rgba(224,20,79,.12)",peligro:"#e0144f",calma:"#d6336c",neutral:"#7b3fe4",acento:"#ff7a1a",hl:"#e0144f",capbg:"rgba(255,255,255,.95)",vign:"rgba(160,40,90,.14)",fondo:"dots",scan:false},
+  atardecer:{bg:"#2a0b2e",bg2:"#7a1f4a",ink:"#fff7ef",mute:"#f3c1b0",panel:"rgba(255,255,255,.08)",line:"rgba(255,179,107,.2)",peligro:"#ff3b5c",calma:"#ffb36b",neutral:"#ff6fa8",acento:"#ffe066",hl:"#ffe066",capbg:"rgba(42,11,46,.86)",vign:"rgba(0,0,0,.5)",fondo:"blobs",scan:false},
   terminal:{bg:"#010503",bg2:"#05160b",ink:"#d9ffe7",mute:"#62a97b",panel:"rgba(57,255,136,.06)",line:"rgba(57,255,136,.18)",peligro:"#ff4d4d",calma:"#39ff88",neutral:"#39ff88",acento:"#e6ff3a",hl:"#e6ff3a",capbg:"rgba(1,8,4,.88)",vign:"rgba(0,0,0,.7)",fondo:"terminal",scan:true}
 };
 const TH=THEMES[SPEC.tema]||THEMES.noche;
@@ -111,6 +115,7 @@ if(TH.fondo==="blobs") $("bg").innerHTML=`<i style="background:${TH.peligro};lef
 if(!TH.scan) $("scanfx").style.display="none";
 $("cap").className=""; document.body.classList.add("cap-"+(SPEC.subtitulos||"caja"));
 const MARCA=SPEC.marca===undefined?"@brechainvisible":SPEC.marca;
+if(SPEC.personaje==="cupi")document.body.classList.add("cupi");
 $("date").innerHTML=MARCA?`<span>${esc(MARCA)}</span><span class="mk">${agenteSVG("neutral",{id:"mk"})}</span>`:esc(SPEC.fecha||"");
 $("handle").textContent=SPEC.handle||"";
 const MODE=m=>TH[m]||TH.neutral;
@@ -132,6 +137,10 @@ const IC={
  tarjeta:'<rect x="16" y="42" width="168" height="116" rx="16" fill="none" stroke="currentColor" stroke-width="13"/><path d="M16 78 H184" stroke="currentColor" stroke-width="18"/><rect x="36" y="114" width="50" height="18" rx="6" fill="currentColor"/>',
  telefono:'<rect x="56" y="14" width="88" height="172" rx="20" fill="none" stroke="currentColor" stroke-width="13"/><rect x="86" y="28" width="28" height="8" rx="4" fill="currentColor"/><circle cx="100" cy="162" r="8" fill="currentColor"/>',
  bomba:'<circle cx="88" cy="118" r="62" fill="none" stroke="currentColor" stroke-width="14"/><path d="M128 72 L150 50" stroke="currentColor" stroke-width="16" stroke-linecap="round"/><path d="M158 42 l12 -12 M164 52 l18 -2 M150 34 l2 -18" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>',
+ corazon:'<path d="M100 172 C40 132 18 96 22 66 C26 38 50 24 72 26 C86 28 96 36 100 48 C104 36 114 28 128 26 C150 24 174 38 178 66 C182 96 160 132 100 172Z" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round"/>',
+ corazonroto:'<path d="M100 172 C40 132 18 96 22 66 C26 38 50 24 72 26 C86 28 96 36 100 48 C104 36 114 28 128 26 C150 24 174 38 178 66 C182 96 160 132 100 172Z" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round"/><path d="M100 48 L86 84 L112 104 L94 140" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>',
+ flecha:'<path d="M28 172 L160 40" stroke="currentColor" stroke-width="13" stroke-linecap="round"/><path d="M160 40 L122 46 M160 40 L154 78" stroke="currentColor" stroke-width="13" stroke-linecap="round"/><path d="M28 172 L30 142 M28 172 L58 170 M46 154 L48 124 M46 154 L76 152" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>',
+ copa:'<path d="M58 24 H142 C142 80 126 104 100 108 C74 104 58 80 58 24Z" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round"/><path d="M100 108 V166 M66 172 H134" stroke="currentColor" stroke-width="13" stroke-linecap="round"/><path d="M64 56 H136" stroke="currentColor" stroke-width="9"/>',
  regalo:'<rect x="26" y="78" width="148" height="100" rx="10" fill="none" stroke="currentColor" stroke-width="13"/><rect x="18" y="54" width="164" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="12"/><path d="M100 54 V178" stroke="currentColor" stroke-width="13"/><path d="M100 54 C80 20 50 30 62 52 M100 54 C120 20 150 30 138 52" fill="none" stroke="currentColor" stroke-width="11"/>',
  x:'<path d="M50 50 L150 150 M150 50 L50 150" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>',
  check:'<path d="M38 104 L82 148 L164 58" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>',

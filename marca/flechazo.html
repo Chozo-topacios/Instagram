@@ -1,0 +1,68 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Flechazo · Cupi</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+<script src="../motor/cupi.js"></script>
+<style>
+*{margin:0;box-sizing:border-box}
+body{background:#000;font-family:Inter,system-ui,sans-serif;color:#fff4f8}
+.blk{position:relative;overflow:hidden}
+.grad{background:linear-gradient(90deg,#ff5fa2,#ffb36b);-webkit-background-clip:text;background-clip:text;color:transparent}
+#ficha{width:2000px;padding:70px 80px;background:radial-gradient(1400px 700px at 50% 0%,#5a1240,#17061a 70%)}
+#ficha h1{font-size:110px;font-weight:900;line-height:1}
+#ficha .lema{font-size:42px;color:#ffc2da;margin-top:10px;font-weight:700;font-style:italic}
+.top{display:flex;gap:60px;align-items:center;margin-bottom:50px}
+.hero{width:540px;height:540px;flex:none;border-radius:50%;background:radial-gradient(circle at 50% 42%,#ff9ccb,#b3246a 60%,#3a0b35 80%)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;margin-top:34px}
+.info div{font-size:27px;line-height:1.4;color:#f3d6e4}
+.info b{display:block;font-size:22px;letter-spacing:3px;color:#ffb36b;text-transform:uppercase;margin-bottom:4px}
+.exprs{display:grid;grid-template-columns:repeat(8,1fr);gap:18px}
+.ex{background:#2a0b2e;border:2px solid #4a1846;border-radius:26px;padding:14px;text-align:center}
+.ex .a{height:200px;border-radius:18px;background:radial-gradient(circle at 50% 45%,#5a1a4e,#1d0820 75%)}
+.ex .a svg,.hero svg,.pf svg,.hl svg{width:100%;height:100%;display:block}
+.ex .k{font-size:25px;font-weight:900;margin-top:10px}
+.ex .u{font-size:17px;color:#d8a6c4;margin-top:4px;line-height:1.25}
+.pf{width:1080px;height:1080px;display:flex;align-items:center;justify-content:center}
+.hl{width:1080px;height:1920px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px}
+.hl .ic{width:620px;height:620px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.hl .t{font-size:120px;font-weight:900;letter-spacing:2px}
+</style></head><body>
+
+<div id="ficha" class="blk">
+ <div class="top">
+  <div class="hero" id="hero"></div>
+  <div>
+   <div style="font-size:30px;letter-spacing:6px;color:#d8a6c4;font-weight:800">FLECHAZO · @flechazo.latam · PERSONAJE</div>
+   <h1><span class="grad">Cupi</span></h1>
+   <div class="lema">"Que te flechen bien."</div>
+   <div class="info">
+    <div><b>Quién es</b>Un corazón con alas y arco. El Cupido de bolsillo de los solteros: ha visto todos los matches, todos los "visto" y todas las primeras citas.</div>
+    <div><b>Personalidad</b>Tierno, pícaro y honesto. Se ríe <i>contigo</i>, nunca <i>de</i> ti. Te dice la verdad aunque duela, con cariño.</div>
+    <div><b>Cómo habla</b>Tutea, frases cortas, humor latino neutro. Cero cursilería barata y cero amargura. Habla para hombres y mujeres.</div>
+    <div><b>Frases firma</b>Apertura: "Cupi aquí, con flecha y sin filtro." · Cierre: "Si te flechó, mándaselo."</div>
+   </div>
+  </div>
+ </div>
+ <div class="exprs" id="exprs"></div>
+</div>
+
+<div id="perfil" class="blk pf" style="background:radial-gradient(circle at 50% 42%,#ff9ccb,#c2185b 62%,#5a1240)"></div>
+<div id="perfil-nombre" class="blk pf" style="background:radial-gradient(circle at 50% 38%,#ff9ccb,#c2185b 62%,#5a1240);flex-direction:column"></div>
+
+<div id="hl-citas" class="blk hl"></div>
+<div id="hl-redflags" class="blk hl"></div>
+<div id="hl-tips" class="blk hl"></div>
+<div id="hl-solteria" class="blk hl"></div>
+<div id="hl-cupi" class="blk hl"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+$("hero").innerHTML=cupiSVG("apunta",{id:"h"});
+const EX=[["feliz","Feliz","Presentar el tema"],["enamorado","Enamorado","Algo bonito / green flag"],["guino","Guiño","Cierre y CTA"],["pensando","Pensando","Dudas, ¿qué significa?"],["sorprendido","Sorprendido","Ganchos, datos fuertes"],["ups","Ups","Red flags"],["apunta","Apunta","El consejo / la jugada"],["triste","Triste","Ghosting, desamor"]];
+$("exprs").innerHTML=EX.map(([e,k,u],i)=>`<div class="ex"><div class="a">${cupiSVG(e,{id:"e"+i})}</div><div class="k">${k}</div><div class="u">${u}</div></div>`).join("");
+$("perfil").innerHTML=`<div style="width:900px;height:900px">${cupiSVG("guino",{id:"p"})}</div>`;
+$("perfil-nombre").innerHTML=`<div style="width:760px;height:760px;margin-top:-40px">${cupiSVG("guino",{id:"pn"})}</div><div style="font-size:150px;font-weight:900;margin-top:-90px;color:#fff;text-shadow:0 8px 0 #9a0f3d">Flechazo</div>`;
+const HL=[["citas","Citas","copa","#ff5fa2"],["redflags","Red flags","ups","#ff2a4d"],["tips","Tips","apunta","#ffb36b"],["solteria","Soltería","feliz","#c78bff"],["cupi","Cupi","enamorado","#ff8cc0"]];
+const COPA='<svg viewBox="0 0 200 200"><path d="M58 24 H142 C142 80 126 104 100 108 C74 104 58 80 58 24Z" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/><path d="M100 108 V166 M66 172 H134" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path d="M64 56 H136" stroke="#fff" stroke-width="9"/></svg>';
+HL.forEach(([id,t,e,c],i)=>{$("hl-"+id).style.background=`radial-gradient(circle at 50% 42%,${c},#3a0b35 75%)`;
+ $("hl-"+id).innerHTML=`<div class="ic" style="background:#ffffff22;border:10px solid #ffffff55"><div style="width:${e==="copa"?380:560}px;height:${e==="copa"?380:560}px">${e==="copa"?COPA:cupiSVG(e,{id:"hl"+i})}</div></div><div class="t">${t}</div>`;});
+</script>
+</body></html>
