@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Reparto de Flechazo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#12040f;font-family:Inter,system-ui,sans-serif;color:#fff4f8}
+  #sheet{width:2000px;padding:50px 40px 60px;box-sizing:border-box;background:radial-gradient(1400px 800px at 50% 0%,#4a0d3c,#12040f 70%)}
+  h1{margin:0;font-size:64px;font-weight:900;text-align:center}
+  h1 b{color:#ff6b95}
+  .lead{text-align:center;color:#d8a6c4;font-size:26px;margin:10px 0 36px}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+  .card{background:rgba(255,255,255,.06);border:2px solid rgba(255,107,149,.22);border-radius:28px;padding:16px 16px 22px;text-align:center}
+  .card svg{width:100%;height:auto;display:block;background:radial-gradient(circle at 50% 45%,rgba(255,140,190,.18),transparent 70%);border-radius:20px}
+  .n{font-size:13px;color:#ffcf5c;font-weight:700;letter-spacing:3px;margin-top:6px}
+  .t{font-size:32px;font-weight:900;margin:2px 0 6px}
+  .d{font-size:19px;color:#e6c2d6;line-height:1.3;min-height:50px}
+  .u{font-size:17px;color:#ff8cc0;margin-top:8px;font-weight:700}
+  .rec{border-color:#ffcf5c}
+  .rec .n::after{content:" · RECOMENDADO";color:#ff8cc0}
+</style></head><body>
+<div id="sheet">
+  <h1>El reparto de <b>Flechazo</b></h1>
+  <div class="lead">10 personajes que pueden acompañar a Cupi · elige 2-4 para empezar</div>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+const INK="#3a0a24";
+const eye=(x,y,r,dx=0,dy=0)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${x+dx}" cy="${y+dy}" r="${r*.55}" fill="${INK}"/><circle cx="${x+dx+r*.22}" cy="${y+dy-r*.25}" r="${r*.2}" fill="#fff"/>`;
+const happy=(x,y,w=14)=>`<path d="M${x-w} ${y+4} Q${x} ${y-12} ${x+w} ${y+4}" fill="none" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>`;
+const blush=(x,y,rx=14)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${rx*.55}" fill="#ff8fb0" opacity=".7"/>`;
+const grad=(id,a,b)=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+const HEART="M200 340 C120 285 62 232 62 162 C62 112 100 82 140 82 C170 82 190 100 200 120 C210 100 230 82 260 82 C300 82 338 112 338 162 C338 232 280 285 200 340Z";
+const wing=(x,y,flip,c="#fff")=>`<g transform="translate(${x} ${y}) scale(${flip*.8} .8)"><path d="M0 0 C-30 -30 -80 -30 -95 0 C-70 0 -60 10 -75 30 C-45 30 -20 20 0 10Z" fill="${c}" stroke="#f3b6cb" stroke-width="4"/></g>`;
+const svg=b=>`<svg viewBox="0 0 400 400">${b}</svg>`;
+
+const C=[
+{t:"Las Banderitas",d:"Roja es dramática; Verde, tierna y tranquila.",u:"¿Match o red flag?",rec:1,s:svg(`
+  <defs>${grad("fr","#ff5a6e","#d4142f")}${grad("fg","#5be3a0","#14a866")}</defs>
+  <ellipse cx="200" cy="350" rx="150" ry="14" fill="#000" opacity=".25"/>
+  <rect x="58" y="60" width="12" height="290" rx="6" fill="#f4e9ef" stroke="${INK}" stroke-width="3"/>
+  <path d="M70 72 H195 L165 132 L195 192 H70Z" fill="url(#fr)" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M92 108 L118 116 M148 116 L172 106" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>
+  ${eye(108,132,14,2,2)}${eye(156,132,14,-2,2)}
+  <ellipse cx="132" cy="166" rx="12" ry="14" fill="${INK}"/><path d="M186 92 q6 12 0 18 q-6 -6 0 -18z" fill="#7fd3ff"/>
+  <rect x="215" y="100" width="12" height="250" rx="6" fill="#f4e9ef" stroke="${INK}" stroke-width="3"/>
+  <path d="M227 112 H345 L318 166 L345 220 H227Z" fill="url(#fg)" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+  ${happy(258,160)}${happy(298,160)}${blush(250,180,11)}${blush(306,180,11)}
+  <path d="M265 186 Q278 198 291 186" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`)},
+
+{t:"Bumerán",d:"El ex que siempre vuelve. Encantador y descarado.",u:"\"Hola, ¿me extrañaste?\"",rec:1,s:svg(`
+  <defs>${grad("bm","#ffc069","#d0661c")}</defs>
+  <path d="M40 150 q-14 -6 -24 0 M44 186 q-18 -2 -28 6 M58 220 q-16 2 -24 12" stroke="#ffcf5c" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+  <polyline points="80,120 200,290 320,120" fill="none" stroke="${INK}" stroke-width="96" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,120 200,290 320,120" fill="none" stroke="url(#bm)" stroke-width="82" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M95 130 L140 192 M305 130 L260 192" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+  <rect x="150" y="226" width="44" height="28" rx="10" fill="${INK}"/><rect x="206" y="226" width="44" height="28" rx="10" fill="${INK}"/>
+  <path d="M194 236 H206" stroke="${INK}" stroke-width="5"/><path d="M158 232 l12 0" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/><path d="M214 232 l12 0" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <path d="M178 276 Q204 292 226 268" fill="none" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>
+  <path d="M336 70 l8 16 16 8 -16 8 -8 16 -8 -16 -16 -8 16 -8z" fill="#ffcf5c"/>`)},
+
+{t:"Boo",d:"El fantasmita que ghostea… y luego se arrepiente.",u:"Ghosting",rec:1,s:svg(`
+  <defs>${grad("bo","#ffffff","#e2d6ff")}</defs>
+  <ellipse cx="200" cy="358" rx="90" ry="12" fill="#000" opacity=".25"/>
+  <path d="M110 330 V185 A90 90 0 0 1 290 185 V330 Q272 306 252 330 Q232 352 210 330 Q190 306 170 330 Q150 352 130 330 Q120 318 110 330Z" fill="url(#bo)" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+  ${eye(172,182,18,3,8)}${eye(228,182,18,3,8)}${blush(155,215)}${blush(246,215)}
+  <path d="M188 226 q6 -6 12 0 q6 6 12 0" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+  <rect x="236" y="236" width="50" height="78" rx="9" fill="${INK}"/><rect x="242" y="244" width="38" height="58" rx="5" fill="#8fd6ff"/>
+  <ellipse cx="240" cy="290" rx="16" ry="13" fill="#fff" stroke="${INK}" stroke-width="4"/>
+  <g fill="#fff" opacity=".9"><circle cx="300" cy="90" r="6"/><circle cx="320" cy="90" r="6"/><circle cx="340" cy="90" r="6"/></g>`)},
+
+{t:"Los Vistos",d:"Dos palomitas que nunca hablan. Solo miran.",u:"Te dejó en visto",s:svg(`
+  ${[0,118].map(o=>`
+  <polyline points="${48+o},205 ${100+o},262 ${188+o},132" fill="none" stroke="${INK}" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="${48+o},205 ${100+o},262 ${188+o},132" fill="none" stroke="#45a8ff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  ${eye(132+o,210,13,6,3)}${eye(153+o,182,13,6,3)}
+  <path d="M${118+o} 196 L${140+o} 168" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`).join("")}
+  <text x="200" y="340" text-anchor="middle" font-size="30" font-weight="900" fill="#8fc8ff" font-family="Inter,sans-serif">Visto 22:47</text>`)},
+
+{t:"Mari y Posa",d:"Las mariposas en el estómago. Hablan las dos a la vez.",u:"Nervios de primera cita",s:svg(`
+  ${[[140,180,"#ff8cc0","#ffd1e3",-10],[268,238,"#b48bff","#e0d0ff",12]].map(([x,y,a,b,r])=>`
+  <g transform="rotate(${r} ${x} ${y})">
+  <ellipse cx="${x-42}" cy="${y-22}" rx="44" ry="34" fill="${a}" stroke="${INK}" stroke-width="4" transform="rotate(-25 ${x-42} ${y-22})"/>
+  <ellipse cx="${x+42}" cy="${y-22}" rx="44" ry="34" fill="${a}" stroke="${INK}" stroke-width="4" transform="rotate(25 ${x+42} ${y-22})"/>
+  <ellipse cx="${x-32}" cy="${y+30}" rx="28" ry="22" fill="${b}" stroke="${INK}" stroke-width="4"/>
+  <ellipse cx="${x+32}" cy="${y+30}" rx="28" ry="22" fill="${b}" stroke="${INK}" stroke-width="4"/>
+  <circle cx="${x-46}" cy="${y-26}" r="9" fill="#fff" opacity=".6"/><circle cx="${x+46}" cy="${y-26}" r="9" fill="#fff" opacity=".6"/>
+  <ellipse cx="${x}" cy="${y+20}" rx="12" ry="34" fill="${INK}"/>
+  <path d="M${x-8} ${y-46} q-14 -30 -26 -34 M${x+8} ${y-46} q14 -30 26 -34" stroke="${INK}" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="${x}" cy="${y-24}" r="28" fill="${b}" stroke="${INK}" stroke-width="4"/>
+  ${eye(x-10,y-28,8,0,-1)}${eye(x+10,y-28,8,0,-1)}
+  <path d="M${x-9} ${y-10} q4 -4 9 0 q5 4 9 0" fill="none" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M${x+26} ${y-48} q5 10 0 15 q-5 -5 0 -15z" fill="#7fd3ff"/></g>`).join("")}`)},
+
+{t:"Tía Chela",d:"Preguntona y metiche, pero con cariño.",u:"\"¿Y el novio? ¿Y la novia?\"",s:svg(`
+  <circle cx="200" cy="120" r="70" fill="#a99bc9" stroke="${INK}" stroke-width="5"/>
+  <circle cx="125" cy="170" r="46" fill="#a99bc9" stroke="${INK}" stroke-width="5"/><circle cx="275" cy="170" r="46" fill="#a99bc9" stroke="${INK}" stroke-width="5"/>
+  <g fill="#ff8cc0" stroke="${INK}" stroke-width="4"><rect x="150" y="62" width="34" height="22" rx="10"/><rect x="194" y="52" width="34" height="22" rx="10"/><rect x="236" y="70" width="34" height="22" rx="10"/></g>
+  <circle cx="200" cy="220" r="96" fill="#f7c6a3" stroke="${INK}" stroke-width="5"/>
+  <path d="M120 160 Q200 110 280 160 Q240 140 200 142 Q160 140 120 160Z" fill="#a99bc9"/>
+  <circle cx="106" cy="250" r="9" fill="#ffcf5c" stroke="${INK}" stroke-width="3"/><circle cx="294" cy="250" r="9" fill="#ffcf5c" stroke="${INK}" stroke-width="3"/>
+  ${eye(168,196,13,4,-3)}${eye(232,196,13,4,-3)}
+  <path d="M148 172 L186 178 M214 170 Q232 158 252 168" stroke="${INK}" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="166" cy="228" r="24" fill="rgba(200,230,255,.35)" stroke="${INK}" stroke-width="5"/><circle cx="234" cy="228" r="24" fill="rgba(200,230,255,.35)" stroke="${INK}" stroke-width="5"/><path d="M190 228 H210" stroke="${INK}" stroke-width="5"/>
+  ${blush(150,262)}${blush(250,262)}
+  <path d="M178 272 Q206 290 228 268" fill="#d8283f" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
+  <path d="M308 270 h44 l-8 34 q-14 10 -28 0z" fill="rgba(255,255,255,.5)" stroke="${INK}" stroke-width="4"/><path d="M314 284 h32 l-4 18 q-12 8 -24 0z" fill="#b0123f"/>
+  <path d="M330 310 V350 M314 352 H346" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`)},
+
+{t:"Chispa",d:"La química. Intensa, eléctrica, no se queda quieta.",u:"¿Hubo chispa o no?",s:svg(`
+  <defs>${grad("ch","#fff07a","#ff8a1a")}</defs>
+  <polygon points="${Array.from({length:24},(_,i)=>{const a=i*Math.PI/12-Math.PI/2,r=i%2?92:150;return (200+r*Math.cos(a)).toFixed(1)+","+(205+r*Math.sin(a)).toFixed(1)}).join(" ")}" fill="url(#ch)" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="170" cy="188" rx="22" ry="27" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="172" cy="192" r="15" fill="${INK}"/><circle cx="178" cy="184" r="6" fill="#fff"/><circle cx="166" cy="198" r="3" fill="#fff"/>
+  <ellipse cx="230" cy="188" rx="22" ry="27" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="232" cy="192" r="15" fill="${INK}"/><circle cx="238" cy="184" r="6" fill="#fff"/><circle cx="226" cy="198" r="3" fill="#fff"/>
+  <path d="M168 232 Q200 276 232 232Z" fill="${INK}"/><path d="M186 252 Q200 266 214 252 Q200 244 186 252Z" fill="#ff5a7a"/>
+  ${blush(148,228,12)}${blush(252,228,12)}
+  <path d="M58 70 l10 -22 4 18 12 -10 -8 26" fill="none" stroke="#ffcf5c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M330 330 l8 -18 4 14 10 -8 -6 20" fill="none" stroke="#ffcf5c" stroke-width="5" stroke-linejoin="round"/>`)},
+
+{t:"Don Flechas",d:"Cupido jubilado. \"En mis tiempos se mandaban cartas\".",u:"Mitos · antes vs. ahora",s:svg(`
+  <defs>${grad("df","#f4a6bf","#c9507a")}</defs>
+  ${wing(100,165,1,"#eee")}${wing(300,165,-1,"#eee")}
+  <path d="${HEART}" fill="url(#df)" stroke="${INK}" stroke-width="6"/>
+  <path d="M130 150 Q150 134 176 146 M224 146 Q250 134 270 150" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M142 176 Q160 166 176 176 M224 176 Q240 166 258 176" stroke="${INK}" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <circle cx="160" cy="176" r="24" fill="none" stroke="#ffcf5c" stroke-width="5"/><circle cx="240" cy="176" r="24" fill="none" stroke="#ffcf5c" stroke-width="5"/><path d="M184 176 H216" stroke="#ffcf5c" stroke-width="5"/>
+  <path d="M200 214 C178 206 148 210 136 236 C160 230 180 234 200 226 C220 234 240 230 264 236 C252 210 222 206 200 214Z" fill="#fff" stroke="${INK}" stroke-width="4"/>
+  <path d="M186 252 Q200 260 214 252" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+  <path d="M342 372 V230 Q342 196 312 198" fill="none" stroke="#8a5a2b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M342 260 Q368 300 342 340" fill="none" stroke="#ffcf5c" stroke-width="4"/>`)},
+
+{t:"El Grupo",d:"Tres burbujas de chat que opinan de todo y nunca coinciden.",u:"Le mandas capturas al grupo",s:svg(`
+  ${[[40,70,190,118,"#ff8cc0","o"],[180,150,180,112,"#b48bff","ja"],[60,250,190,112,"#ffcf5c","mm"]].map(([x,y,w,h,c,f],i)=>{const cx=x+w/2,cy=y+h/2-4;
+   const tail=i==1?`M${x+w-40} ${y+h-4} l26 30 -6 -30z`:`M${x+34} ${y+h-4} l-22 30 40 -30z`;
+   const face=f=="o"?`${eye(cx-24,cy-8,12,0,0)}${eye(cx+24,cy-8,12,0,0)}<ellipse cx="${cx}" cy="${cy+24}" rx="9" ry="11" fill="${INK}"/>`
+    :f=="ja"?`${happy(cx-24,cy-6)}${happy(cx+24,cy-6)}<path d="M${cx-20} ${cy+12} Q${cx} ${cy+40} ${cx+20} ${cy+12}Z" fill="${INK}"/>`
+    :`${eye(cx-24,cy-6,12,6,0)}${eye(cx+24,cy-6,12,6,0)}<path d="M${cx-38} ${cy-26} L${cx-12} ${cy-22} M${cx+12} ${cy-30} Q${cx+26} ${cy-40} ${cx+40} ${cy-32}" stroke="${INK}" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M${cx-14} ${cy+22} H${cx+14}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`;
+   return `<path d="${tail}" fill="${c}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="40" fill="${c}" stroke="${INK}" stroke-width="5"/>${face}`}).join("")}`)},
+
+{t:"Rotito",d:"Primo de Cupi. Con curita, pero cada día más fuerte.",u:"Rupturas y volver a intentar",s:svg(`
+  <defs>${grad("rt","#ff86a6","#cf2a5e")}</defs>
+  ${wing(100,165,1)}${wing(300,165,-1)}
+  <path d="${HEART}" fill="url(#rt)" stroke="${INK}" stroke-width="6"/>
+  <path d="M200 120 L186 166 L210 196 L190 240 L204 268" fill="none" stroke="${INK}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="rotate(-28 200 190)"><rect x="152" y="174" width="96" height="34" rx="14" fill="#ffe2c4" stroke="${INK}" stroke-width="4"/><rect x="184" y="174" width="32" height="34" fill="#f4c9a0"/><g fill="#d9a77a"><circle cx="192" cy="184" r="2.5"/><circle cx="208" cy="184" r="2.5"/><circle cx="192" cy="198" r="2.5"/><circle cx="208" cy="198" r="2.5"/></g></g>
+  ${eye(150,170,16,0,3)}${eye(250,170,16,0,3)}
+  <path d="M132 150 L166 138 M234 138 L268 150" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+  <path d="M252 194 q8 16 0 24 q-8 -8 0 -24z" fill="#7fd3ff"/>
+  ${blush(136,206)}${blush(264,206)}
+  <path d="M176 232 Q200 246 224 232" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`)}
+];
+document.getElementById("grid").innerHTML=C.map((c,i)=>`<div class="card${c.rec?" rec":""}">${c.s}<div class="n">OPCIÓN ${i+1}</div><div class="t">${c.t}</div><div class="d">${c.d}</div><div class="u">${c.u}</div></div>`).join("");
+</script>
+</body></html>
