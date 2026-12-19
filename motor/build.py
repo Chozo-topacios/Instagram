@@ -7,7 +7,7 @@ spec = (reel / "reel.json").read_text(); tim = (reel / "timings.json").read_text
 visi = (here.parent / "marca" / "visi.js").read_text()
 def personaje_js(sp):
     # agente.js (Agente Sombra) + cupi.js (Cupi). Con "personaje": "cupi" las escenas agente/cta y la cabecera usan a Cupi.
-    js = (here / "agente.js").read_text() + "\n" + (here / "cupi.js").read_text()
+    js = "\n".join((here / f).read_text() for f in ("agente.js", "cupi.js", "pandilla.js"))
     if sp.get("personaje") == "cupi":
         js += "\nwindow.agenteSVG = window.cupiSVG;"
     return js

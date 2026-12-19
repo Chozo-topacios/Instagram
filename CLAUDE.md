@@ -21,7 +21,7 @@ Productor de contenido para **Instagram Reels** en español neutro, sobre **solt
   - Elegidos: **Las Banderitas** (Roja y Verde: red y green flags) · **Bumerán** (el ex que siempre vuelve) · **Boo** (el fantasmita que ghostea) · **Chispa** (la química).
   - Zoológico del amor: **Octavio, el pulpo** (8 chats a la vez) · **Narciso, el pavo real** (solo habla de sí mismo) · **Lola, la llama** (la amiga sincera que escupe verdades) · **Capi, el capibara** (soltero en paz, con mandarina) · **Toro, el intenso** (47 audios).
   - **El reparto es abierto:** se pueden crear personajes nuevos cuando un tema lo pida (añádelos a la hoja y a esta lista). Cada reel lleva a Cupi y, como mucho, 1-2 personajes de la pandilla.
-  - Estado: dibujados en la hoja; **aún no están en el motor** (pendiente: SVG con expresiones en `motor/` y escena de diálogo).
+  - En el motor: `motor/pandilla.js` (`pandillaSVG(nombre)`, una pose por personaje). Úsalos con la escena `dialogo`, con `"quien"` en la escena `agente` o con `"pandilla"` en la `cta` (detalles en `plantillas/FORMATOS.md`). Una escena `dialogo` donde habla Cupi también cuenta como su escena con globo.
 - Recursos en `marca/flechazo/`: ficha del personaje, fotos de perfil y portadas de destacadas (fuente: `marca/flechazo.html`).
 - Descartados (no usar): Agente Sombra (`motor/agente.js`, `marca/agente-sombra*`), Visi (`marca/visi.js`). Siguen en el repo solo por compatibilidad.
 

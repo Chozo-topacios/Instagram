@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:01,515
+¿Match o red flag?
+
+2
+00:00:01,635 --> 00:00:04,004
+Tu match te puso a prueba sin decírtelo.
+
+3
+00:00:04,354 --> 00:00:07,082
+Si te ganas la lotería, ¿qué haces primero?
+
+4
+00:00:07,202 --> 00:00:09,954
+¿Y si llego 20 minutos tarde, te enojas?
+
+5
+00:00:10,304 --> 00:00:15,424
+Según un informe de Tinder, el 64 % ya pone a prueba a sus matches.
+
+6
+00:00:15,774 --> 00:00:17,748
+¡Red flag! ¡Te está evaluando!
+
+7
+00:00:17,868 --> 00:00:20,213
+Depende. ¿Es curiosidad o es control?
+
+8
+00:00:20,563 --> 00:00:23,396
+Si son preguntas para conocerte, green flag.
+
+9
+00:00:23,516 --> 00:00:26,197
+Si son trampas para atraparte, red flag.
+
+10
+00:00:26,547 --> 00:00:30,669
+Tú qué dices: ¿match o red flag? Mándaselo a quien hace exámenes.

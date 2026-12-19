@@ -1,0 +1,65 @@
+{
+ "duration": 31.86,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "¿Dos semanas chateando y nadie propone la cita?",
+   "start": 0.25,
+   "end": 2.944
+  },
+  {
+   "scene": 0,
+   "text": "Eso tiene nombre.",
+   "start": 3.064,
+   "end": 4.19
+  },
+  {
+   "scene": 1,
+   "text": "Mucho jajaja, mucho y tú qué tal,",
+   "start": 4.54,
+   "end": 7.071
+  },
+  {
+   "scene": 1,
+   "text": "y ningún plan.",
+   "start": 7.191,
+   "end": 8.189
+  },
+  {
+   "scene": 2,
+   "text": "Según Bumble, al 70 % se le ha enfriado un chat antes de la primera cita.",
+   "start": 8.539,
+   "end": 14.031
+  },
+  {
+   "scene": 3,
+   "text": "Es que quería esperar el momento perfecto.",
+   "start": 14.381,
+   "end": 16.842
+  },
+  {
+   "scene": 3,
+   "text": "Pues el 90 % prefiere que le propongan la cita en la primera semana.",
+   "start": 16.962,
+   "end": 21.467
+  },
+  {
+   "scene": 4,
+   "text": "Propónlo en la primera semana.",
+   "start": 21.817,
+   "end": 23.512
+  },
+  {
+   "scene": 4,
+   "text": "Y con plan concreto: ¿café el jueves a las 7?",
+   "start": 23.632,
+   "end": 26.859
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a quien lleva semanas chateando sin cita.",
+   "start": 27.209,
+   "end": 30.46
+  }
+ ]
+}

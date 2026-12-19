@@ -1,0 +1,59 @@
+{
+ "duration": 29.931,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "En tu próxima cita, cuenta cuántas preguntas te hace.",
+   "start": 0.25,
+   "end": 3.594
+  },
+  {
+   "scene": 0,
+   "text": "Si son cero…",
+   "start": 3.714,
+   "end": 4.596
+  },
+  {
+   "scene": 1,
+   "text": "Bueno, ya hablé mucho de mí. ¿Qué opinas de mí?",
+   "start": 4.946,
+   "end": 8.092
+  },
+  {
+   "scene": 2,
+   "text": "Tres: habla 45 minutos seguidos.",
+   "start": 8.442,
+   "end": 11.24
+  },
+  {
+   "scene": 2,
+   "text": "Dos: te interrumpe para volver a su tema.",
+   "start": 11.36,
+   "end": 14.019
+  },
+  {
+   "scene": 2,
+   "text": "Uno: cero preguntas sobre ti.",
+   "start": 14.139,
+   "end": 16.217
+  },
+  {
+   "scene": 3,
+   "text": "Una buena cita es como el ping-pong: tú preguntas, yo pregunto.",
+   "start": 16.567,
+   "end": 20.851
+  },
+  {
+   "scene": 3,
+   "text": "Si eran nervios, mejora. Si no, ya sabes.",
+   "start": 20.971,
+   "end": 24.06
+  },
+  {
+   "scene": 4,
+   "text": "Guárdalo para tu próxima cita, y cuéntame cuántas preguntas te hicieron.",
+   "start": 24.41,
+   "end": 28.531
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "TEMA-30",
+ "titulo": "Te están haciendo un examen sin que lo sepas",
+ "formato": "match-o-redflag",
+ "tema": "amor",
+ "subtitulos": "karaoke",
+ "transicion": "glitch",
+ "insignia": "¿Match o red flag?",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "texto": "¿*Match* o *red flag*?",
+   "sub": "tu match te puso a prueba",
+   "tam": 112,
+   "lineas": [
+    {
+     "texto": "¿Match o red flag?"
+    },
+    {
+     "texto": "Tu match te puso a prueba sin decírtelo."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "Tu match",
+   "detalle": "en línea",
+   "mensajes": [
+    {
+     "texto": "pregunta random: si te ganas la lotería, ¿qué haces primero?",
+     "alerta": "¿Examen?"
+    },
+    {
+     "texto": "y si llego 20 min tarde, ¿te enojas?",
+     "alerta": "Prueba 2"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Si te ganas la lotería, ¿qué haces primero?"
+    },
+    {
+     "texto": "¿Y si llego 20 minutos tarde, te enojas?",
+     "voz": "¿Y si llego veinte minutos tarde, te enojas?"
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "neutral",
+   "valor": 64,
+   "sufijo": "%",
+   "etiqueta": "ha puesto a prueba a un match",
+   "texto": "Informe de Tinder 2026",
+   "lineas": [
+    {
+     "texto": "Según un informe de Tinder, el 64 % ya pone a prueba a sus matches.",
+     "voz": "Según un informe de tínder, el sesenta y cuatro por ciento ya pone a prueba a sus matches."
+    }
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "modo": "peligro",
+   "izq": "banderitas",
+   "der": "cupi",
+   "turnos": [
+    {
+     "quien": "izq",
+     "texto": "¡*Red flag*! ¡Te está evaluando! 🚩"
+    },
+    {
+     "quien": "der",
+     "texto": "Depende: ¿es *curiosidad* o es *control*?",
+     "expr": "pensando"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "¡Red flag! ¡Te está evaluando!"
+    },
+    {
+     "texto": "Depende. ¿Es curiosidad o es control?"
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "apunta",
+   "texto": "Para *conocerte*: green flag\nPara *atraparte*: red flag",
+   "tam": 56,
+   "lineas": [
+    {
+     "texto": "Si son preguntas para conocerte, green flag.",
+     "voz": "Si son preguntas para conocerte, grin flag."
+    },
+    {
+     "texto": "Si son trampas para atraparte, red flag."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "banderitas",
+   "iconos": [
+    "compartir"
+   ],
+   "texto": "Comenta: ¿*match* o *red flag*?",
+   "tam": 90,
+   "lineas": [
+    {
+     "texto": "Tú qué dices: ¿match o red flag? Mándaselo a quien hace exámenes."
+    }
+   ]
+  }
+ ]
+}

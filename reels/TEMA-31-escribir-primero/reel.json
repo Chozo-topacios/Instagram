@@ -1,0 +1,113 @@
+{
+ "id": "TEMA-31",
+ "titulo": "Mito: si escribes primero, pierdes",
+ "formato": "mito-realidad",
+ "tema": "atardecer",
+ "subtitulos": "caja",
+ "transicion": "zoom",
+ "insignia": "Mitos",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "flecha",
+   "texto": "Hacerte el difícil *ya no funciona*",
+   "sub": "y hay datos",
+   "lineas": [
+    {
+     "texto": "Hacerte el difícil ya no funciona."
+    },
+    {
+     "texto": "Y hay datos."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "calma",
+   "mito": "Si escribes primero, pierdes",
+   "realidad": "El 70 % prefiere a quien escribe primero",
+   "lineas": [
+    {
+     "texto": "Mito: si escribes primero, pierdes."
+    },
+    {
+     "texto": "Realidad: según Tinder, el 70 % prefiere a quien escribe primero.",
+     "voz": "Realidad: según tínder, el setenta por ciento prefiere a quien escribe primero."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "calma",
+   "valor": 74,
+   "sufijo": "%",
+   "etiqueta": "se siente más atraído por quien planea la cita",
+   "texto": "Informe de Tinder 2026",
+   "lineas": [
+    {
+     "texto": "Y al 74 % le atrae más quien planea la cita.",
+     "voz": "Y al setenta y cuatro por ciento le atrae más quien planea la cita."
+    }
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "modo": "peligro",
+   "izq": "toro",
+   "der": "capi",
+   "turnos": [
+    {
+     "quien": "izq",
+     "texto": "¡Entonces le mando *47 audios*!"
+    },
+    {
+     "quien": "der",
+     "texto": "Tranquilo, Toro. Esfuerzo *no es* intensidad 🍊"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "¡Entonces le mando 47 audios!",
+     "voz": "¡Entonces le mando cuarenta y siete audios!"
+    },
+    {
+     "texto": "Tranquilo, Toro. Esfuerzo no es intensidad."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "apunta",
+   "texto": "*Un* mensaje con *un* plan",
+   "sub": "eso es esfuerzo",
+   "lineas": [
+    {
+     "texto": "La jugada: un mensaje, con un plan concreto. Eso es esfuerzo."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "toro",
+   "iconos": [
+    "compartir"
+   ],
+   "texto": "*Mándaselo* a quien espera que le escriban",
+   "tam": 88,
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien sigue esperando que le escriban primero."
+    }
+   ]
+  }
+ ]
+}

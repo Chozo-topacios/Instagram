@@ -37,5 +37,17 @@ La numeración de IDs continúa la del concepto anterior. Para la regla de varie
 
 | ID | Fecha | Tema | Formato | Tema visual | Subtítulos | Transición | Publicado | Notas / métricas |
 |---|---|---|---|---|---|---|---|---|
+| TEMA-27 | 2026-12-21 | El ex que vuelve en Navidad | dialogo | amor | caja | zoom | ☐ | Bumerán · datos Bumble de la temporada pasada |
+| TEMA-28 | 2026-12-22 | Semanas hablando y nadie propone la cita | dato | atardecer | karaoke | fade | ☐ | Boo |
+| TEMA-29 | 2026-12-23 | ¿Y la pareja pa' cuándo? Respuestas para la cena | top3 | rosa | barra | slide | ☐ | Capi y Lola |
+| TEMA-30 | 2026-12-26 | Te están haciendo un examen sin que lo sepas | match-o-redflag | amor | karaoke | glitch | ☐ | Banderitas · pide comentar |
+| TEMA-31 | 2026-12-27 | Mito: si escribes primero, pierdes | mito-realidad | atardecer | caja | zoom | ☐ | Toro y Capi |
+| TEMA-32 | 2026-12-28 | Tu match ya pasó por el chat de tus amigos | dialogo | neon | barra | fade | ☐ | Lola |
+| TEMA-33 | 2026-12-29 | ¿Hablas con varias personas a la vez? Eres Octavio | cupi-habla | rosa | caja | slide | ☐ | Octavio · abre serie zoológico |
+| TEMA-34 | 2026-12-30 | La prueba de las preguntas | la-jugada | amor | karaoke | glitch | ☐ | Narciso · no es diagnóstico |
+| TEMA-35 | 2026-12-31 | Soltería feliz: lo que dice la ciencia | dato | papel | barra | fade | ☐ | Capi · estudio no compara con parejas |
+| TEMA-36 | 2027-01-02 | Dating Sunday: el domingo 3 de enero | top3 | atardecer | karaoke | zoom | ☐ | Chispa · Dating Sunday 3-ene |
 
-**Siguiente ID libre:** TEMA-27
+_La columna Fecha de Flechazo es la fecha sugerida de publicación._
+
+**Siguiente ID libre:** TEMA-37

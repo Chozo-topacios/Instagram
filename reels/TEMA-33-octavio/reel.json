@@ -1,0 +1,105 @@
+{
+ "id": "TEMA-33",
+ "titulo": "¿Hablas con varias personas a la vez? Eres Octavio",
+ "formato": "cupi-habla",
+ "tema": "rosa",
+ "subtitulos": "caja",
+ "transicion": "slide",
+ "insignia": "La pandilla",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "sorprendido",
+   "expresion2": "ups",
+   "texto": "8 chats, 8 \"buenos días\"… *0 citas*",
+   "lineas": [
+    {
+     "texto": "Ocho chats abiertos. Ocho buenos días."
+    },
+    {
+     "texto": "Y cero citas."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "neutral",
+   "quien": "octavio",
+   "texto": "Perdón, te confundí con *otra persona* 😅",
+   "lineas": [
+    {
+     "texto": "Te presento a Octavio, el pulpo."
+    },
+    {
+     "texto": "Perdón, te confundí con otra persona."
+    }
+   ]
+  },
+  {
+   "tipo": "mito",
+   "modo": "calma",
+   "mito": "Hablar con varios está mal",
+   "realidad": "Lo malo es mentir o no estar presente",
+   "lineas": [
+    {
+     "texto": "¿Hablar con varias personas está mal?"
+    },
+    {
+     "texto": "No. Lo malo es mentir, o no estar presente en ninguna."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "texto": "Si eres *Octavio*",
+   "pasos": [
+    {
+     "t": "Máximo 2 o 3 chats",
+     "d": "los que puedas atender bien"
+    },
+    {
+     "t": "Nada de copiar y pegar",
+     "d": "cada persona es distinta"
+    },
+    {
+     "t": "Avanza o suelta",
+     "d": "sin dejar a nadie colgado"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Uno: máximo 2 o 3 chats.",
+     "voz": "Uno: máximo dos o tres chats."
+    },
+    {
+     "texto": "Dos: nada de copiar y pegar."
+    },
+    {
+     "texto": "Tres: avanza o suelta, sin dejar a nadie colgado."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "octavio",
+   "iconos": [
+    "compartir"
+   ],
+   "texto": "*Etiqueta* a tu Octavio",
+   "lineas": [
+    {
+     "texto": "Etiqueta a tu Octavio. Todos tenemos uno."
+    }
+   ]
+  }
+ ]
+}

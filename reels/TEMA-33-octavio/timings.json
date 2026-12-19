@@ -1,0 +1,65 @@
+{
+ "duration": 28.402,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Ocho chats abiertos. Ocho buenos días.",
+   "start": 0.25,
+   "end": 2.816
+  },
+  {
+   "scene": 0,
+   "text": "Y cero citas.",
+   "start": 2.936,
+   "end": 3.899
+  },
+  {
+   "scene": 1,
+   "text": "Te presento a Octavio, el pulpo.",
+   "start": 4.249,
+   "end": 6.467
+  },
+  {
+   "scene": 1,
+   "text": "Perdón, te confundí con otra persona.",
+   "start": 6.587,
+   "end": 8.967
+  },
+  {
+   "scene": 2,
+   "text": "¿Hablar con varias personas está mal?",
+   "start": 9.317,
+   "end": 11.604
+  },
+  {
+   "scene": 2,
+   "text": "No. Lo malo es mentir, o no estar presente en ninguna.",
+   "start": 11.724,
+   "end": 15.532
+  },
+  {
+   "scene": 3,
+   "text": "Uno: máximo 2 o 3 chats.",
+   "start": 15.882,
+   "end": 17.949
+  },
+  {
+   "scene": 3,
+   "text": "Dos: nada de copiar y pegar.",
+   "start": 18.069,
+   "end": 20.193
+  },
+  {
+   "scene": 3,
+   "text": "Tres: avanza o suelta, sin dejar a nadie colgado.",
+   "start": 20.313,
+   "end": 23.901
+  },
+  {
+   "scene": 4,
+   "text": "Etiqueta a tu Octavio. Todos tenemos uno.",
+   "start": 24.251,
+   "end": 27.002
+  }
+ ]
+}

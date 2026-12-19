@@ -1,0 +1,135 @@
+{
+ "id": "TEMA-28",
+ "titulo": "Semanas hablando y nadie propone la cita",
+ "formato": "dato",
+ "tema": "atardecer",
+ "subtitulos": "karaoke",
+ "transicion": "fade",
+ "insignia": "Citas",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "expresion": "sorprendido",
+   "expresion2": "pensando",
+   "texto": "¿2 semanas chateando y *cero* cita?",
+   "lineas": [
+    {
+     "texto": "¿Dos semanas chateando y nadie propone la cita?"
+    },
+    {
+     "texto": "Eso tiene nombre."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "peligro",
+   "remitente": "Tu match",
+   "detalle": "día 14 de conversación",
+   "mensajes": [
+    {
+     "texto": "jajaja sí 😂",
+     "alerta": "Día 14"
+    },
+    {
+     "texto": "y tú qué tal tu día?",
+     "alerta": "Cero plan"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Mucho jajaja, mucho y tú qué tal,"
+    },
+    {
+     "texto": "y ningún plan."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "valor": 70,
+   "sufijo": "%",
+   "etiqueta": "ha visto enfriarse un chat antes de la cita",
+   "texto": "Bumble lo llama *prochatstination*",
+   "lineas": [
+    {
+     "texto": "Según Bumble, al 70 % se le ha enfriado un chat antes de la primera cita.",
+     "voz": "Según bámbol, al setenta por ciento se le ha enfriado un chat antes de la primera cita."
+    }
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "modo": "neutral",
+   "izq": "boo",
+   "der": "cupi",
+   "turnos": [
+    {
+     "quien": "izq",
+     "texto": "Es que quería esperar el *momento perfecto* 👉👈"
+    },
+    {
+     "quien": "der",
+     "texto": "El *90 %* prefiere que se lo propongan la primera semana",
+     "expr": "apunta"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Es que quería esperar el momento perfecto."
+    },
+    {
+     "texto": "Pues el 90 % prefiere que le propongan la cita en la primera semana.",
+     "voz": "Pues el noventa por ciento prefiere que le propongan la cita en la primera semana."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "texto": "La *jugada*",
+   "pasos": [
+    {
+     "t": "Propónlo la primera semana",
+     "d": "el momento perfecto no existe"
+    },
+    {
+     "t": "Con plan concreto",
+     "d": "\"¿café el jueves a las 7?\""
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Propónlo en la primera semana."
+    },
+    {
+     "texto": "Y con plan concreto: ¿café el jueves a las 7?",
+     "voz": "Y con plan concreto: ¿café el jueves a las siete?"
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "boo",
+   "iconos": [
+    "compartir"
+   ],
+   "texto": "*Mándaselo* a quien lleva semanas chateando",
+   "tam": 88,
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien lleva semanas chateando sin cita."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "duration": 30.869,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Hacerte el difícil ya no funciona.",
+   "start": 0.25,
+   "end": 2.526
+  },
+  {
+   "scene": 0,
+   "text": "Y hay datos.",
+   "start": 2.646,
+   "end": 3.563
+  },
+  {
+   "scene": 1,
+   "text": "Mito: si escribes primero, pierdes.",
+   "start": 3.913,
+   "end": 6.258
+  },
+  {
+   "scene": 1,
+   "text": "Realidad: según Tinder, el 70 % prefiere a quien escribe primero.",
+   "start": 6.378,
+   "end": 11.335
+  },
+  {
+   "scene": 2,
+   "text": "Y al 74 % le atrae más quien planea la cita.",
+   "start": 11.685,
+   "end": 15.319
+  },
+  {
+   "scene": 3,
+   "text": "¡Entonces le mando 47 audios!",
+   "start": 15.669,
+   "end": 18.525
+  },
+  {
+   "scene": 3,
+   "text": "Tranquilo, Toro. Esfuerzo no es intensidad.",
+   "start": 18.645,
+   "end": 21.234
+  },
+  {
+   "scene": 4,
+   "text": "La jugada: un mensaje, con un plan concreto. Eso es esfuerzo.",
+   "start": 21.584,
+   "end": 26.194
+  },
+  {
+   "scene": 5,
+   "text": "Mándaselo a quien sigue esperando que le escriban primero.",
+   "start": 26.544,
+   "end": 29.469
+  }
+ ]
+}

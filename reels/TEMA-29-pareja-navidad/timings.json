@@ -1,0 +1,59 @@
+{
+ "duration": 29.838,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "¿Y la pareja para cuándo?",
+   "start": 0.25,
+   "end": 1.759
+  },
+  {
+   "scene": 0,
+   "text": "Esta Navidad te lo van a preguntar. Lleva tu respuesta lista.",
+   "start": 1.879,
+   "end": 5.653
+  },
+  {
+   "scene": 1,
+   "text": "Tres: cuando llegue, te mando invitación.",
+   "start": 6.003,
+   "end": 8.975
+  },
+  {
+   "scene": 1,
+   "text": "Dos: soltería en paz, gracias.",
+   "start": 9.095,
+   "end": 11.614
+  },
+  {
+   "scene": 1,
+   "text": "Uno: te cuento cuando haya algo que contar.",
+   "start": 11.734,
+   "end": 14.37
+  },
+  {
+   "scene": 2,
+   "text": "Capi lo dice sin estrés.",
+   "start": 14.72,
+   "end": 16.182
+  },
+  {
+   "scene": 2,
+   "text": "Y si insisten, Lola cambia de tema: ¿quién trajo el postre?",
+   "start": 16.302,
+   "end": 20.006
+  },
+  {
+   "scene": 3,
+   "text": "Recuerda: estar soltero no es un problema que tengas que resolver en la cena.",
+   "start": 20.356,
+   "end": 24.814
+  },
+  {
+   "scene": 4,
+   "text": "Guárdalo para la cena, y mándaselo a tu primo soltero.",
+   "start": 25.164,
+   "end": 28.438
+  }
+ ]
+}

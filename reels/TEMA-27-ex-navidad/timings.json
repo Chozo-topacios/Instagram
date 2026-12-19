@@ -1,0 +1,65 @@
+{
+ "duration": 30.899,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Feliz Navidad. ¿Cómo has estado?",
+   "start": 0.25,
+   "end": 2.386
+  },
+  {
+   "scene": 0,
+   "text": "¿Bumerán? ¿Otra vez tú?",
+   "start": 2.506,
+   "end": 4.016
+  },
+  {
+   "scene": 0,
+   "text": "Vi que andabas por aquí. Casualidad.",
+   "start": 4.136,
+   "end": 6.399
+  },
+  {
+   "scene": 1,
+   "text": "No es casualidad.",
+   "start": 6.749,
+   "end": 7.876
+  },
+  {
+   "scene": 1,
+   "text": "En una encuesta de Bumble, el 59 % revisa si su ex sigue en la app.",
+   "start": 7.996,
+   "end": 13.348
+  },
+  {
+   "scene": 2,
+   "text": "Lo llaman rewind romance.",
+   "start": 13.698,
+   "end": 15.416
+  },
+  {
+   "scene": 2,
+   "text": "Volver a casa en fiestas despierta la nostalgia.",
+   "start": 15.536,
+   "end": 18.311
+  },
+  {
+   "scene": 3,
+   "text": "Antes de responder, pregúntate qué cambió desde que terminaron.",
+   "start": 18.661,
+   "end": 22.353
+  },
+  {
+   "scene": 3,
+   "text": "Si nada cambió, la historia se repite.",
+   "start": 22.473,
+   "end": 25.433
+  },
+  {
+   "scene": 4,
+   "text": "Mándaselo a quien ya recibió su feliz Navidad con carita.",
+   "start": 25.783,
+   "end": 29.499
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "TEMA-36",
+ "titulo": "Dating Sunday: el domingo 3 de enero",
+ "formato": "top3",
+ "tema": "atardecer",
+ "subtitulos": "karaoke",
+ "transicion": "zoom",
+ "insignia": "Dating Sunday",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "quien": "chispa",
+   "texto": "Domingo 3 de enero: *Dating Sunday*",
+   "lineas": [
+    {
+     "texto": "Este domingo 3 de enero es el Dating Sunday.",
+     "voz": "Este domingo tres de enero es el déitin sándei."
+    },
+    {
+     "texto": "El día con más actividad del año en las apps de citas."
+    }
+   ]
+  },
+  {
+   "tipo": "top",
+   "modo": "neutral",
+   "texto": "Arregla tu *perfil* hoy",
+   "items": [
+    {
+     "t": "Una foto donde se vea tu cara",
+     "d": "sin lentes oscuros"
+    },
+    {
+     "t": "Una bio con tema para hablar",
+     "d": "no \"pregúntame\""
+    },
+    {
+     "t": "Una foto haciendo algo que te gusta"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Tres: una foto donde se vea tu cara."
+    },
+    {
+     "texto": "Dos: una bio con un tema para hablar."
+    },
+    {
+     "texto": "Uno: una foto haciendo algo que te gusta."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "calma",
+   "valor": 63,
+   "sufijo": "%",
+   "etiqueta": "prefiere citas baratas o casuales",
+   "texto": "Informe de Tinder 2026",
+   "lineas": [
+    {
+     "texto": "Y para la cita: según Tinder, al 63 % le atraen más las citas baratas o casuales.",
+     "voz": "Y para la cita: según tínder, al sesenta y tres por ciento le atraen más las citas baratas o casuales."
+    }
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "modo": "calma",
+   "izq": "chispa",
+   "der": "cupi",
+   "turnos": [
+    {
+     "quien": "izq",
+     "texto": "¿Y si no hay *chispa* en el chat?"
+    },
+    {
+     "quien": "der",
+     "texto": "Un café de *30 minutos* lo resuelve ☕",
+     "expr": "apunta"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "¿Y si no hay chispa en el chat?"
+    },
+    {
+     "texto": "Un café de 30 minutos lo resuelve.",
+     "voz": "Un café de treinta minutos lo resuelve."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "chispa",
+   "iconos": [
+    "guardar"
+   ],
+   "texto": "*Guárdalo* y arregla tu perfil hoy",
+   "tam": 90,
+   "lineas": [
+    {
+     "texto": "Guárdalo, arregla tu perfil hoy, y que te flechen bien."
+    }
+   ]
+  }
+ ]
+}

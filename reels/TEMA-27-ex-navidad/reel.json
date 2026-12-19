@@ -1,0 +1,114 @@
+{
+ "id": "TEMA-27",
+ "titulo": "El ex que vuelve en Navidad",
+ "formato": "dialogo",
+ "tema": "amor",
+ "subtitulos": "caja",
+ "transicion": "zoom",
+ "insignia": "Navidad",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "dialogo",
+   "modo": "peligro",
+   "izq": "cupi",
+   "der": "bumeran",
+   "turnos": [
+    {
+     "quien": "der",
+     "texto": "Feliz Navidad 🙂 ¿cómo has estado?"
+    },
+    {
+     "quien": "izq",
+     "texto": "¿*Bumerán*? ¿Otra vez tú?",
+     "expr": "sorprendido"
+    },
+    {
+     "quien": "der",
+     "texto": "Vi que andabas por aquí… *casualidad*"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Feliz Navidad. ¿Cómo has estado?"
+    },
+    {
+     "texto": "¿Bumerán? ¿Otra vez tú?",
+     "voz": "¿Bumerán? ¿Otra vez tú?"
+    },
+    {
+     "texto": "Vi que andabas por aquí. Casualidad."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "peligro",
+   "valor": 59,
+   "sufijo": "%",
+   "etiqueta": "revisa si su ex sigue activo en la app",
+   "texto": "Encuesta de Bumble · España",
+   "lineas": [
+    {
+     "texto": "No es casualidad."
+    },
+    {
+     "texto": "En una encuesta de Bumble, el 59 % revisa si su ex sigue en la app.",
+     "voz": "En una encuesta de bámbol, el cincuenta y nueve por ciento revisa si su ex sigue en la ap."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "corazonroto",
+   "texto": "Se llama *Rewind Romance*",
+   "sub": "volver a casa = volver al pasado",
+   "lineas": [
+    {
+     "texto": "Lo llaman rewind romance.",
+     "voz": "Lo llaman rigüáind románs."
+    },
+    {
+     "texto": "Volver a casa en fiestas despierta la nostalgia."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "pensando",
+   "expresion2": "apunta",
+   "texto": "Antes de responder: *¿qué cambió?*",
+   "tam": 60,
+   "lineas": [
+    {
+     "texto": "Antes de responder, pregúntate qué cambió desde que terminaron."
+    },
+    {
+     "texto": "Si nada cambió, la historia se repite."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "bumeran",
+   "iconos": [
+    "compartir"
+   ],
+   "tam": 86,
+   "texto": "*Mándaselo* a quien ya recibió su \"feliz Navidad 🙂\"",
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien ya recibió su feliz Navidad con carita."
+    }
+   ]
+  }
+ ]
+}

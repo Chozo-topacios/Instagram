@@ -7,7 +7,7 @@ Un reel = `reel.json` = ajustes globales + lista de **escenas**. Cada escena tie
 | Campo | Valores | Nota |
 |---|---|---|
 | `id`, `titulo` | texto | `TEMA-XX` |
-| `formato` | `cupi-habla`, `match-o-redflag`, `top3`, `dato`, `mito-realidad`, `la-jugada`, `historia`, `cara` | solo informativo, va al REGISTRO |
+| `formato` | `cupi-habla`, `dialogo`, `match-o-redflag`, `top3`, `dato`, `mito-realidad`, `la-jugada`, `historia`, `cara` | solo informativo, va al REGISTRO |
 | `tema` | Flechazo: `amor` (ciruela oscuro + rosa/dorado), `rosa` (claro, rosa pastel), `atardecer` (ciruela + naranja), `neon` (morado/rosa/cian), `papel` (claro, crema). `noche` y `terminal` son del concepto anterior | paleta y fondo |
 | `subtitulos` | `caja` (cuadro redondeado), `karaoke` (MAYÚSCULAS grandes con contorno), `barra` (franja a todo el ancho con borde de color) | **No uses `karaoke` con `rosa` ni `papel`**: el texto blanco con contorno se lee mal sobre fondo claro |
 | `transicion` | `fade`, `slide`, `zoom`, `glitch` | entrada y salida de escenas |
@@ -39,6 +39,10 @@ Cada escena admite además `modo`: `peligro` (rojo: red flag, error) · `calma` 
 | `cta` | Cierre | `texto`, `sub?`, `iconos?` (de `guardar`, `compartir`, `seguir`), `tam?`, **`agente?`** (expresión de Cupi, normalmente `guino`) |
 | `agente` | **Cupi** habla con un globo de diálogo (gancho, reacción, consejo) | `expresion` (`feliz`/`enamorado`/`guino`/`pensando`/`sorprendido`/`ups`/`apunta`/`triste`), `expresion2?` (cambia al empezar la 2.ª línea), `texto`, `sub?`, `tam?` (px, def. 64) |
 
+| `dialogo` | **Dos personajes conversan** con globos (abajo, uno a cada lado; habla el del turno, el otro se atenúa) | `izq`, `der` (`cupi` o un nombre de la pandilla), `turnos[]: {quien:"izq"/"der", texto, expr?}` (expr solo para Cupi), `expr_izq?`/`expr_der?` (expresión inicial de Cupi), `tam?` (px, def. 54). **Una línea por turno.** |
+
+**La pandilla en el motor** (`motor/pandilla.js` → `pandillaSVG(nombre)`): `banderitas`, `bumeran`, `boo`, `chispa`, `octavio`, `narciso`, `lola`, `capi`, `toro`. Por ahora una sola pose por personaje (sin expresiones). Se usan en: escena `agente` con `"quien": "<nombre>"` (el personaje habla en el globo en lugar de Cupi), escena `dialogo`, y escena `cta` con `"pandilla": "<nombre>"` (aparece junto a Cupi). Para crear un personaje nuevo: dibújalo en `marca/flechazo-pandilla.html` y añade su entrada en `P` de `motor/pandilla.js`.
+
 **Iconos para Flechazo:** `corazon corazonroto flecha copa mensaje regalo ojo usuario telefono dinero alerta x check guardar compartir seguir` (también existen `candado anzuelo robot paquete wifi llave escudo tarjeta bomba`, del concepto anterior).
 
 `tarjeta` y `telefono` (infectado) son del concepto anterior: no los uses en Flechazo.
@@ -49,6 +53,9 @@ Duración objetivo: **20-35 s**, de 4 a 6 escenas. Todos llevan `"personaje": "c
 
 ### `cupi-habla`: Cupi reacciona a una situación
 `agente(sorprendido→ups, gancho en el globo)` → `titular` (qué significa) → `mito` o `chat` → `checklist` (la jugada) → `cta(agente: guino)`
+
+### `dialogo`: Cupi conversa con alguien de la pandilla (ej. TEMA-27, TEMA-32)
+`dialogo` (el personaje dice la frase típica, Cupi reacciona) → `contador` (el dato) → `titular` o `chat` → `agente`/`dialogo` (la jugada) → `cta(agente: guino, pandilla: <personaje>)`
 
 ### `match-o-redflag`: interactivo, el público juzga
 `titular("¿Match o red flag?")` → `chat` (2-3 mensajes con `alerta`: "Red flag" / "Green flag") → `agente(pensando→ups o enamorado, veredicto)` → `checklist` (qué hacer) → `cta("Comenta: ¿match o red flag?")`

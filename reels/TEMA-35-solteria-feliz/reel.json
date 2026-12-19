@@ -1,0 +1,114 @@
+{
+ "id": "TEMA-35",
+ "titulo": "Soltería feliz: lo que dice la ciencia",
+ "formato": "dato",
+ "tema": "papel",
+ "subtitulos": "barra",
+ "transicion": "fade",
+ "insignia": "Año Nuevo",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "quien": "capi",
+   "texto": "Propósito 2027: *estar bien*",
+   "sub": "no \"conseguir pareja\"",
+   "lineas": [
+    {
+     "texto": "Propósito de Año Nuevo: no conseguir pareja."
+    },
+    {
+     "texto": "Estar bien."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "neutral",
+   "valor": 6000,
+   "prefijo": "≈",
+   "etiqueta": "solteros en un estudio de la Universidad de Toronto",
+   "lineas": [
+    {
+     "texto": "Un estudio de la Universidad de Toronto con casi 6.000 solteros encontró algo curioso.",
+     "voz": "Un estudio de la Universidad de Toronto con casi seis mil solteros encontró algo curioso."
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "corazon",
+   "texto": "Ellas, *más satisfechas* con su soltería",
+   "sub": "en promedio, que ellos · no compara con parejas",
+   "tam": 88,
+   "lineas": [
+    {
+     "texto": "En promedio, las mujeres solteras están más satisfechas con su soltería que los hombres."
+    },
+    {
+     "texto": "Ojo: no compara con las parejas."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "feliz",
+   "texto": "La soltería *no es una sala de espera*",
+   "lineas": [
+    {
+     "texto": "La idea es esta: la soltería no es una sala de espera."
+    }
+   ]
+  },
+  {
+   "tipo": "checklist",
+   "modo": "calma",
+   "texto": "Para *2027*",
+   "pasos": [
+    {
+     "t": "Un plan solo para ti"
+    },
+    {
+     "t": "Amistades de verdad"
+    },
+    {
+     "t": "Citas por ganas, no por presión"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Un plan solo para ti."
+    },
+    {
+     "texto": "Amistades de verdad."
+    },
+    {
+     "texto": "Y citas por ganas, no por presión."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "capi",
+   "iconos": [
+    "compartir"
+   ],
+   "texto": "*Mándaselo* a quien está en paz 🍊",
+   "tam": 90,
+   "lineas": [
+    {
+     "texto": "Mándaselo a quien está soltero y en paz. Feliz Año Nuevo."
+    }
+   ]
+  }
+ ]
+}

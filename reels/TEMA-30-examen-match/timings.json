@@ -1,0 +1,65 @@
+{
+ "duration": 32.069,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "¿Match o red flag?",
+   "start": 0.25,
+   "end": 1.515
+  },
+  {
+   "scene": 0,
+   "text": "Tu match te puso a prueba sin decírtelo.",
+   "start": 1.635,
+   "end": 4.004
+  },
+  {
+   "scene": 1,
+   "text": "Si te ganas la lotería, ¿qué haces primero?",
+   "start": 4.354,
+   "end": 7.082
+  },
+  {
+   "scene": 1,
+   "text": "¿Y si llego 20 minutos tarde, te enojas?",
+   "start": 7.202,
+   "end": 9.954
+  },
+  {
+   "scene": 2,
+   "text": "Según un informe de Tinder, el 64 % ya pone a prueba a sus matches.",
+   "start": 10.304,
+   "end": 15.424
+  },
+  {
+   "scene": 3,
+   "text": "¡Red flag! ¡Te está evaluando!",
+   "start": 15.774,
+   "end": 17.748
+  },
+  {
+   "scene": 3,
+   "text": "Depende. ¿Es curiosidad o es control?",
+   "start": 17.868,
+   "end": 20.213
+  },
+  {
+   "scene": 4,
+   "text": "Si son preguntas para conocerte, green flag.",
+   "start": 20.563,
+   "end": 23.396
+  },
+  {
+   "scene": 4,
+   "text": "Si son trampas para atraparte, red flag.",
+   "start": 23.516,
+   "end": 26.197
+  },
+  {
+   "scene": 5,
+   "text": "Tú qué dices: ¿match o red flag? Mándaselo a quien hace exámenes.",
+   "start": 26.547,
+   "end": 30.669
+  }
+ ]
+}

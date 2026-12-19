@@ -1,0 +1,59 @@
+{
+ "duration": 25.067,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Antes de la primera cita, tu match ya fue juzgado.",
+   "start": 0.25,
+   "end": 3.454
+  },
+  {
+   "scene": 0,
+   "text": "En el chat de tus amigos.",
+   "start": 3.574,
+   "end": 5.06
+  },
+  {
+   "scene": 1,
+   "text": "Mandas la captura.",
+   "start": 5.41,
+   "end": 6.722
+  },
+  {
+   "scene": 1,
+   "text": "Alguien analiza su jajaja.",
+   "start": 6.842,
+   "end": 8.595
+  },
+  {
+   "scene": 1,
+   "text": "Y otro pide más fotos.",
+   "start": 8.715,
+   "end": 10.283
+  },
+  {
+   "scene": 2,
+   "text": "Según Tinder, el 76 % ya lo hace.",
+   "start": 10.633,
+   "end": 13.976
+  },
+  {
+   "scene": 3,
+   "text": "Si solo te escribe a las 2 de la mañana, date cuenta.",
+   "start": 14.326,
+   "end": 17.728
+  },
+  {
+   "scene": 3,
+   "text": "Pero ojo: el grupo opina, tú decides.",
+   "start": 17.848,
+   "end": 20.844
+  },
+  {
+   "scene": 4,
+   "text": "Mándaselo al grupo. Ya saben por qué.",
+   "start": 21.194,
+   "end": 23.667
+  }
+ ]
+}

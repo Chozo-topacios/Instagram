@@ -1,0 +1,117 @@
+{
+ "id": "TEMA-32",
+ "titulo": "Tu match ya pasó por el chat de tus amigos",
+ "formato": "dialogo",
+ "tema": "neon",
+ "subtitulos": "barra",
+ "transicion": "fade",
+ "insignia": "Citas",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "agente",
+   "modo": "neutral",
+   "expresion": "sorprendido",
+   "texto": "Tu match ya fue *juzgado*… en el grupo",
+   "lineas": [
+    {
+     "texto": "Antes de la primera cita, tu match ya fue juzgado."
+    },
+    {
+     "texto": "En el chat de tus amigos."
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "modo": "neutral",
+   "remitente": "El grupo 🔥",
+   "detalle": "4 miembros",
+   "mensajes": [
+    {
+     "de": "yo",
+     "texto": "📸 captura · ¿qué opinan?"
+    },
+    {
+     "texto": "ese \"jajaja\" es raro",
+     "alerta": "Análisis"
+    },
+    {
+     "texto": "pídele otra foto",
+     "alerta": "Veredicto"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Mandas la captura."
+    },
+    {
+     "texto": "Alguien analiza su jajaja."
+    },
+    {
+     "texto": "Y otro pide más fotos."
+    }
+   ]
+  },
+  {
+   "tipo": "contador",
+   "modo": "neutral",
+   "valor": 76,
+   "sufijo": "%",
+   "etiqueta": "comparte capturas o audios de su match con amigos",
+   "texto": "Informe de Tinder 2026",
+   "lineas": [
+    {
+     "texto": "Según Tinder, el 76 % ya lo hace.",
+     "voz": "Según tínder, el setenta y seis por ciento ya lo hace."
+    }
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "modo": "calma",
+   "izq": "lola",
+   "der": "cupi",
+   "turnos": [
+    {
+     "quien": "izq",
+     "texto": "¿Solo te escribe a las 2 a. m.? *Date cuenta*"
+    },
+    {
+     "quien": "der",
+     "texto": "El grupo opina… *tú decides*",
+     "expr": "guino"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Si solo te escribe a las 2 de la mañana, date cuenta.",
+     "voz": "Si solo te escribe a las dos de la mañana, date cuenta."
+    },
+    {
+     "texto": "Pero ojo: el grupo opina, tú decides."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "lola",
+   "iconos": [
+    "compartir"
+   ],
+   "texto": "*Mándaselo* al grupo",
+   "sub": "ya saben por qué 👀",
+   "lineas": [
+    {
+     "texto": "Mándaselo al grupo. Ya saben por qué."
+    }
+   ]
+  }
+ ]
+}

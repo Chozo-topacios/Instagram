@@ -318,20 +318,46 @@ const BUILD={
      <div class="bub card" style="position:relative;background:var(--bg2);border-color:${m};border-width:5px;padding:34px 44px;max-width:900px;margin-bottom:34px">
        <div class="h2" style="font-size:${sc.tam||64}px">${md(sc.texto||"")}</div>${sc.sub?`<div class="sub" style="margin-top:12px">${md(sc.sub)}</div>`:""}
        <div style="position:absolute;left:50%;bottom:-34px;width:60px;height:60px;background:var(--bg2);border-right:5px solid ${m};border-bottom:5px solid ${m};transform:translateX(-50%) rotate(45deg)"></div></div>
-     <div class="ag" style="width:560px;height:560px;margin-bottom:-60px"></div></div>`;
+     <div class="ag" style="width:${sc.quien&&sc.quien!=="cupi"?480:560}px;height:${sc.quien&&sc.quien!=="cupi"?480:560}px;margin-bottom:${sc.quien&&sc.quien!=="cupi"?20:-60}px"></div></div>`;
    const ag=el.querySelector(".ag"),bub=el.querySelector(".bub");
-   const svgs={};const get=(e,b)=>{const k=e+"|"+b;return svgs[k]||(svgs[k]=agenteSVG(e,{id:"as"+Math.random().toString(36).slice(2,6),brillo:b}));};
+   const svgs={};const PJ=sc.quien&&sc.quien!=="cupi";const get=(e,b)=>{if(PJ)return svgs.pj||(svgs.pj=pandillaSVG(sc.quien));const k=e+"|"+b;return svgs[k]||(svgs[k]=agenteSVG(e,{id:"as"+Math.random().toString(36).slice(2,6),brillo:b}));};
    let last="";
-   return tt=>{const k=eb(p(tt,S.start,S.start+.5));ag.style.transform=`translateY(${(1-k)*300}px)`;
+   return tt=>{const k=eb(p(tt,S.start,S.start+.5));ag.style.transform=`translateY(${(1-k)*300+Math.sin(tt*3)*8}px)`;
      const on=p(tt,S.start+.35,S.start+.6);const fl=on<1?(Math.sin(tt*60)>0?1:.2)*on:1;const b=Math.round(fl*4)/4;
      const e2=(sc.expresion2&&S.lines[1]&&tt>=S.lines[1].start-.15)?sc.expresion2:ex;const key=e2+b;
      if(key!==last){ag.innerHTML=get(e2,b);last=key;}
      const q=eb(p(tt,S.start+.45,S.start+.8));bub.style.opacity=clamp(q*1.5);bub.style.transform=`scale(${.6+.4*q})`;};
  },
+ dialogo(el,sc,S,m){
+   const side={izq:sc.izq||"cupi",der:sc.der||"cupi"},TU=sc.turnos||[],col={izq:m,der:TH.acento},fs=sc.tam||54;
+   const mk=(q,e)=>q==="cupi"?agenteSVG(e||"feliz",{id:"dg"+Math.random().toString(36).slice(2,7)}):pandillaSVG(q);
+   const bub=(s,css,tail)=>`<div class="bub card b-${s}" style="position:absolute;${css};width:660px;background:var(--bg2);border:5px solid ${col[s]};padding:30px 40px;opacity:0"><div class="h2 tx" style="font-size:${fs}px"></div><i style="position:absolute;${tail};bottom:-30px;width:54px;height:54px;background:var(--bg2);border-right:5px solid ${col[s]};border-bottom:5px solid ${col[s]};transform:rotate(45deg)"></i></div>`;
+   el.innerHTML=bub("izq","left:50px;top:20px","left:110px")+bub("der","right:50px;top:300px","right:110px")
+     +`<div class="pj p-izq ag" style="position:absolute;left:20px;top:560px;width:440px;height:440px"></div><div class="pj p-der ag" style="position:absolute;right:20px;top:560px;width:440px;height:440px"></div>`;
+   const pj={izq:el.querySelector(".p-izq"),der:el.querySelector(".p-der")},bb={izq:el.querySelector(".b-izq"),der:el.querySelector(".b-der")};
+   const first=s=>(TU.find(t=>t.quien===s)||{}).expr;
+   const cur={izq:{i:-1,at:0,e:sc.expr_izq||"feliz"},der:{i:-1,at:0,e:sc.expr_der||"feliz"}};
+   pj.izq.innerHTML=mk(side.izq,cur.izq.e);pj.der.innerHTML=mk(side.der,cur.der.e);
+   const st=i=>S.lines[i]?S.lines[i].start-.15:S.start+i*1.5;
+   return tt=>{
+     const k0=eb(p(tt,S.start,S.start+.5));let k=-1;TU.forEach((t,i)=>{if(tt>=st(i))k=i;});
+     ["izq","der"].forEach((s,j)=>{
+       let li=-1;for(let i=0;i<=k;i++)if(TU[i].quien===s)li=i;
+       const c=cur[s];
+       if(li!==c.i){c.i=li;c.at=li>=0?st(li):0;if(li>=0){bb[s].querySelector(".tx").innerHTML=md(TU[li].texto||"");
+         if(side[s]==="cupi"&&TU[li].expr&&TU[li].expr!==c.e){c.e=TU[li].expr;pj[s].innerHTML=mk("cupi",c.e);}}}
+       const talk=k>=0&&TU[k].quien===s;
+       const q=eb(p(tt,c.at,c.at+.3));
+       bb[s].style.opacity=li<0?0:(talk?1:.38);bb[s].style.transform=`scale(${li<0?.6:.6+.4*q})`;bb[s].style.transformOrigin=s==="izq"?"20% 100%":"80% 100%";
+       const bob=talk?Math.abs(Math.sin(tt*9))*-16:Math.sin(tt*2+j)*5;
+       pj[s].style.transform=`translateY(${(1-k0)*420+bob}px) scale(${talk?1.04:.94})`;pj[s].style.opacity=talk||k<0?1:.8;
+     });
+   };
+ },
  cta(el,sc,S,m){
    const ic=sc.iconos||["guardar","compartir"];const cols=[TH.acento,TH.neutral,TH.calma];
    el.innerHTML=`<div class="col" style="gap:40px;padding-top:40px">
-     <div style="display:flex;gap:${(sc.mascota||sc.agente)?40:90}px;justify-content:center;align-items:flex-end">${sc.agente?`<div class="ci agc" style="width:330px;height:330px">${agenteSVG(sc.agente,{id:"cta"})}</div>`:""}${sc.mascota&&!sc.agente?`<svg class="ci" viewBox="0 0 600 700" width="260" height="303">${visi(sc.mascota)}</svg>`:""}${ic.map((n,i)=>`<div class="ci">${ico(n,cols[i%3],(sc.mascota||sc.agente)?170:(ic.length>2?200:260))}</div>`).join("")}</div>
+     <div style="display:flex;gap:${(sc.mascota||sc.agente)?40:90}px;justify-content:center;align-items:flex-end">${sc.agente?`<div class="ci agc" style="width:330px;height:330px">${agenteSVG(sc.agente,{id:"cta"})}</div>`:""}${sc.pandilla?`<div class="ci agc" style="width:300px;height:300px">${pandillaSVG(sc.pandilla)}</div>`:""}${sc.mascota&&!sc.agente?`<svg class="ci" viewBox="0 0 600 700" width="260" height="303">${visi(sc.mascota)}</svg>`:""}${ic.map((n,i)=>`<div class="ci">${ico(n,cols[i%3],(sc.mascota||sc.agente)?170:(ic.length>2?200:260))}</div>`).join("")}</div>
      <div class="h1" style="font-size:${sc.tam||104}px">${md(sc.texto||"*Guárdalo* y compártelo")}</div>
      ${sc.sub?`<div class="h2" style="font-size:48px;color:var(--mute)">${md(sc.sub)}</div>`:""}</div>`;
    const ci=[...el.querySelectorAll(".ci")],cag=el.querySelector(".cag");

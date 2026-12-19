@@ -1,0 +1,102 @@
+{
+ "id": "TEMA-34",
+ "titulo": "La prueba de las preguntas",
+ "formato": "la-jugada",
+ "tema": "amor",
+ "subtitulos": "karaoke",
+ "transicion": "glitch",
+ "insignia": "Primera cita",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "peligro",
+   "icono": "ojo",
+   "texto": "Cuenta cuántas *preguntas* te hace",
+   "sub": "en la primera cita",
+   "lineas": [
+    {
+     "texto": "En tu próxima cita, cuenta cuántas preguntas te hace."
+    },
+    {
+     "texto": "Si son cero…"
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "peligro",
+   "quien": "narciso",
+   "texto": "Ya hablé mucho de mí… ¿qué opinas *de mí*?",
+   "lineas": [
+    {
+     "texto": "Bueno, ya hablé mucho de mí. ¿Qué opinas de mí?"
+    }
+   ]
+  },
+  {
+   "tipo": "top",
+   "modo": "peligro",
+   "texto": "3 señales de *Narciso*",
+   "items": [
+    {
+     "t": "Habla 45 minutos seguidos"
+    },
+    {
+     "t": "Te interrumpe para volver a su tema"
+    },
+    {
+     "t": "Cero preguntas sobre ti"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Tres: habla 45 minutos seguidos.",
+     "voz": "Tres: habla cuarenta y cinco minutos seguidos."
+    },
+    {
+     "texto": "Dos: te interrumpe para volver a su tema."
+    },
+    {
+     "texto": "Uno: cero preguntas sobre ti."
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "apunta",
+   "texto": "Una buena cita es *ping-pong*",
+   "sub": "tú preguntas, yo pregunto",
+   "lineas": [
+    {
+     "texto": "Una buena cita es como el ping-pong: tú preguntas, yo pregunto."
+    },
+    {
+     "texto": "Si eran nervios, mejora. Si no, ya sabes."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "narciso",
+   "iconos": [
+    "guardar",
+    "compartir"
+   ],
+   "texto": "*Guárdalo* para tu próxima cita",
+   "tam": 90,
+   "lineas": [
+    {
+     "texto": "Guárdalo para tu próxima cita, y cuéntame cuántas preguntas te hicieron."
+    }
+   ]
+  }
+ ]
+}

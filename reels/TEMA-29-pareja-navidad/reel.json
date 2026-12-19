@@ -1,0 +1,114 @@
+{
+ "id": "TEMA-29",
+ "titulo": "¿Y la pareja pa' cuándo? Respuestas para la cena",
+ "formato": "top3",
+ "tema": "rosa",
+ "subtitulos": "barra",
+ "transicion": "slide",
+ "insignia": "Navidad",
+ "personaje": "cupi",
+ "marca": "@soyflechazo",
+ "handle": "@soyflechazo",
+ "fecha": "",
+ "velocidad": 0.86,
+ "escenas": [
+  {
+   "tipo": "titular",
+   "modo": "neutral",
+   "icono": "copa",
+   "texto": "\"¿Y la *pareja* pa' cuándo?\"",
+   "sub": "esta Navidad te lo van a preguntar",
+   "lineas": [
+    {
+     "texto": "¿Y la pareja para cuándo?"
+    },
+    {
+     "texto": "Esta Navidad te lo van a preguntar. Lleva tu respuesta lista."
+    }
+   ]
+  },
+  {
+   "tipo": "top",
+   "modo": "neutral",
+   "texto": "3 respuestas para *copiar*",
+   "items": [
+    {
+     "t": "\"Cuando llegue, te mando invitación\"",
+     "d": "la que cierra el tema con humor"
+    },
+    {
+     "t": "\"Soltería en paz, gracias\"",
+     "d": "la zen de Capi"
+    },
+    {
+     "t": "\"Te cuento cuando haya algo que contar\"",
+     "d": "la sincera de Lola"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Tres: cuando llegue, te mando invitación."
+    },
+    {
+     "texto": "Dos: soltería en paz, gracias."
+    },
+    {
+     "texto": "Uno: te cuento cuando haya algo que contar."
+    }
+   ]
+  },
+  {
+   "tipo": "dialogo",
+   "modo": "calma",
+   "izq": "capi",
+   "der": "lola",
+   "turnos": [
+    {
+     "quien": "izq",
+     "texto": "Soltería en paz, *gracias* 🍊"
+    },
+    {
+     "quien": "der",
+     "texto": "¿Insisten? Cambia de tema: *¿quién trajo el postre?*"
+    }
+   ],
+   "lineas": [
+    {
+     "texto": "Capi lo dice sin estrés."
+    },
+    {
+     "texto": "Y si insisten, Lola cambia de tema: ¿quién trajo el postre?"
+    }
+   ]
+  },
+  {
+   "tipo": "agente",
+   "modo": "calma",
+   "expresion": "guino",
+   "texto": "Estar soltero *no es un problema* que resolver en la cena",
+   "tam": 58,
+   "lineas": [
+    {
+     "texto": "Recuerda: estar soltero no es un problema que tengas que resolver en la cena."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "modo": "calma",
+   "agente": "guino",
+   "pandilla": "capi",
+   "iconos": [
+    "guardar",
+    "compartir"
+   ],
+   "texto": "*Guárdalo* para la cena",
+   "sub": "y mándaselo a tu primo soltero",
+   "lineas": [
+    {
+     "texto": "Guárdalo para la cena, y mándaselo a tu primo soltero."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "duration": 30.616,
+ "lines": [
+  {
+   "scene": 0,
+   "text": "Este domingo 3 de enero es el Dating Sunday.",
+   "start": 0.25,
+   "end": 2.897
+  },
+  {
+   "scene": 0,
+   "text": "El día con más actividad del año en las apps de citas.",
+   "start": 3.017,
+   "end": 6.697
+  },
+  {
+   "scene": 1,
+   "text": "Tres: una foto donde se vea tu cara.",
+   "start": 7.047,
+   "end": 9.52
+  },
+  {
+   "scene": 1,
+   "text": "Dos: una bio con un tema para hablar.",
+   "start": 9.64,
+   "end": 11.974
+  },
+  {
+   "scene": 1,
+   "text": "Uno: una foto haciendo algo que te gusta.",
+   "start": 12.094,
+   "end": 14.776
+  },
+  {
+   "scene": 2,
+   "text": "Y para la cita: según Tinder, al 63 % le atraen más las citas baratas o casuales.",
+   "start": 15.126,
+   "end": 21.128
+  },
+  {
+   "scene": 3,
+   "text": "¿Y si no hay chispa en el chat?",
+   "start": 21.478,
+   "end": 23.057
+  },
+  {
+   "scene": 3,
+   "text": "Un café de 30 minutos lo resuelve.",
+   "start": 23.177,
+   "end": 25.488
+  },
+  {
+   "scene": 4,
+   "text": "Guárdalo, arregla tu perfil hoy, y que te flechen bien.",
+   "start": 25.838,
+   "end": 29.216
+  }
+ ]
+}
