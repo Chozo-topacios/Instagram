@@ -17,6 +17,11 @@ Productor de contenido para **Instagram Reels** en español neutro, sobre **solt
     `feliz` (presentar) · `enamorado` (green flag, algo bonito) · `guino` (CTA) · `pensando` (dudas, "¿qué significa?") · `sorprendido` (ganchos, datos fuertes) · `ups` (red flags) · `apunta` (el consejo, la jugada) · `triste` (ghosting, desamor).
   - En cada `reel.json` pon `"personaje": "cupi"`, `"marca": "@flechazo.latam"`, `"handle": "@flechazo.latam"`. Con eso la cabecera, la escena `agente` y la `cta` usan a Cupi (el tipo de escena se sigue llamando `agente` por compatibilidad).
   - **Cada reel debe tener al menos una escena `agente`** (Cupi con globo de diálogo) además de Cupi en la `cta` (`"agente": "guino"` u otra expresión).
+- **La pandilla** (aprobada dic-2026, hoja en `marca/flechazo/pandilla.png`, fuente `marca/flechazo-pandilla.html`). Cupi presenta; cada personaje es un tipo de soltero, para que la gente etiquete a sus amigos:
+  - Elegidos: **Las Banderitas** (Roja y Verde: red y green flags) · **Bumerán** (el ex que siempre vuelve) · **Boo** (el fantasmita que ghostea) · **Chispa** (la química).
+  - Zoológico del amor: **Octavio, el pulpo** (8 chats a la vez) · **Narciso, el pavo real** (solo habla de sí mismo) · **Lola, la llama** (la amiga sincera que escupe verdades) · **Capi, el capibara** (soltero en paz, con mandarina) · **Toro, el intenso** (47 audios).
+  - **El reparto es abierto:** se pueden crear personajes nuevos cuando un tema lo pida (añádelos a la hoja y a esta lista). Cada reel lleva a Cupi y, como mucho, 1-2 personajes de la pandilla.
+  - Estado: dibujados en la hoja; **aún no están en el motor** (pendiente: SVG con expresiones en `motor/` y escena de diálogo).
 - Recursos en `marca/flechazo/`: ficha del personaje, fotos de perfil y portadas de destacadas (fuente: `marca/flechazo.html`).
 - Descartados (no usar): Agente Sombra (`motor/agente.js`, `marca/agente-sombra*`), Visi (`marca/visi.js`). Siguen en el repo solo por compatibilidad.
 
