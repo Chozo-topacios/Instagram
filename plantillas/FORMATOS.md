@@ -13,7 +13,7 @@ Un reel = `reel.json` = ajustes globales + lista de **escenas**. Cada escena tie
 | `transicion` | `fade`, `slide`, `zoom`, `glitch` | entrada y salida de escenas |
 | `insignia` | texto | etiqueta superior por defecto (cada escena puede cambiarla) |
 | `handle`, `fecha` | texto | el handle aparece en la escena `cta` |
-| `marca` | texto (`@flechazo.latam`) | handle + mini Cupi en la cabecera; `""` muestra `fecha` en su lugar |
+| `marca` | texto (`@soyflechazo`) | handle + mini Cupi en la cabecera; `""` muestra `fecha` en su lugar |
 | `personaje` | `cupi` | **obligatorio en Flechazo**: las escenas `agente` y `cta` y la cabecera usan a Cupi |
 | `velocidad` | 0.80-0.95 | ritmo de la voz (menor = más rápido) |
 

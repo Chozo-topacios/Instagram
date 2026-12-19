@@ -43,7 +43,7 @@ Fechas fuertes: **Dating Sunday** (primer domingo de enero, el día de más acti
 
 ## Perfil (Flechazo)
 - **Nombre del perfil** (campo "Nombre", es buscable): `Flechazo | Citas y soltería`
-- **Usuario sugerido:** `@flechazo.latam` (alternativas: `@flechazo.cupi`, `@soyflechazo`). Comprueba que esté libre antes de crear la cuenta.
+- **Usuario:** `@soyflechazo`
 - **Foto:** `marca/flechazo/foto-perfil-cupi.png` (o `foto-perfil-cupi-con-nombre.png`).
 - **Bio:**
 > 💘 Cupi aquí, con flecha y sin filtro

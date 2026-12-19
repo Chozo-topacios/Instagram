@@ -10,12 +10,12 @@ Productor de contenido para **Instagram Reels** en español neutro, sobre **solt
 **Fuera de alcance:** ciberseguridad, estafas, tecnología, política. Si un tema de citas roza la seguridad (p. ej. estafas románticas), no lo uses salvo que el usuario lo pida.
 
 ## Marca: Flechazo + Cupi
-- Canal: **Flechazo** · Instagram sugerido **@flechazo.latam** (el dueño debe confirmar que está libre; si usa otro, cámbialo en `marca` y `handle`). Lema: *"Que te flechen bien."*
+- Canal: **Flechazo** · Instagram **@soyflechazo** (cuenta creada en dic-2026). Lema: *"Que te flechen bien."*
 - Personaje: **Cupi**, un corazón con alas y arco, el Cupido de bolsillo de los solteros. Tierno, pícaro y honesto: se ríe *contigo*, nunca *de ti*. Dice la verdad aunque duela, con cariño. Cero cursilería barata y cero amargura.
   - Frases firma: apertura *"Cupi aquí, con flecha y sin filtro."* · cierre *"Si te flechó, mándaselo."* (úsalas de vez en cuando, no en todos los reels).
   - Código: `motor/cupi.js` → `cupiSVG(expresion)`. Expresiones y cuándo usarlas:
     `feliz` (presentar) · `enamorado` (green flag, algo bonito) · `guino` (CTA) · `pensando` (dudas, "¿qué significa?") · `sorprendido` (ganchos, datos fuertes) · `ups` (red flags) · `apunta` (el consejo, la jugada) · `triste` (ghosting, desamor).
-  - En cada `reel.json` pon `"personaje": "cupi"`, `"marca": "@flechazo.latam"`, `"handle": "@flechazo.latam"`. Con eso la cabecera, la escena `agente` y la `cta` usan a Cupi (el tipo de escena se sigue llamando `agente` por compatibilidad).
+  - En cada `reel.json` pon `"personaje": "cupi"`, `"marca": "@soyflechazo"`, `"handle": "@soyflechazo"`. Con eso la cabecera, la escena `agente` y la `cta` usan a Cupi (el tipo de escena se sigue llamando `agente` por compatibilidad).
   - **Cada reel debe tener al menos una escena `agente`** (Cupi con globo de diálogo) además de Cupi en la `cta` (`"agente": "guino"` u otra expresión).
 - **La pandilla** (aprobada dic-2026, hoja en `marca/flechazo/pandilla.png`, fuente `marca/flechazo-pandilla.html`). Cupi presenta; cada personaje es un tipo de soltero, para que la gente etiquete a sus amigos:
   - Elegidos: **Las Banderitas** (Roja y Verde: red y green flags) · **Bumerán** (el ex que siempre vuelve) · **Boo** (el fantasmita que ghostea) · **Chispa** (la química).

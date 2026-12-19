@@ -1,4 +1,4 @@
-// Cupi · personaje de Flechazo (@flechazo.latam): un corazón con alas y arco, tierno y pícaro.
+// Cupi · personaje de Flechazo (@soyflechazo): un corazón con alas y arco, tierno y pícaro.
 // cupiSVG(expresion, opciones) -> string <svg> (viewBox 0 0 600 600, fondo transparente)
 // expresiones: "feliz" | "enamorado" | "guino" | "pensando" | "sorprendido" | "ups" | "apunta" | "triste"
 // alias del motor (compatibles con escenas antiguas): neutral→feliz, alerta→sorprendido, calma→feliz, lupa→apunta
