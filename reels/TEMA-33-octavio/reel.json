@@ -34,7 +34,8 @@
    "texto": "Perdón, te confundí con *otra persona* 😅",
    "lineas": [
     {
-     "texto": "Te presento a Octavio, el pulpo."
+     "texto": "Te presento a Octavio, el pulpo.",
+     "habla": "cupi"
     },
     {
      "texto": "Perdón, te confundí con otra persona."

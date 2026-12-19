@@ -2,7 +2,7 @@
 # Instala la voz (Piper, español de México) y dependencias. Idempotente.
 set -e
 cd "$(dirname "$0")"
-pip install -q piper-tts
+pip install -q piper-tts edge-tts
 command -v ffmpeg >/dev/null || (apt-get update -qq && apt-get install -y -qq ffmpeg)
 if [ ! -f voces/vits-piper-es_MX-claude-high/es_MX-claude-high.onnx ]; then
   mkdir -p voces && curl -sSL -o voces/v.tar.bz2 \

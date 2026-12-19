@@ -1,18 +1,18 @@
 # TEMA-30 · Te están haciendo un examen sin que lo sepas
 
-**Publicar:** 2026-12-26 · **Duración:** 32.1 s · **Formato:** `match-o-redflag` · **Tema visual:** `amor` · **Subtítulos:** `karaoke` · **Transición:** `glitch` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** banderitas
+**Publicar:** 2026-12-26 · **Duración:** 30.0 s · **Formato:** `match-o-redflag` · **Tema visual:** `amor` · **Subtítulos:** `karaoke` · **Transición:** `glitch` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** banderitas
 
 Archivos: `reel.mp4` (listo para subir) · `voz.mp3` · `subtitulos.srt` · `reel.html` (vista con ▶) · `reel.json` (fuente editable)
 
 ## Guion y escenas
 | Tiempo | Escena | Voz en off / subtítulo |
 |---|---|---|
-| 0:00–0:04 | `titular` (peligro) | ¿Match o red flag? Tu match te puso a prueba sin decírtelo. |
-| 0:04–0:09 | `chat` (peligro) | Si te ganas la lotería, ¿qué haces primero? ¿Y si llego 20 minutos tarde, te enojas? |
-| 0:10–0:15 | `contador` (neutral) | Según un informe de Tinder, el 64 % ya pone a prueba a sus matches. |
-| 0:15–0:20 | `dialogo` · banderitas ↔ cupi (peligro) | ¡Red flag! ¡Te está evaluando! Depende. ¿Es curiosidad o es control? |
-| 0:20–0:26 | `agente` · cupi (calma) | Si son preguntas para conocerte, green flag. Si son trampas para atraparte, red flag. |
-| 0:26–0:30 | `cta` · cupi guiño + banderitas (calma) | Tú qué dices: ¿match o red flag? Mándaselo a quien hace exámenes. |
+| 0:00–0:02 | `titular` (peligro) | ¿Match o red flag? Tu match te puso a prueba sin decírtelo. |
+| 0:03–0:08 | `chat` (peligro) | Si te ganas la lotería, ¿qué haces primero? ¿Y si llego 20 minutos tarde, te enojas? |
+| 0:08–0:12 | `contador` (neutral) | Según un informe de Tinder, el 64 % ya pone a prueba a sus matches. |
+| 0:13–0:18 | `dialogo` · banderitas ↔ cupi (peligro) | ¡Red flag! ¡Te está evaluando! Depende. ¿Es curiosidad o es control? |
+| 0:18–0:23 | `agente` · cupi (calma) | Si son preguntas para conocerte, green flag. Si son trampas para atraparte, red flag. |
+| 0:24–0:28 | `cta` · cupi guiño + banderitas (calma) | Tú qué dices: ¿match o red flag? Mándaselo a quien hace exámenes. |
 
 ## Texto de la publicación (copiar y pegar)
 ```

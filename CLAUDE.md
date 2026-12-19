@@ -35,7 +35,7 @@ Productor de contenido para **Instagram Reels** en español neutro, sobre **solt
 2. **Fase 2, producción.** SOLO con los IDs aprobados explícitamente. Nunca guiones finales, voz ni video antes de la aprobación. Si el usuario aprueba por criterio ("los mejores", "los que tengan fuente"), conviértelo en IDs concretos y confírmalos.
 
 ## Producir un Reel aprobado (paso a paso)
-1. `bash motor/setup.sh` (instala Piper + la voz es_MX si faltan; la voz se descarga de GitHub porque HuggingFace está bloqueado en la nube).
+1. `bash motor/setup.sh` (instala edge-tts, y Piper como respaldo). La sesión debe usar el entorno cloud **"Instagram"**, que permite `speech.platform.bing.com` (voces de Edge) y Hugging Face.
 2. Elige **formato + tema visual + subtítulos + transición** con la regla de variedad (abajo) y el catálogo de `plantillas/FORMATOS.md`.
 3. Crea `reels/TEMA-XX-slug/reel.json` copiando `plantillas/ejemplos/plantilla.json`.
 4. `python3 motor/tts.py reels/TEMA-XX-slug` → revisa la duración (**20-35 s**; los reels cortos retienen más). Si te pasas, recorta texto o sube la velocidad (`"velocidad": 0.80-0.90`, menor = más rápido).
@@ -88,6 +88,7 @@ reels/TEMA-XX-slug/       reel.json, reel.mp4, reel.html, voz.mp3/.wav, subtitul
 ## Detalles técnicos útiles
 - Lienzo 1080×1920, 30 fps. Zona segura: los subtítulos van en y≈1250 px; el margen derecho de 150 px queda libre para los botones de Instagram.
 - `render.js` usa la Playwright/Chromium preinstalada; no ejecutes `playwright install`.
-- En la nube no se puede usar edge-tts (bloqueado). La voz actual es Piper `es_MX-claude-high` (neural, gratuita).
+- **Voces (elegidas por el dueño, dic-2026):** motor Edge (gratis, sin cuenta; uso no oficial: si deja de funcionar, `"motor_voz": "piper"` en reel.json vuelve a la voz local). **Cupi y la narración = `es-CO-SalomeNeural`** (Salomé, Colombia). **Personajes de la pandilla = `es-US-AlonsoNeural`** (Alonso), con tono y ritmo propios por personaje; Lola y Chispa usan a Salomé con otro tono. El mapa está en `VOCES` de `motor/tts.py`. Quién habla: el turno en `dialogo`, `quien` en `agente`, o `"habla": "<personaje>"` en la línea. `velocidad` solo aplica a Piper.
+- La línea dicha por un personaje debe sonar como él (en un `dialogo`, que la línea repita la frase del globo, no una narración del tipo "Capi dice…").
 - `build.py` inyecta `agente.js` + `cupi.js`; con `"personaje": "cupi"` redirige `agenteSVG` a `cupiSVG` y pone la cabecera en rosa.
 - Para añadir un tipo de escena: nueva función en `BUILD` de `motor/motor.html`, que recibe `(el, sc, S, colorModo)` y devuelve `t => {...}`; documéntala en FORMATOS.md.

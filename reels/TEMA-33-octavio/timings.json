@@ -1,65 +1,75 @@
 {
- "duration": 28.402,
+ "duration": 27.301,
  "lines": [
   {
    "scene": 0,
    "text": "Ocho chats abiertos. Ocho buenos días.",
    "start": 0.25,
-   "end": 2.816
+   "end": 3.213,
+   "habla": "cupi"
   },
   {
    "scene": 0,
    "text": "Y cero citas.",
-   "start": 2.936,
-   "end": 3.899
+   "start": 3.333,
+   "end": 4.239,
+   "habla": "cupi"
   },
   {
    "scene": 1,
    "text": "Te presento a Octavio, el pulpo.",
-   "start": 4.249,
-   "end": 6.467
+   "start": 4.589,
+   "end": 6.529,
+   "habla": "cupi"
   },
   {
    "scene": 1,
    "text": "Perdón, te confundí con otra persona.",
-   "start": 6.587,
-   "end": 8.967
+   "start": 6.649,
+   "end": 8.806,
+   "habla": "octavio"
   },
   {
    "scene": 2,
    "text": "¿Hablar con varias personas está mal?",
-   "start": 9.317,
-   "end": 11.604
+   "start": 9.156,
+   "end": 10.821,
+   "habla": "cupi"
   },
   {
    "scene": 2,
    "text": "No. Lo malo es mentir, o no estar presente en ninguna.",
-   "start": 11.724,
-   "end": 15.532
+   "start": 10.941,
+   "end": 14.659,
+   "habla": "cupi"
   },
   {
    "scene": 3,
    "text": "Uno: máximo 2 o 3 chats.",
-   "start": 15.882,
-   "end": 17.949
+   "start": 15.009,
+   "end": 17.128,
+   "habla": "cupi"
   },
   {
    "scene": 3,
    "text": "Dos: nada de copiar y pegar.",
-   "start": 18.069,
-   "end": 20.193
+   "start": 17.248,
+   "end": 19.163,
+   "habla": "cupi"
   },
   {
    "scene": 3,
    "text": "Tres: avanza o suelta, sin dejar a nadie colgado.",
-   "start": 20.313,
-   "end": 23.901
+   "start": 19.283,
+   "end": 22.659,
+   "habla": "cupi"
   },
   {
    "scene": 4,
    "text": "Etiqueta a tu Octavio. Todos tenemos uno.",
-   "start": 24.251,
-   "end": 27.002
+   "start": 23.009,
+   "end": 25.901,
+   "habla": "cupi"
   }
  ]
 }

@@ -1,35 +1,35 @@
 1
-00:00:00,250 --> 00:00:03,594
+00:00:00,250 --> 00:00:03,185
 En tu próxima cita, cuenta cuántas preguntas te hace.
 
 2
-00:00:03,714 --> 00:00:04,596
+00:00:03,305 --> 00:00:03,975
 Si son cero…
 
 3
-00:00:04,946 --> 00:00:08,092
+00:00:04,325 --> 00:00:07,942
 Bueno, ya hablé mucho de mí. ¿Qué opinas de mí?
 
 4
-00:00:08,442 --> 00:00:11,240
+00:00:08,292 --> 00:00:10,907
 Tres: habla 45 minutos seguidos.
 
 5
-00:00:11,360 --> 00:00:14,019
+00:00:11,027 --> 00:00:13,467
 Dos: te interrumpe para volver a su tema.
 
 6
-00:00:14,139 --> 00:00:16,217
+00:00:13,587 --> 00:00:15,401
 Uno: cero preguntas sobre ti.
 
 7
-00:00:16,567 --> 00:00:20,851
+00:00:15,751 --> 00:00:19,327
 Una buena cita es como el ping-pong: tú preguntas, yo pregunto.
 
 8
-00:00:20,971 --> 00:00:24,060
+00:00:19,447 --> 00:00:23,319
 Si eran nervios, mejora. Si no, ya sabes.
 
 9
-00:00:24,410 --> 00:00:28,531
+00:00:23,669 --> 00:00:27,571
 Guárdalo para tu próxima cita, y cuéntame cuántas preguntas te hicieron.

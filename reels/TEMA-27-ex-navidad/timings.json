@@ -1,65 +1,75 @@
 {
- "duration": 30.899,
+ "duration": 28.775,
  "lines": [
   {
    "scene": 0,
    "text": "Feliz Navidad. ¿Cómo has estado?",
    "start": 0.25,
-   "end": 2.386
+   "end": 2.937,
+   "habla": "bumeran"
   },
   {
    "scene": 0,
    "text": "¿Bumerán? ¿Otra vez tú?",
-   "start": 2.506,
-   "end": 4.016
+   "start": 3.057,
+   "end": 4.965,
+   "habla": "cupi"
   },
   {
    "scene": 0,
    "text": "Vi que andabas por aquí. Casualidad.",
-   "start": 4.136,
-   "end": 6.399
+   "start": 5.085,
+   "end": 7.923,
+   "habla": "bumeran"
   },
   {
    "scene": 1,
    "text": "No es casualidad.",
-   "start": 6.749,
-   "end": 7.876
+   "start": 8.273,
+   "end": 9.143,
+   "habla": "cupi"
   },
   {
    "scene": 1,
    "text": "En una encuesta de Bumble, el 59 % revisa si su ex sigue en la app.",
-   "start": 7.996,
-   "end": 13.348
+   "start": 9.263,
+   "end": 13.702,
+   "habla": "cupi"
   },
   {
    "scene": 2,
    "text": "Lo llaman rewind romance.",
-   "start": 13.698,
-   "end": 15.416
+   "start": 14.052,
+   "end": 15.553,
+   "habla": "cupi"
   },
   {
    "scene": 2,
    "text": "Volver a casa en fiestas despierta la nostalgia.",
-   "start": 15.536,
-   "end": 18.311
+   "start": 15.673,
+   "end": 18.214,
+   "habla": "cupi"
   },
   {
    "scene": 3,
    "text": "Antes de responder, pregúntate qué cambió desde que terminaron.",
-   "start": 18.661,
-   "end": 22.353
+   "start": 18.564,
+   "end": 21.767,
+   "habla": "cupi"
   },
   {
    "scene": 3,
    "text": "Si nada cambió, la historia se repite.",
-   "start": 22.473,
-   "end": 25.433
+   "start": 21.887,
+   "end": 24.188,
+   "habla": "cupi"
   },
   {
    "scene": 4,
    "text": "Mándaselo a quien ya recibió su feliz Navidad con carita.",
-   "start": 25.783,
-   "end": 29.499
+   "start": 24.538,
+   "end": 27.375,
+   "habla": "cupi"
   }
  ]
 }

@@ -1,39 +1,39 @@
 1
-00:00:00,250 --> 00:00:02,386
+00:00:00,250 --> 00:00:02,937
 Feliz Navidad. ¿Cómo has estado?
 
 2
-00:00:02,506 --> 00:00:04,016
+00:00:03,057 --> 00:00:04,965
 ¿Bumerán? ¿Otra vez tú?
 
 3
-00:00:04,136 --> 00:00:06,399
+00:00:05,085 --> 00:00:07,923
 Vi que andabas por aquí. Casualidad.
 
 4
-00:00:06,749 --> 00:00:07,876
+00:00:08,273 --> 00:00:09,143
 No es casualidad.
 
 5
-00:00:07,996 --> 00:00:13,348
+00:00:09,263 --> 00:00:13,702
 En una encuesta de Bumble, el 59 % revisa si su ex sigue en la app.
 
 6
-00:00:13,698 --> 00:00:15,416
+00:00:14,052 --> 00:00:15,553
 Lo llaman rewind romance.
 
 7
-00:00:15,536 --> 00:00:18,311
+00:00:15,673 --> 00:00:18,214
 Volver a casa en fiestas despierta la nostalgia.
 
 8
-00:00:18,661 --> 00:00:22,353
+00:00:18,564 --> 00:00:21,767
 Antes de responder, pregúntate qué cambió desde que terminaron.
 
 9
-00:00:22,473 --> 00:00:25,433
+00:00:21,887 --> 00:00:24,188
 Si nada cambió, la historia se repite.
 
 10
-00:00:25,783 --> 00:00:29,499
+00:00:24,538 --> 00:00:27,375
 Mándaselo a quien ya recibió su feliz Navidad con carita.

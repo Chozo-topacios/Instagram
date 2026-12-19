@@ -1,39 +1,39 @@
 1
-00:00:00,250 --> 00:00:02,944
+00:00:00,250 --> 00:00:02,607
 ¿Dos semanas chateando y nadie propone la cita?
 
 2
-00:00:03,064 --> 00:00:04,190
+00:00:02,727 --> 00:00:03,554
 Eso tiene nombre.
 
 3
-00:00:04,540 --> 00:00:07,071
+00:00:03,904 --> 00:00:06,037
 Mucho jajaja, mucho y tú qué tal,
 
 4
-00:00:07,191 --> 00:00:08,189
+00:00:06,157 --> 00:00:06,898
 y ningún plan.
 
 5
-00:00:08,539 --> 00:00:14,031
+00:00:07,248 --> 00:00:11,719
 Según Bumble, al 70 % se le ha enfriado un chat antes de la primera cita.
 
 6
-00:00:14,381 --> 00:00:16,842
+00:00:12,069 --> 00:00:14,315
 Es que quería esperar el momento perfecto.
 
 7
-00:00:16,962 --> 00:00:21,467
+00:00:14,435 --> 00:00:18,025
 Pues el 90 % prefiere que le propongan la cita en la primera semana.
 
 8
-00:00:21,817 --> 00:00:23,512
+00:00:18,375 --> 00:00:19,806
 Propónlo en la primera semana.
 
 9
-00:00:23,632 --> 00:00:26,859
+00:00:19,926 --> 00:00:22,528
 Y con plan concreto: ¿café el jueves a las 7?
 
 10
-00:00:27,209 --> 00:00:30,460
+00:00:22,878 --> 00:00:25,492
 Mándaselo a quien lleva semanas chateando sin cita.

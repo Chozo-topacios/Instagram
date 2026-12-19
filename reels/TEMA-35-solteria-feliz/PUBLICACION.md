@@ -1,18 +1,18 @@
 # TEMA-35 · Soltería feliz: lo que dice la ciencia
 
-**Publicar:** 2026-12-31 · **Duración:** 33.1 s · **Formato:** `dato` · **Tema visual:** `papel` · **Subtítulos:** `barra` · **Transición:** `fade` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** capi
+**Publicar:** 2026-12-31 · **Duración:** 29.9 s · **Formato:** `dato` · **Tema visual:** `papel` · **Subtítulos:** `barra` · **Transición:** `fade` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** capi
 
 Archivos: `reel.mp4` (listo para subir) · `voz.mp3` · `subtitulos.srt` · `reel.html` (vista con ▶) · `reel.json` (fuente editable)
 
 ## Guion y escenas
 | Tiempo | Escena | Voz en off / subtítulo |
 |---|---|---|
-| 0:00–0:03 | `agente` · capi (calma) | Propósito de Año Nuevo: no conseguir pareja. Estar bien. |
-| 0:04–0:10 | `contador` (neutral) | Un estudio de la Universidad de Toronto con casi 6.000 solteros encontró algo curioso. |
-| 0:10–0:18 | `titular` (neutral) | En promedio, las mujeres solteras están más satisfechas con su soltería que los hombres. Ojo: no compara con las parejas. |
-| 0:18–0:22 | `agente` · cupi (calma) | La idea es esta: la soltería no es una sala de espera. |
-| 0:22–0:27 | `checklist` (calma) | Un plan solo para ti. Amistades de verdad. Y citas por ganas, no por presión. |
-| 0:28–0:31 | `cta` · cupi guiño + capi (calma) | Mándaselo a quien está soltero y en paz. Feliz Año Nuevo. |
+| 0:00–0:04 | `agente` · capi (calma) | Propósito de Año Nuevo: no conseguir pareja. Estar bien. |
+| 0:04–0:08 | `contador` (neutral) | Un estudio de la Universidad de Toronto con casi 6.000 solteros encontró algo curioso. |
+| 0:09–0:15 | `titular` (neutral) | En promedio, las mujeres solteras están más satisfechas con su soltería que los hombres. Ojo: no compara con las parejas. |
+| 0:16–0:19 | `agente` · cupi (calma) | La idea es esta: la soltería no es una sala de espera. |
+| 0:19–0:24 | `checklist` (calma) | Un plan solo para ti. Amistades de verdad. Y citas por ganas, no por presión. |
+| 0:24–0:28 | `cta` · cupi guiño + capi (calma) | Mándaselo a quien está soltero y en paz. Feliz Año Nuevo. |
 
 ## Texto de la publicación (copiar y pegar)
 ```

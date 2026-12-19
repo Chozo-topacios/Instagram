@@ -1,6 +1,6 @@
 # TEMA-29 · ¿Y la pareja pa' cuándo? Respuestas para la cena
 
-**Publicar:** 2026-12-23 · **Duración:** 29.8 s · **Formato:** `top3` · **Tema visual:** `rosa` · **Subtítulos:** `barra` · **Transición:** `slide` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** capi, lola
+**Publicar:** 2026-12-23 · **Duración:** 28.9 s · **Formato:** `top3` · **Tema visual:** `rosa` · **Subtítulos:** `barra` · **Transición:** `slide` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** capi, lola
 
 Archivos: `reel.mp4` (listo para subir) · `voz.mp3` · `subtitulos.srt` · `reel.html` (vista con ▶) · `reel.json` (fuente editable)
 
@@ -8,10 +8,10 @@ Archivos: `reel.mp4` (listo para subir) · `voz.mp3` · `subtitulos.srt` · `ree
 | Tiempo | Escena | Voz en off / subtítulo |
 |---|---|---|
 | 0:00–0:05 | `titular` (neutral) | ¿Y la pareja para cuándo? Esta Navidad te lo van a preguntar. Lleva tu respuesta lista. |
-| 0:06–0:14 | `top` (neutral) | Tres: cuando llegue, te mando invitación. Dos: soltería en paz, gracias. Uno: te cuento cuando haya algo que contar. |
-| 0:14–0:20 | `dialogo` · capi ↔ lola (calma) | Capi lo dice sin estrés. Y si insisten, Lola cambia de tema: ¿quién trajo el postre? |
+| 0:05–0:13 | `top` (neutral) | Tres: cuando llegue, te mando invitación. Dos: soltería en paz, gracias. Uno: te cuento cuando haya algo que contar. |
+| 0:13–0:19 | `dialogo` · capi ↔ lola (calma) | Soltería en paz, gracias. ¿Insisten? Cambia de tema: ¿quién trajo el postre? |
 | 0:20–0:24 | `agente` · cupi (calma) | Recuerda: estar soltero no es un problema que tengas que resolver en la cena. |
-| 0:25–0:28 | `cta` · cupi guiño + capi (calma) | Guárdalo para la cena, y mándaselo a tu primo soltero. |
+| 0:24–0:27 | `cta` · cupi guiño + capi (calma) | Guárdalo para la cena, y mándaselo a tu primo soltero. |
 
 ## Texto de la publicación (copiar y pegar)
 ```

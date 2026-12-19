@@ -1,39 +1,39 @@
 1
-00:00:00,250 --> 00:00:02,816
+00:00:00,250 --> 00:00:03,213
 Ocho chats abiertos. Ocho buenos días.
 
 2
-00:00:02,936 --> 00:00:03,899
+00:00:03,333 --> 00:00:04,239
 Y cero citas.
 
 3
-00:00:04,249 --> 00:00:06,467
+00:00:04,589 --> 00:00:06,529
 Te presento a Octavio, el pulpo.
 
 4
-00:00:06,587 --> 00:00:08,967
+00:00:06,649 --> 00:00:08,806
 Perdón, te confundí con otra persona.
 
 5
-00:00:09,317 --> 00:00:11,604
+00:00:09,156 --> 00:00:10,821
 ¿Hablar con varias personas está mal?
 
 6
-00:00:11,724 --> 00:00:15,532
+00:00:10,941 --> 00:00:14,659
 No. Lo malo es mentir, o no estar presente en ninguna.
 
 7
-00:00:15,882 --> 00:00:17,949
+00:00:15,009 --> 00:00:17,128
 Uno: máximo 2 o 3 chats.
 
 8
-00:00:18,069 --> 00:00:20,193
+00:00:17,248 --> 00:00:19,163
 Dos: nada de copiar y pegar.
 
 9
-00:00:20,313 --> 00:00:23,901
+00:00:19,283 --> 00:00:22,659
 Tres: avanza o suelta, sin dejar a nadie colgado.
 
 10
-00:00:24,251 --> 00:00:27,002
+00:00:23,009 --> 00:00:25,901
 Etiqueta a tu Octavio. Todos tenemos uno.

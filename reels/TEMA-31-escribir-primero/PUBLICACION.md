@@ -1,18 +1,18 @@
 # TEMA-31 · Mito: si escribes primero, pierdes
 
-**Publicar:** 2026-12-27 · **Duración:** 30.9 s · **Formato:** `mito-realidad` · **Tema visual:** `atardecer` · **Subtítulos:** `caja` · **Transición:** `zoom` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** capi, toro
+**Publicar:** 2026-12-27 · **Duración:** 30.0 s · **Formato:** `mito-realidad` · **Tema visual:** `atardecer` · **Subtítulos:** `caja` · **Transición:** `zoom` · **Marca:** `@soyflechazo` + Cupi · **Pandilla:** capi, toro
 
 Archivos: `reel.mp4` (listo para subir) · `voz.mp3` · `subtitulos.srt` · `reel.html` (vista con ▶) · `reel.json` (fuente editable)
 
 ## Guion y escenas
 | Tiempo | Escena | Voz en off / subtítulo |
 |---|---|---|
-| 0:00–0:03 | `titular` (peligro) | Hacerte el difícil ya no funciona. Y hay datos. |
-| 0:03–0:11 | `mito` (calma) | Mito: si escribes primero, pierdes. Realidad: según Tinder, el 70 % prefiere a quien escribe primero. |
-| 0:11–0:15 | `contador` (calma) | Y al 74 % le atrae más quien planea la cita. |
-| 0:15–0:21 | `dialogo` · toro ↔ capi (peligro) | ¡Entonces le mando 47 audios! Tranquilo, Toro. Esfuerzo no es intensidad. |
-| 0:21–0:26 | `agente` · cupi (calma) | La jugada: un mensaje, con un plan concreto. Eso es esfuerzo. |
-| 0:26–0:29 | `cta` · cupi guiño + toro (calma) | Mándaselo a quien sigue esperando que le escriban primero. |
+| 0:00–0:02 | `titular` (peligro) | Hacerte el difícil ya no funciona. Y hay datos. |
+| 0:03–0:10 | `mito` (calma) | Mito: si escribes primero, pierdes. Realidad: según Tinder, el 70 % prefiere a quien escribe primero. |
+| 0:10–0:14 | `contador` (calma) | Y al 74 % le atrae más quien planea la cita. |
+| 0:14–0:20 | `dialogo` · toro ↔ capi (peligro) | ¡Entonces le mando 47 audios! Tranquilo, Toro. Esfuerzo no es intensidad. |
+| 0:21–0:25 | `agente` · cupi (calma) | La jugada: un mensaje, con un plan concreto. Eso es esfuerzo. |
+| 0:26–0:28 | `cta` · cupi guiño + toro (calma) | Mándaselo a quien sigue esperando que le escriban primero. |
 
 ## Texto de la publicación (copiar y pegar)
 ```
